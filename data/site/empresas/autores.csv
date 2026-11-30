@@ -118,14 +118,14 @@ autor_codigo,nome,tipo,partido,uf,link
 1963,Assis do Couto,parlamentar,PDT,PR,
 1964,Cezar Silvestri,parlamentar,,,
 1967,Eduardo Sciarra,parlamentar,,,
-1968,Giacobo,parlamentar,PL,PR,d57:74383
+1968,Giacobo,parlamentar,PSD,PR,d57:74383
 1970,Takayama,parlamentar,PSC,PR,
 1973,Jorge Boeira,parlamentar,PP,SC,
 1983,Maria do Rosário,parlamentar,PT,RS,d57:74398
 1984,Onyx Lorenzoni,parlamentar,PL,RS,d56:74399
 1986,Paulo Pimenta,parlamentar,PT,RS,d57:74400
 1997,Vicentinho,parlamentar,PT,SP,d57:74283
-2010,Marcelo Crivella,parlamentar,REPUBLIC,RJ,d57:220599
+2010,Marcelo Crivella,parlamentar,REPUBLICANOS,RJ,d57:220599
 2018,Aelton Freitas,parlamentar,PP,MG,d56:141372
 2021,Lúcia Vânia,parlamentar,PSB,GO,s:643
 2023,Paulo Paim,parlamentar,PT,RS,s:825
@@ -144,7 +144,7 @@ autor_codigo,nome,tipo,partido,uf,link
 2077,Marco Maia,parlamentar,PT,RS,
 2083,André Figueiredo,parlamentar,PDT,CE,d57:133439
 2091,Flexa Ribeiro,parlamentar,PSDB,PA,s:3634
-2098,Afonso Hamm - PP/RS,parlamentar,,,d57:136811
+2098,Afonso Hamm,parlamentar,PP,RS,d57:136811
 2123,José Agripino,parlamentar,DEM,RN,s:40
 2127,Raimundo Lira,parlamentar,PSD,PB,s:2207
 2152,Beto Faro,parlamentar,PT,PA,d56:141335
@@ -172,7 +172,7 @@ autor_codigo,nome,tipo,partido,uf,link
 2331,Maria do Carmo Alves,parlamentar,PP,SE,s:1023
 2340,Blairo Maggi,parlamentar,PL,MT,s:111
 2355,Silvio Costa,parlamentar,AVANTE,PE,
-2356,Arnaldo Jardim - CIDADANIA/SP,parlamentar,,,d57:141391
+2356,Arnaldo Jardim,parlamentar,CIDADANIA,SP,d57:141391
 2357,Inácio Arruda,parlamentar,PCdoB,CE,d57:74295
 2359,Kátia Abreu,parlamentar,PP,TO,s:1249
 2360,Osmar Júnior,parlamentar,,,
@@ -284,7 +284,7 @@ autor_codigo,nome,tipo,partido,uf,link
 2597,Major Fábio,parlamentar,,,
 2598,Lobão Filho,parlamentar,,,s:3579
 2600,Virginio de Carvalho,parlamentar,DEM,SE,s:4786
-2601,Márcio Marinho,parlamentar,REPUBLIC,BA,d57:150418
+2601,Márcio Marinho,parlamentar,REPUBLICANOS,BA,d57:150418
 2608,Laercio Oliveira,parlamentar,PP,SE,d56:151208
 2611,Mainha,individual,,,
 2614,Zé Vieira,parlamentar,,,
@@ -333,11 +333,11 @@ autor_codigo,nome,tipo,partido,uf,link
 2711,Aguinaldo Ribeiro,parlamentar,PP,PB,d57:160527
 2712,Hugo Motta,parlamentar,REPUBLICANOS,PB,d57:160674
 2713,Nilda Gondim,parlamentar,MDB,PB,s:5281
-2714,Romero Rodrigues - PODE/PB,parlamentar,,,d57:160629
-2715,Ruy Carneiro - PODE/PB,parlamentar,,,d57:160635
+2714,Romero Rodrigues,parlamentar,PODE,PB,d57:160629
+2715,Ruy Carneiro,parlamentar,PODE,PB,d57:160635
 2716,Wilson Filho,parlamentar,PTB,PB,
 2717,Anderson Ferreira,parlamentar,PR,PE,
-2718,Augusto Coutinho,parlamentar,REPUBLIC,PE,d57:160665
+2718,Augusto Coutinho,parlamentar,REPUBLICANOS,PE,d57:160665
 2719,Danilo Cabral,parlamentar,PSB,PE,d56:160528
 2720,João Paulo Lima,parlamentar,,,
 2721,Jorge Côrte Real,parlamentar,PTB,PE,
@@ -385,7 +385,7 @@ autor_codigo,nome,tipo,partido,uf,link
 2775,Adrian,parlamentar,,,
 2776,Alessandro Molon,parlamentar,PSB,RJ,d56:160511
 2777,Anthony Garotinho,parlamentar,,,
-2778,Aureo Ribeiro,parlamentar,SOLIDARI,RJ,d57:160512
+2778,Aureo Ribeiro,parlamentar,SOLIDARIEDADE,RJ,d57:160512
 2783,Francisco Floriano,parlamentar,DEM,RJ,
 2784,Jean Wyllys,parlamentar,PSOL,RJ,
 2785,Liliam Sá,parlamentar,,,
@@ -558,7 +558,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3040,Alexandre Valle,parlamentar,PR,RJ,
 3041,Aliel Machado,parlamentar,PV,PR,d57:178927
 3042,Altineu Côrtes,parlamentar,PL,RJ,d57:178937
-3043,Aluisio Mendes,parlamentar,REPUBLIC,MA,d57:178881
+3043,Aluisio Mendes,parlamentar,REPUBLICANOS,MA,d57:178881
 3044,Ana Perugini,parlamentar,PT,SP,
 3045,André Abdon,parlamentar,PP,AP,d57:178831
 3046,André Fufuca,parlamentar,PP,MA,d57:178882
@@ -592,7 +592,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3074,Cícero Almeida,parlamentar,PHS,AL,
 3075,Clarissa Garotinho,parlamentar,UNIÃO,RJ,d56:178939
 3076,Conceição Sampaio,parlamentar,PSDB,AM,
-3077,Covatti Filho - PP/RS,parlamentar,,,d57:178963
+3077,Covatti Filho,parlamentar,PP,RS,d57:178963
 3078,Cristiane Brasil,parlamentar,PTB,RJ,
 3079,Dâmina Pereira,parlamentar,PODE,MG,
 3080,Daniel Coelho,parlamentar,CIDADANIA,PE,d56:178916
@@ -608,7 +608,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3090,Eliziane Gama,parlamentar,PSD,MA,s:5718
 3091,Elmar Nascimento,parlamentar,UNIÃO,BA,d57:178854
 3092,Enio Verri,parlamentar,PT,PR,d56:132504
-3093,Evair Vieira de Melo,parlamentar,REPUBLIC,ES,d57:178871
+3093,Evair Vieira de Melo,parlamentar,REPUBLICANOS,ES,d57:178871
 3094,Evandro Gussi,parlamentar,PV,SP,
 3095,Roman,parlamentar,PP,PR,d56:178930
 3096,Expedito Netto,parlamentar,PSD,RO,d56:178953
@@ -626,7 +626,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3138,Arnon Bezerra,parlamentar,PTB,CE,
 3146,Betinho Rosado,parlamentar,,,
 3155,Carlos Melles,parlamentar,DEM,MG,
-3160,Celso Russomanno,parlamentar,REPUBLIC,SP,d57:73441
+3160,Celso Russomanno,parlamentar,REPUBLICANOS,SP,d57:73441
 3166,Claudio Cajado,parlamentar,PP,BA,d57:74537
 3173,Darcísio Perondi,parlamentar,MDB,RS,d56:73891
 3174,Davi Alves Silva Júnior,parlamentar,PR,MA,
@@ -647,7 +647,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3220,Hermes Parcianello,parlamentar,MDB,PR,d56:73772
 3228,Ivan Valente,parlamentar,PSOL,SP,d57:73531
 3230,Jaime Martins,parlamentar,PROS,MG,
-3235,Geovania de Sá,parlamentar,REPUBLIC,SC,d57:178966
+3235,Geovania de Sá,parlamentar,REPUBLICANOS,SC,d57:178966
 3239,João Leão,parlamentar,PP,BA,d57:74550
 3240,Giovani Feltes,parlamentar,MDB,RS,d56:178996
 3242,João Pizzolatti,parlamentar,,,
@@ -662,7 +662,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3279,Dr. Luiz Fernando,parlamentar,,,
 3283,Goulart,parlamentar,PSD,SP,
 3297,Mauro Lopes,parlamentar,PP,MG,d56:74749
-3298,Heitor Schuch - PSD/RS,parlamentar,,,d57:178964
+3298,Heitor Schuch,parlamentar,PSD,RS,d57:178964
 3299,Mendonça Filho,parlamentar,PL,PE,d57:74428
 3309,Nelson Meurer,parlamentar,PP,PR,
 3311,Newton Cardoso,parlamentar,PMDB,MG,
@@ -759,7 +759,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3703,Leo de Brito,parlamentar,PT,AC,d56:178825
 3704,Lucas Vergilio,parlamentar,SOLIDARIEDADE,GO,d56:178879
 3705,Luciano Ducci,parlamentar,PSB,PR,d57:178931
-3706,Lucio Mosquini - PL/RO,parlamentar,,,d57:178954
+3706,Lucio Mosquini,parlamentar,PL,RO,d57:178954
 3707,Luiz Carlos Ramos,parlamentar,PR,RJ,
 3708,Luiz Cláudio,parlamentar,PR,RO,
 3709,Luiz Lauro Filho,parlamentar,PSDB,SP,d56:178982
@@ -808,7 +808,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3753,Ronaldo Lessa,parlamentar,PDT,AL,
 3754,Ronaldo Martins,parlamentar,REPUBLICANOS,CE,d56:122466
 3755,Rôney Nemer,parlamentar,PP,DF,
-3756,Rosangela Gomes,parlamentar,REPUBLIC,RJ,d57:178945
+3756,Rosangela Gomes,parlamentar,REPUBLICANOS,RJ,d57:178945
 3757,Rossoni,parlamentar,PSDB,PR,d56:178935
 3758,Rubens Pereira Júnior,parlamentar,PT,MA,d57:178887
 3759,Samuel Moreira,parlamentar,PSDB,SP,d56:178990
@@ -929,7 +929,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3915,Aroldo Martins,parlamentar,REPUBLICANOS,PR,d56:204414
 3916,Áurea Carolina,parlamentar,PSOL,MG,d56:204509
 3917,Benes Leocádio,parlamentar,UNIÃO,RN,d57:109429
-3918,Beto Pereira,parlamentar,REPUBLIC,MS,d57:204358
+3918,Beto Pereira,parlamentar,REPUBLICANOS,MS,d57:204358
 3919,Bia Kicis,parlamentar,PL,DF,d57:204374
 3920,Bibo Nunes,parlamentar,PL,RS,d57:204388
 3921,Bira do Pindaré,parlamentar,PSB,MA,d56:204561
@@ -959,7 +959,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3945,Coronel Chrisóstomo,parlamentar,PL,RO,d57:204378
 3946,Coronel Tadeu,parlamentar,PL,SP,d57:204514
 3947,Cristiano Vale,parlamentar,PP,PA,d56:135054
-3948,Da Vitoria - PP/ES,parlamentar,,,d57:204355
+3948,Da Vitoria,parlamentar,PP,ES,d57:204355
 3949,Daniel Freitas,parlamentar,PL,SC,d57:204367
 3950,Daniel Silveira,parlamentar,PTB,RJ,d56:204454
 3951,Daniel Trzeciak,parlamentar,PSDB,RS,d57:204409
@@ -1010,7 +1010,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3996,Geninho Zuliani,parlamentar,UNIÃO,SP,d56:204527
 3997,Gervásio Maia,parlamentar,PCdoB,PB,d57:204394
 3998,Gil Cutrim,parlamentar,REPUBLICANOS,MA,d56:204575
-3999,Gilberto Abramo,parlamentar,REPUBLIC,MG,d57:204491
+3999,Gilberto Abramo,parlamentar,REPUBLICANOS,MG,d57:204491
 4010,Glaustin da Fokus,parlamentar,PODE,GO,d57:204419
 4011,Gleisi Hoffmann,parlamentar,PT,PR,d57:107283
 4012,Guiga Peixoto,parlamentar,PSC,SP,d56:204513
@@ -1056,7 +1056,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4053,Paula Belmonte,parlamentar,CIDADANIA,DF,d56:204377
 4054,Paulo Ganime,parlamentar,NOVO,RJ,d56:204461
 4055,Pedro Augusto Bezerra,parlamentar,PDT,CE,d56:90201
-4056,Pedro Lupion,parlamentar,REPUBLIC,PR,d57:204395
+4056,Pedro Lupion,parlamentar,REPUBLICANOS,PR,d57:204395
 4057,Pinheirinho,parlamentar,PP,MG,d57:204524
 4058,Professor Alcides,parlamentar,PSDB,GO,d57:204390
 4059,Professor Joziel,parlamentar,PATRIOTA,RJ,d56:204446
@@ -1103,7 +1103,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4101,Gustinho Ribeiro,parlamentar,PP,SE,d57:204408
 4102,Helio Lopes,parlamentar,PL,RJ,d57:204444
 4109,José Ricardo,parlamentar,PT,AM,d56:204555
-4110,Julio Cesar Ribeiro,parlamentar,REPUBLIC,DF,d57:204372
+4110,Julio Cesar Ribeiro,parlamentar,REPUBLICANOS,DF,d57:204372
 4111,Junior Lourenço,parlamentar,MDB,MA,d57:204574
 4112,Leda Sadala,parlamentar,PP,AP,d56:204375
 4113,Liziane Bayer,parlamentar,REPUBLICANOS,RS,d56:204405
@@ -1112,8 +1112,8 @@ autor_codigo,nome,tipo,partido,uf,link
 4116,Marcel van Hattem,parlamentar,NOVO,RS,d57:156190
 4117,Marcelo Nilo,parlamentar,REPUBLICANOS,BA,d57:204558
 4118,Marco Bertaiolli,parlamentar,PSD,SP,d57:204522
-4119,Maria Rosas,parlamentar,REPUBLIC,SP,d57:204540
-4120,Marreca Filho,parlamentar,PRD,MA,d57:204566
+4119,Maria Rosas,parlamentar,REPUBLICANOS,SP,d57:204540
+4120,Marreca Filho,parlamentar,PODE,MA,d57:204566
 4121,Nereu Crispim,parlamentar,PSD,RS,d56:204415
 4122,Osires Damaso,parlamentar,PSC,TO,d56:204363
 4123,Otto Alencar Filho,parlamentar,PSD,BA,d57:204573
@@ -1191,7 +1191,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4209,Jorge Goetten,parlamentar,REPUBLICANOS,SC,d57:214694
 4210,Carlos Portinho,parlamentar,PL,RJ,s:5936
 4211,Ricardo da Karol,parlamentar,PDT,RJ,d56:215042
-4212,Josivaldo Jp,parlamentar,UNIÃO,MA,d57:215043
+4212,Josivaldo JP,parlamentar,UNIÃO,MA,d57:215043
 4213,Milton Coelho,parlamentar,PSB,PE,d56:92172
 4214,Pedro Augusto Palareti,parlamentar,PP,RJ,d56:215045
 4215,Vivi Reis,parlamentar,PSOL,PA,d56:215044
@@ -1237,7 +1237,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4296,Alfredo Gaspar,parlamentar,PL,AL,d57:220576
 4297,Amália Barros,parlamentar,PL,MT,d57:220596
 4298,Amanda Gentil,parlamentar,PP,MA,d57:220707
-4299,Amom Mandel,parlamentar,REPUBLIC,AM,d57:220715
+4299,Amom Mandel,parlamentar,REPUBLICANOS,AM,d57:220715
 4300,Ana Paula Leão,parlamentar,PP,MG,d57:107970
 4301,Ana Paula Lima,parlamentar,PT,SC,d57:220556
 4302,Ana Pimentel,parlamentar,PT,MG,d57:220632
@@ -1314,8 +1314,8 @@ autor_codigo,nome,tipo,partido,uf,link
 4374,Fernando Mineiro,parlamentar,PT,RN,d57:204445
 4375,Filipe Martins,parlamentar,PL,TO,d57:220545
 4376,Florentino Neto,parlamentar,PT,PI,d57:220700
-4377,Franciane Bayer,parlamentar,REPUBLIC,RS,d57:220551
-4378,Fred Linhares,parlamentar,REPUBLIC,DF,d57:220534
+4377,Franciane Bayer,parlamentar,REPUBLICANOS,RS,d57:220551
+4378,Fred Linhares,parlamentar,REPUBLICANOS,DF,d57:220534
 4379,Gabriel Nunes,parlamentar,PSD,BA,d57:220708
 4380,General Pazuello,parlamentar,PL,RJ,d57:220611
 4381,Geraldo Mendes,parlamentar,UNIÃO,PR,d57:220702
@@ -1328,14 +1328,14 @@ autor_codigo,nome,tipo,partido,uf,link
 4388,Gustavo Gayer,parlamentar,PL,GO,d57:220568
 4389,Helena Lima,parlamentar,PSD,RR,d57:220537
 4390,Henderson Pinto,parlamentar,UNIÃO,PA,d57:220672
-4391,Icaro de Valmir,parlamentar,REPUBLIC,SE,d57:220563
+4391,Icaro de Valmir,parlamentar,REPUBLICANOS,SE,d57:220563
 4392,Ismael,parlamentar,PL,SC,d57:98615
 4393,Dr. Ismael Alexandrino,parlamentar,PSD,GO,d57:220570
 4394,Alan Rick,parlamentar,UNIÃO,AC,d56:178836
 4395,Ivoneide Caetano,parlamentar,PT,BA,d57:220696
 4396,Iza Arruda,parlamentar,MDB,PE,d57:220670
 4397,Jack Rocha,parlamentar,PT,ES,d57:220527
-4398,Jadyel Alencar,parlamentar,REPUBLIC,PI,d57:220697
+4398,Jadyel Alencar,parlamentar,REPUBLICANOS,PI,d57:220697
 4399,Jeferson Rodrigues,parlamentar,PSDB,GO,d57:220567
 4400,Josenildo,parlamentar,PDT,AP,d57:220578
 4401,Julia Zanatta,parlamentar,PL,SC,d57:220559
@@ -1344,22 +1344,22 @@ autor_codigo,nome,tipo,partido,uf,link
 4404,Keniston Braga,parlamentar,MDB,PA,d57:220677
 4405,Kiko Celeguim,parlamentar,PT,SP,d57:162067
 4406,Lebrão,parlamentar,UNIÃO,RO,d57:220600
-4407,Lêda Borges,parlamentar,REPUBLIC,GO,d57:220566
-4408,Leo Prates,parlamentar,REPUBLIC,BA,d57:80815
+4407,Lêda Borges,parlamentar,REPUBLICANOS,GO,d57:220566
+4408,Leo Prates,parlamentar,REPUBLICANOS,BA,d57:80815
 4409,Lucas Ramos,parlamentar,PSB,PE,d57:220662
 4410,Luciano Amaral,parlamentar,PSD,AL,d57:220581
 4411,Luciano Vieira,parlamentar,PSDB,RJ,d57:220616
 4413,Luiz Gastão,parlamentar,PSD,CE,d57:220658
 4414,Lula da Fonte,parlamentar,PP,PE,d57:220669
 4415,Marangoni,parlamentar,PODE,SP,d57:220648
-4416,Marcelo Crivella,parlamentar,REPUBLIC,RJ,d57:220599
+4416,Marcelo Crivella,parlamentar,REPUBLICANOS,RJ,d57:220599
 4418,Marcelo Queiroz,parlamentar,PSDB,RJ,d57:160161
-4419,Márcio Honaiser,parlamentar,SOLIDARI,MA,d57:220687
+4419,Márcio Honaiser,parlamentar,SOLIDARIEDADE,MA,d57:220687
 4420,Marcos Pollon,parlamentar,PL,MS,d57:220547
 4421,Marcos Tavares,parlamentar,PDT,RJ,d57:220604
 4422,Maria Arraes,parlamentar,PSB,PE,d57:220668
 4423,Mario Frias,parlamentar,PL,SP,d57:220655
-4424,Marussa Boldrin,parlamentar,REPUBLIC,GO,d57:220572
+4424,Marussa Boldrin,parlamentar,REPUBLICANOS,GO,d57:220572
 4425,Matheus Noronha,parlamentar,PL,CE,d57:220661
 4426,Maurício Carvalho,parlamentar,UNIÃO,RO,d57:220609
 4427,Mauricio do Vôlei,parlamentar,PL,MG,d57:220628
@@ -1371,7 +1371,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4433,Messias Donato,parlamentar,UNIÃO,ES,d57:220530
 4434,Miguel Ângelo,parlamentar,PT,MG,d57:171786
 4435,Murillo Gouvea,parlamentar,PSDB,RJ,d57:220617
-4436,Murilo Galdino,parlamentar,REPUBLIC,PB,d57:220584
+4436,Murilo Galdino,parlamentar,REPUBLICANOS,PB,d57:220584
 4437,Nely Aquino,parlamentar,PODE,MG,d57:220622
 4438,Neto Carletto,parlamentar,AVANTE,BA,d57:220703
 4439,Nikolas Ferreira,parlamentar,PL,MG,d57:209787
@@ -1394,17 +1394,17 @@ autor_codigo,nome,tipo,partido,uf,link
 4456,Reimont,parlamentar,PT,RJ,d57:220606
 4457,Renilce Nicodemos,parlamentar,MDB,PA,d57:153423
 4458,Ricardo Abrão,parlamentar,PSDB,RJ,d57:221329
-4459,Ricardo Ayres,parlamentar,REPUBLIC,TO,d57:220543
+4459,Ricardo Ayres,parlamentar,REPUBLICANOS,TO,d57:220543
 4460,Ricardo Maia,parlamentar,MDB,BA,d57:220694
 4461,Ricardo Salles,parlamentar,NOVO,SP,d57:220633
 4462,Roberta Roma,parlamentar,PL,BA,d57:220693
-4463,Roberto Duarte,parlamentar,REPUBLIC,AC,d57:220588
+4463,Roberto Duarte,parlamentar,REPUBLICANOS,AC,d57:220588
 4464,Roberto Monteiro Pai,parlamentar,PL,RJ,d57:220613
 4465,Robinson Faria,parlamentar,PP,RN,d57:220624
 4466,Rodolfo Nogueira,parlamentar,PL,MS,d57:220546
 4468,Rodrigo Gambale,parlamentar,PODE,SP,d57:220641
 4469,Rodrigo Valadares,parlamentar,PL,SE,d57:165470
-4470,Rogéria Santos,parlamentar,REPUBLIC,BA,d57:220695
+4470,Rogéria Santos,parlamentar,REPUBLICANOS,BA,d57:220695
 4471,Rosangela Moro,parlamentar,PL,SP,d57:220644
 4472,Rosângela Reis,parlamentar,PL,MG,d57:220620
 4473,Samuel Viana,parlamentar,UNIÃO,MG,d57:220631
@@ -1419,7 +1419,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4482,Tadeu Veneri,parlamentar,PT,PR,d57:220682
 4483,Tarcísio Motta,parlamentar,PSOL,RJ,d57:220598
 4484,Zucco,parlamentar,PL,RS,d57:220552
-4485,Thiago de Joaldo,parlamentar,REPUBLIC,SE,d57:220560
+4485,Thiago de Joaldo,parlamentar,REPUBLICANOS,SE,d57:220560
 4486,Thiago Flores,parlamentar,UNIÃO,RO,d57:220597
 4487,Tião Medeiros,parlamentar,PP,PR,d57:220684
 4488,Waldemar Oliveira,parlamentar,AVANTE,PE,d57:91228
@@ -1432,7 +1432,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4496,Jussara Lima,parlamentar,PSD,PI,s:6369
 4497,Prof. Paulo Fernando,parlamentar,REPUBLICANOS,DF,d57:89536
 4498,Gabriel Mota,parlamentar,UNIÃO,RR,d57:224117
-4499,Eduardo Velloso,parlamentar,SOLIDARI,AC,d57:220589
+4499,Eduardo Velloso,parlamentar,SOLIDARIEDADE,AC,d57:220589
 4500,Welter,parlamentar,PT,PR,d57:224333
 4509,Márcio Correa,parlamentar,MDB,GO,d57:226410
 4511,Dr. Allan Garces,individual,,,

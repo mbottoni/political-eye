@@ -84,3 +84,8 @@ data,lista,mudanca,kind,n
 2026-11-30,ceis,saiu,empresa,93
 2026-11-30,ceis,saiu,pessoa,33
 2026-11-30,cnep,entrou,empresa,2
+2026-12-01,ceis,entrou,empresa,63
+2026-12-01,ceis,saiu,empresa,28
+2026-12-01,ceis,saiu,pessoa,10
+2026-12-01,cnep,entrou,empresa,10
+2026-12-01,cnep,saiu,empresa,3

@@ -71,6 +71,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202213100017,928436,2022-08-30,CASA DO MENOR SAO MIGUEL ARCANJO,"Promover atividades profissionalizantes e culturais, para criancas, adolescentes e jovens, em Nova Iguacu, Baixada Fluminense do Rio de Janeiro.",107800.00,RIO DE JANEIRO (UF),08,244
 202213100018,928341,2022-07-13,INSTITUTO VIDA RENOVADA,Realizacao de palestras de prevencao e conscientizacao contras (re)uso das drogas.,539002.00,RIO DE JANEIRO (UF),08,244
 202213310001,935112,2022-12-29,MUNICIPIO DE CAMAMU,Aquisicao de equipamentos.,135472.04,CAMAMU - BA,15,244
+202213310003,930179,2022-06-28,MUNICIPIO DE IBIPEBA,Implantacao de melhorias habitacionais para ocontrole da doenca chagas no municipio de Ibipeba/BA,1665705.86,IBIPEBA - BA,10,511
 202213310003,930183,2022-06-29,MUNICIPIO DE LAPAO,Implantacao de melhorias habitacionais para o controle da doenca chagas nomunicipio de Lapao/BA,728499.82,LAPÃO - BA,10,511
 202213310003,930248,2022-06-29,MUNICIPIO DE MONTE SANTO,Implantacao de Melhorias Habitacionais para o Controle da Doenca de Chagas no municipio de Monte Santo/BA.,399999.71,MONTE SANTO - BA,10,511
 202213310006,929595,2022-06-28,AUTARQUIA UNIVERSIDADE DO SUDOESTE,"Aquisicao de bens para mobilidade e deslocamentos da Radio e TV Uesb, para contribuir com a formacao dos futuros profissionais e possibilitar o exercicio da pratica nos mais variados campos do saber, de acordo com os Projetos Pedagogicos (PPC) de cada curso e as demandas da sociedade.",150000.00,BAHIA (UF),12,364
@@ -353,6 +354,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202224570005,935250,2022-10-26,FUNDACAO ALTINO VENTURA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,197857.00,PERNAMBUCO (UF),10,302
 202224570005,935252,2022-10-26,HOSPITAL DO TRICENTENARIO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,180000.00,PERNAMBUCO (UF),10,302
 202224570005,936166,2022-11-11,INSTITUTO RICARDO SELVA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,2576911.00,PERNAMBUCO (UF),10,302
+202224570007,932523,2022-09-02,SECRETARIA DE DEFESA SOCIAL,"Reaparelhar as Unidades Operacionais da PMPE, atraves daaquisicao de veiculo automotivo, Semirreboques e mobiliarios.",803611.57,PERNAMBUCO (UF),06,181
 202224570012,930471,2022-12-30,PROCURADORIA GERAL DA JUSTICA,"Modernizacao das infraestruturas tecnologica e de seguranca utilizadas para suportar os sistemas de informacoes do Ministerio Publico de Pernambuco, alem da ampliacao do acesso da populacao, por meio de unidades moveis, aos servicos da Instituicao.",3400000.00,PERNAMBUCO (UF),14,422
 202224570014,928182,2022-07-05,MUNICIPIO DE ITAMBE,Realizacao do Festival Canavial no municipio de Itambe/PE.,100000.00,ITAMBÉ - PE,13,392
 202224570014,929401,2022-09-05,INSPETORIA SALESIANA DO NORDESTE DO BRASIL,"Realizar oficina de frevo, congado, capoeira, danca do coco e quadrilha junina na cidade de Jaboatao dos Guararapes, voltado para a promocao da Cultura Popular.",99994.50,PERNAMBUCO (UF),13,392
@@ -381,6 +383,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202225170007,935327,2022-10-04,MUNICIPIO DE CABREUVA,Modernizar a Guarda Municipal de Cabreuva por meio de aquisicao de viatura tipo motocicletas,150000.00,CABREÚVA - SP,06,181
 202225170007,936883,2022-12-21,MUNICIPIO DE JANDIRA,Modernizar a Guarda Civil Municipal de Jandira/SP por meio da aquisicao de viaturas.,300000.00,JANDIRA - SP,06,181
 202225200004,926019,2022-12-02,MUNICIPIO DE IEPE,Aquisicao de Implementos Agricolas,143250.00,IEPÊ - SP,20,608
+202225200006,936333,2022-12-30,UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO,"Construcao de Quadra Poliesportiva e Quadra de Areia, no Departamento de Educacao Fisica da Faculdade de Ciencias e Tecnologia - UNESP - Campus de Presidente Prudente/SP.",500000.00,SÃO PAULO (UF),12,364
 202225200007,937066,2023-01-06,FUNDACAO FACULDADE DE MEDICINA,AQUISICAO DE EQUIPAMENTOS PARA FOMENTAR PESQUISAS CIENTIFICAS E TECNOLOGICAS NA AREA DE PESQUISA CLINICA,215205.00,SÃO PAULO (UF),10,571
 202225200012,934322,2022-10-27,FUNDO MUNICIPAL DE SAUDE DE AMERICANA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,299850.00,AMERICANA - SP,10,302
 202225200013,927389,2022-08-11,CARITAS CAMPO LIMPO - CCL,Estruturar a entidade com aquisicao de veiculo e contratacao corpo tecnico para melhoria do atendimento aos usuarios do servico.,545446.00,SÃO PAULO (UF),08,244
@@ -633,6 +636,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202227780006,930348,2022-11-21,MUNICIPIO DE PORCIUNCULA,Aquisicao de Patrulha Mecanizada,264006.99,PORCIÚNCULA - RJ,15,244
 202227780006,930384,2022-12-01,MUNICIPIO DE SANTA MARIA MADALENA,Aquisicao de Motoniveladora.,671328.00,SANTA MARIA MADALENA - RJ,15,244
 202227780006,930516,2022-12-26,MUNICIPIO DE QUATIS,Aquisicao de Equipamento,254686.17,QUATIS - RJ,15,244
+202227780006,935893,2022-12-02,MUNICIPIO DE CONCEICAO DE MACABU,Aquisicao de equipamento agricola.,264069.00,CONCEIÇÃO DE MACABU - RJ,15,244
 202227780007,935223,2022-12-07,MUNICIPIO DE QUEIMADOS,Reforma de Quadra Poliesportiva no Municipio deQueimados/RJ,669151.00,QUEIMADOS - RJ,27,812
 202227780007,935244,2023-01-18,MUNICIPIO DE SAO SEBASTIAO DO ALTO,Revitalizacao do campo de futebol no Municipio de Sao Sebastiao do Alto/RJ,286500.00,SÃO SEBASTIÃO DO ALTO - RJ,27,812
 202227780007,935351,2022-10-27,MUNICIPIO DE PORCIUNCULA,Aquisicao e instalacao de Parque Infantil no Municipio de Porciuncula.,250000.00,PORCIÚNCULA - RJ,27,812
@@ -1394,6 +1398,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202237590003,932456,2022-08-22,MUNICIPIO DE IPORANGA,"Pavimentacao Asfaltica, Drenagem e Obras Complementares em Vias do Municipio de Iporanga-SP.",238856.00,IPORANGA - SP,15,451
 202237590003,934047,2022-09-13,PREFEITURA MUNICIPAL DE TATUI,Recapeamento asfaltico de varias vias do municipio,960019.00,TATUÍ - SP,15,451
 202237590003,934695,2022-09-20,MUNICIPIO DE SAO MIGUEL ARCANJO,Implantacao de Pavimentacao Asfaltica e Drenagem de vias publicas urbanas do Municipio de Sao Miguel Arcanjo/SP,481104.00,SÃO MIGUEL ARCANJO - SP,15,451
+202237590003,934696,2022-09-15,MUNICIPIO DE BARRA DO TURVO,Pavimentacao Asfaltica,238856.00,BARRA DO TURVO - SP,15,451
 202237590003,935355,2022-09-22,MUNICIPIO DE PERUIBE,Urbanizacao e Adequacao Viaria da Avenida Governador Mario Covas Junior (Trecho),481104.00,PERUÍBE - SP,15,451
 202237590005,937111,2023-01-10,MUNICIPIO DE BOTUCATU,"AMPLIACAO DO SISTEMA DE VIDEOMONITORAMENTO, ATRAVES DA AQUISICAO DE CAMERAS - Emenda n.o 37590005",382000.00,BOTUCATU - SP,06,181
 202237600005,930502,2022-07-14,FUNDACAO UNIVERSIDADE DE PERNAMBUCO,Aquisicao de material de consumo e reagentes para atender a pesquisa e o uso em testes moleculares e imuno-histoquimicos empregados no diagnostico de patologias da regiao maxilofacial.,100000.00,PERNAMBUCO (UF),12,364
@@ -1498,6 +1503,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202238580009,929202,2022-05-20,MUNICIPIO DE ATILIO VIVACQUA,"Pavimentacao com massa asfaltica em ruas do bairro Niteroi e Alto Niteroi, no Municipio de Atilio Vivacqua/ES.",596425.00,ATILIO VIVACQUA - ES,15,451
 202238580009,929206,2022-05-23,MUNICIPIO DE SAO GABRIEL DA PALHA,Intervencoes de qualificacao viaria NO PERIMETRO URBANO do municipio de Sao Gabriel da Palha.,364825.00,SÃO GABRIEL DA PALHA - ES,15,451
 202238580009,929210,2022-06-01,MUNICIPIO DE COLATINA,Pavimentacao e Drenagem em Vias Urbanas no Municipio de Colatina/ES,314437.00,COLATINA - ES,15,451
+202238580009,934304,2022-09-28,MUNICIPIO DE GUACUI,Pavimentacao de Rua no Municipio de Guacui-ES.,258236.00,GUAÇUÍ - ES,15,451
 202238580012,927241,2022-05-23,MUNICIPIO DE ALEGRE,Adequacao de estradas vicinais.,362900.00,ALEGRE - ES,20,608
 202238610006,926508,2022-10-14,INSTITUTO LEO MOURA SPORTS,Implementacao e desenvolvimento do Projeto Passaporte para Vitoria 13 - RJ,3239433.65,RIO DE JANEIRO (UF),27,812
 202238610006,936609,2022-12-30,INSTITUTO LEO MOURA SPORTS,Implementacao e desenvolvimento do Projeto Passaporte para Vitoria 19 - RJ,360141.60,RIO DE JANEIRO (UF),27,812
@@ -1809,6 +1815,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202239770003,928581,2022-05-12,MUNICIPIO DE CAIABU,RECAPEAMENTO ASFALTICO EM VIAS URBANAS DO MUNICIPIO,238856.00,CAIABU - SP,15,451
 202239770003,928584,2022-05-12,MUNICIPIO DE NARANDIBA,Pavimentacao Asfaltica em vias do Municipio de Narandiba.,238856.00,NARANDIBA - SP,15,451
 202239770003,928585,2022-05-13,MUNICIPIO DE EUCLIDES DA CUNHA PAULISTA,"Pavimentacao Asfaltico em CBUQ, em vias do Municipio de Euclides da Cunha Paulista.",238856.00,EUCLIDES DA CUNHA PAULISTA - SP,15,451
+202239770003,934246,2022-08-30,MUNICIPIO DE SANTO EXPEDITO,RECAPEAMENTO EM VIAS URBANAS NO MUNICIPIO.,238856.00,SANTO EXPEDITO - SP,15,451
 202239770008,928209,2022-05-12,MUNICIPIO DE IEPE,Reforma da Quadra Esportiva no Municipio de Iepe/SP,238750.00,IEPÊ - SP,27,812
 202239770011,925983,2022-10-31,MUNICIPIO DE JOAO RAMALHO,AQUISICAO DE PATRULHA AGRICOLA MECANIZADA,143250.00,JOÃO RAMALHO - SP,20,608
 202239770011,926031,2022-10-31,MUNICIPIO DE PARAPUA,Aquisicao de Patrulha Agricola Mecanizada,191000.00,PARAPUÃ - SP,20,608
@@ -2582,6 +2589,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202241780005,936464,2022-12-07,ASSOCIACAO DOS AMIGOS E PAIS DE PESSOAS ESPECIAIS,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,199496.00,Nacional,10,302
 202241780006,934648,2022-10-07,MUNICIPIO DE MARAGOGI,Construcao de Mirante e infraestrutura de acesso no municipio de Maragogi / AL.,303467.00,MARAGOGI - AL,23,695
 202241780008,928619,2022-11-01,ONG PEDRO CAVALCANTI NETTO,"Realizar oficinas de transmissao de saberes e ensino da pratica de folguedos juninos e natalinos, com uma mostra ao final do projeto com o produto final das oficinas.",150000.00,Nacional,13,392
+202241780010,928537,2022-05-16,MUNICIPIO DE MACEIO,PAVIMENTACAO URBANA NO MUNICIPIO DE MACEIO/AL-2022.,960019.00,MACEIÓ - AL,15,451
 202241780013,936329,2022-12-30,MUNICIPIO DE MACEIO,"Desenvolvimento de 04 Minimos Produtos Viaveis, conforme procedimento de contratacao previsto na LC n. 182/2021, validados pela Prefeitura de Maceio, para melhoria da gestao publica em quatro pontos criticos para a cidade de Maceio, na forma de quatro desafios para obter solucoes que viabilizem: (1) a melhoria dos indices de disponibilidade de medicamentos; (2) a utilizacao de dados para insercao de pessoas no mercad",198000.00,MACEIÓ - AL,19,572
 202241780014,927977,2022-11-04,ASSOCIACAO ALAGOANA DE CICLISMO - AAC,"Implementacao e Desenvolvimento do Projeto Pedala Alagoas, nos Municipios do Estado de Alagoas.",150000.00,Nacional,27,812
 202241780014,928435,2022-09-12,INSTITUTO MAIS VIDA,"Implementacao e Desenvolvimento do Projeto Ballet Mais Vida, no Municipio de Maceio/AL",100000.00,Nacional,27,812
@@ -2739,6 +2747,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202260040004,937603,2023-01-09,MUNICIPIO DE ITABORAI,"Reforma de pracas de esporte e lazer, no Municipio de Itaborai/RJ",1432500.00,ITABORAÍ - RJ,27,812
 202260040004,939166,2023-01-17,MUNICIPIO DE SAO BERNARDO DO CAMPO,Modernizacao de Campos de futebol no Sao Bernardo do Campo/SP,4775000.00,SÃO BERNARDO DO CAMPO - SP,27,812
 202260040004,939216,2023-01-11,MUNICIPIO DE MORRINHOS,Construcao de complexo esportivo no municipio de Morrinhos/GO.,2387500.00,MORRINHOS - GO,27,812
+202260040008,940276,2023-01-17,MUNICIPIO DE MIRACEMA,Construcao de quadra poliesportiva no Municipio de Miracema/RJ,477500.00,MIRACEMA - RJ,27,812
 202260110003,940451,2023-01-17,MUNICIPIO DE VARZEDO,Pavimentacao de diversas vias urbanas do municipio de Varzedo/BA,2391283.00,VARZEDO - BA,15,451
 202271020001,937233,2023-01-09,MUNICIPIO DE PLACIDO DE CASTRO,Pavimentacao de vias publicas no perimetro urbano do municipio de Placido de Castro.,767341.00,PLÁCIDO DE CASTRO - AC,15,451
 202271020001,937235,2023-01-02,ESTADO DO ACRE,"Pavimentacao no Perimetro Urbano, no Municipio de Porto Acre - Acre",481104.00,ACRE (UF),15,451
@@ -2971,6 +2980,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202271120015,928213,2022-06-27,MUNICIPIO DE CLAUDIA,Aquisicao de caminhao Compactador de Lixo,500000.00,CLÁUDIA - MT,15,244
 202271120015,928345,2022-06-07,MUNICIPIO DE RONDOLANDIA,Aquisicao de 01 (uma) Retroescavadeira e 01 (uma) grade aradora.,500000.00,RONDOLÂNDIA - MT,15,244
 202271120015,928413,2022-06-22,MUNICIPIO DE LAMBARI D'OESTE,Pavimentacao e Drenagem em Vias Publicas no Distrito de Sao Jose do Pingador no Municipio de Lambari d' Oeste-MT,960019.27,LAMBARI D'OESTE - MT,15,244
+202271120015,928662,2022-07-07,MUNICIPIO DE CANARANA,CONSTRUCAO DE PRACA PUBLICA DE LAZER NO MUNICIPIO DE CANARANA MT.,700000.00,CANARANA - MT,15,244
 202271120015,928674,2022-07-06,MUNICIPIO DE ARIPUANA,Aquisicao de Maquina Pesada composta por 01(uma) Retroescavadeira.,300000.00,ARIPUANÃ - MT,15,244
 202271120015,928703,2022-07-08,MUNICIPIO DE CACERES,Aquisicao de Caminhao com carroceria carga aberta.,320000.00,CÁCERES - MT,15,244
 202271120015,928834,2022-07-13,MUNICIPIO DE PEDRA PRETA,"AQUISICAO DE PATRULHA MECANIZADA,COMPOSTA POR TRATOR AGRICOLA E GRADE ARADORA.",320000.00,PEDRA PRETA - MT,15,244
@@ -3017,6 +3027,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202271150011,930311,2023-01-23,MUNICIPIO DE MAE DO RIO,AQUISICAO DE DE UMA RETROESCAVADEIRA,374400.00,MÃE DO RIO - PA,15,244
 202271150011,930317,2022-11-21,MUNICIPIO DE URUARA,AQUISICAO DE UMA RETROESCAVADEIRA PARA O MUNICIPIO DE URUARA/PA.,291992.08,URUARÁ - PA,15,244
 202271150011,930322,2022-10-07,MUNICIPIO DE MARACANA,Aquisicao de Trator Agricola para Apoio a Producao no Municipio de Maracana/PA.,287663.55,MARACANÃ - PA,15,244
+202271150011,937161,2023-01-11,MUNICIPIO DE CUMARU DO NORTE,Aquisicao de Equipamento Agricola.,319951.19,CUMARU DO NORTE - PA,15,244
 202271160005,699534,2019-12-31,SECRETARIA DE ESTADO DA INFRAESTRUTURA E DOS RECURSOS HIDRICOS,EXECU§¥O DE OBRAS E REFORMA E AMPLIA§¥O DO AEROPORTO DE PATOS/PB.,22000000.00,PATOS - PB,26,781
 202271160008,929078,2022-09-05,MUNICIPIO DE JOAO PESSOA,Pavimentacao e Adequacao de vias publicas no perimetro Urbano do Municipio de Joao Pessoa - Paraiba.,3349137.00,JOÃO PESSOA - PB,15,451
 202271160010,936402,2023-01-04,FUNDACAO PEDRO AMERICO,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1803394.00,CAMPINA GRANDE - PB,10,302

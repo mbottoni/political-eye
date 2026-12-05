@@ -1,16 +1,16 @@
 {
   "acordos-leniencia": {
     "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/acordos-leniencia/20261204_AcordosLeniencia.zip",
-    "size": 40665,
-    "etag": "\"4499de99e3dbbaffcc4754aaf0904f67\"",
-    "last_modified": "Fri, 04 Dec 2026 16:25:05 GMT",
+    "size": 40672,
+    "etag": "\"4d7ad84c0c08614ef468f000b5e29c00\"",
+    "last_modified": "Fri, 04 Dec 2026 21:19:27 GMT",
     "date": "2026-12-04"
   },
   "ceis": {
     "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/ceis/20261204_CEIS.zip",
-    "size": 3458925,
-    "etag": "\"a37460dbf9a268320d937aa31be11c72\"",
-    "last_modified": "Fri, 04 Dec 2026 16:24:53 GMT",
+    "size": 3434710,
+    "etag": "\"3fbe18212ccec727b41244b67867cef7\"",
+    "last_modified": "Fri, 04 Dec 2026 21:19:15 GMT",
     "date": "2026-12-04"
   },
   "cepim": {
@@ -22,9 +22,9 @@
   },
   "cnep": {
     "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cnep/20261204_CNEP.zip",
-    "size": 209642,
-    "etag": "\"3380604651950268f6f45e1fe291cda5\"",
-    "last_modified": "Fri, 04 Dec 2026 16:24:57 GMT",
+    "size": 208869,
+    "etag": "\"00b26936f9972f35e76d209c43cc31ac\"",
+    "last_modified": "Fri, 04 Dec 2026 21:19:19 GMT",
     "date": "2026-12-04"
   }
 }

@@ -1,0 +1,507 @@
+deputado_id,nome,partido,uf,n_votes,n_authored
+62881,Danilo Forte,PP,CE,9,2
+66385,Julio Arcoverde,PP,PI,5,1
+66828,Fausto Pinato,UNIÃO,SP,9,3
+69871,Bacelar,PV,BA,9,0
+72442,Felipe Carreras,PSB,PE,9,1
+73433,Arlindo Chinaglia,PT,SP,9,2
+73441,Celso Russomanno,REPUBLICANOS,SP,5,0
+73486,Pompeo de Mattos,PDT,RS,9,0
+73579,Alberto Fraga,PL,DF,9,12
+73604,Rui Falcão,PT,SP,9,1
+73692,Osmar Terra,PL,RS,9,4
+73701,Benedita da Silva,PT,RJ,6,3
+73768,Dilceu Sperafico,PP,PR,9,0
+73778,Luiz Carlos Hauly,PODE,PR,8,0
+73788,Ricardo Barros,PP,PR,8,0
+73801,Renildo Calheiros,PCdoB,PE,7,2
+73808,Sérgio Brito,PSD,BA,8,0
+74041,Luiz Couto,PT,PB,9,4
+74043,Wellington Roberto,PSD,PB,8,0
+74044,Wilson Santiago,REPUBLICANOS,PB,8,0
+74057,Alice Portugal,PCdoB,BA,9,5
+74060,Daniel Almeida,PCdoB,BA,8,3
+74075,Elcione Barbalho,MDB,PA,7,1
+74079,José Priante,MDB,PA,4,0
+74084,Raimundo Santos,PSD,PA,9,0
+74090,Átila Lins,PSD,AM,7,0
+74156,Leonardo Monteiro,PT,MG,7,2
+74158,Mário Heringer,PDT,MG,9,0
+74160,Patrus Ananias,PT,MG,8,5
+74161,Reginaldo Lopes,PT,MG,6,2
+74171,Chico Alencar,PSOL,RJ,9,2
+74253,Julio Lopes,PP,RJ,8,3
+74262,Carlos Sampaio,PSD,SP,9,1
+74270,Gilberto Nascimento,PODE,SP,8,1
+74273,Jefferson Campos,PL,SP,9,2
+74295,Inácio Arruda,PCdoB,CE,9,1
+74317,Júlio Cesar,PSD,PI,7,0
+74356,Silas Câmara,REPUBLICANOS,AM,6,0
+74371,Rubens Otoni,PT,GO,4,1
+74374,Geraldo Resende,UNIÃO,MS,9,4
+74376,Vander Loubet,PT,MS,9,3
+74398,Maria do Rosário,PT,RS,4,13
+74400,Paulo Pimenta,PT,RS,9,4
+74428,Mendonça Filho,PL,PE,7,2
+74467,Damião Feliciano,UNIÃO,PB,5,0
+74478,Luciano Bivar,MDB,PE,6,0
+74537,Claudio Cajado,PP,BA,3,0
+74550,João Leão,PP,BA,9,0
+74554,José Rocha,UNIÃO,BA,4,0
+74574,Paulo Magalhães,PSD,BA,9,0
+74581,Gilmar Machado,PT,MG,4,4
+74585,Lincoln Portela,PL,MG,8,0
+74646,Aécio Neves,PSDB,MG,6,0
+74784,Luiza Erundina,PSOL,SP,9,4
+74848,Jandira Feghali,PCdoB,RJ,9,10
+74856,Laura Carneiro,PSD,RJ,9,19
+74858,Lindbergh Farias,PT,RJ,8,1
+80815,Leo Prates,REPUBLICANOS,BA,9,0
+81055,Márcio Jerry,PCdoB,MA,7,0
+88256,Clodoaldo Magalhães,PV,PE,9,10
+91228,Waldemar Oliveira,AVANTE,PE,9,0
+92102,Leur Lomanto Júnior,UNIÃO,BA,7,4
+92699,Fernando Monteiro,PSD,PE,9,2
+92776,Stefano Aguiar,PSD,MG,8,0
+98057,Lafayette de Andrada,PL,MG,7,8
+98148,Cobalchini,MDB,SC,7,2
+98615,Ismael,PL,SC,8,1
+104552,Socorro Neri,PP,AC,9,2
+107283,Gleisi Hoffmann,PT,PR,9,1
+107970,Ana Paula Leão,PP,MG,9,0
+109429,Benes Leocádio,UNIÃO,RN,9,1
+121948,Adriano do Baldy,PP,GO,9,2
+122158,Pedro Paulo,PSD,RJ,7,1
+122974,Pedro Lucas Fernandes,UNIÃO,MA,7,4
+123086,Átila Lira,PP,PI,7,1
+123756,Antônia Lúcia,MDB,AC,7,0
+133439,André Figueiredo,PDT,CE,7,8
+133810,Marcelo Moraes,PL,RS,6,1
+136811,Afonso Hamm,PP,RS,9,1
+137070,Vicentinho Júnior,PSDB,TO,8,0
+139285,Lídice da Mata,PSB,BA,7,14
+141391,Arnaldo Jardim,CIDADANIA,SP,7,2
+141398,Carlos Zarattini,PT,SP,9,2
+141408,Cleber Verde,MDB,MA,7,0
+141411,Dagoberto Nogueira,PP,MS,9,0
+141421,Eduardo da Fonte,PP,PE,8,2
+141431,Fernando Coelho Filho,UNIÃO,PE,8,0
+141450,Hugo Leal,PSD,RJ,8,6
+141456,Jilmar Tatto,PT,SP,9,0
+141458,João Carlos Bacelar,PL,BA,8,0
+141459,João Maia,PP,RN,9,0
+141464,José Airton Félix Cirilo,PT,CE,5,1
+141485,Luiz Carlos Busato,UNIÃO,RS,9,0
+141487,Luiz Fernando Faria,UNIÃO,MG,7,0
+141488,Paulo Teixeira,PT,SP,8,7
+141516,Paulo Abi-Ackel,PSDB,MG,5,2
+141518,Paulinho da Força,SOLIDARIEDADE,SP,3,0
+141531,Rodrigo de Castro,UNIÃO,MG,9,3
+141533,Rodrigo Rollemberg,PSB,DF,9,2
+141555,Vinicius Carvalho,PL,SP,6,1
+143084,Tiago Dimas,PODE,TO,9,0
+143632,Domingos Neto,PSD,CE,7,0
+150418,Márcio Marinho,REPUBLICANOS,BA,8,0
+152605,Glauber Braga,PSOL,RJ,8,1
+153423,Renilce Nicodemos,MDB,PA,7,4
+154178,Milton Vieira,REPUBLICANOS,SP,9,0
+156190,Marcel van Hattem,NOVO,RS,8,1
+157130,Túlio Gadêlha,PSD,PE,9,5
+160161,Marcelo Queiroz,PSDB,RJ,9,0
+160508,Afonso Florence,PT,BA,7,2
+160510,Luis Tibé,AVANTE,MG,8,0
+160512,Aureo Ribeiro,SOLIDARIEDADE,RJ,8,24
+160518,Weliton Prado,PSD,MG,8,0
+160535,Marcon,PT,RS,8,3
+160538,Bohn Gass,PT,RS,8,8
+160545,Alexandre Leite,UNIÃO,SP,9,0
+160548,Jonas Donizette,PSB,SP,9,5
+160552,Danrlei de Deus Hinterholz,PSD,RS,6,0
+160553,Antonio Brito,PSD,BA,3,2
+160556,Padre João,PT,MG,9,2
+160558,Paulo Freire Costa,PL,SP,9,0
+160559,Alceu Moreira,MDB,RS,9,1
+160561,Missionário José Olimpio,PL,SP,8,0
+160569,Waldenor Pereira,PT,BA,8,2
+160575,Erika Kokay,PT,DF,9,5
+160588,Diego Andrade,PSD,MG,5,1
+160591,Vinicius Gurgel,PL,AP,9,0
+160592,Zeca Dirceu,PT,PR,9,1
+160598,Flávia Morais,MDB,GO,4,2
+160599,Dimas Fabiano,PP,MG,9,0
+160600,Arthur Oliveira Maia,UNIÃO,BA,5,0
+160604,Pedro Uczai,PT,SC,6,31
+160610,Valmir Assunção,PT,BA,7,3
+160621,Sandro Alex,PSD,PR,9,0
+160629,Romero Rodrigues,PODE,PB,9,1
+160632,Zé Silva,UNIÃO,MG,9,0
+160635,Ruy Carneiro,PODE,PB,7,2
+160640,Eros Biondini,PL,MG,9,2
+160641,Professora Marcivania,PCdoB,AP,9,0
+160642,Pastor Eurico,PSDB,PE,7,2
+160665,Augusto Coutinho,REPUBLICANOS,PE,5,4
+160666,Félix Mendonça Júnior,PDT,BA,9,0
+160673,Giovani Cherini,PL,RS,9,1
+160674,Hugo Motta,REPUBLICANOS,PB,4,0
+160758,Domingos Sávio,PL,MG,9,1
+160976,Tiririca,PSD,SP,9,0
+161440,Pezenti,MDB,SC,7,3
+161550,Emidinho Madeira,PL,MG,7,0
+162067,Kiko Celeguim,PT,SP,9,2
+162332,Luiz Nishimori,PSD,PR,5,0
+165470,Rodrigo Valadares,PL,SE,8,4
+166402,Magda Mofatto,PL,GO,9,1
+171617,Paulão,PT,AL,7,2
+171623,Fabio Reis,PSD,SE,9,0
+171786,Miguel Ângelo,PT,MG,7,3
+175765,Ribamar Silva,PODE,SP,9,0
+178829,Capitão Augusto,PL,SP,9,18
+178831,André Abdon,PP,AP,9,0
+178832,Leandre,PSD,PR,7,1
+178835,Afonso Motta,PDT,RS,8,0
+178843,Marx Beltrão,UNIÃO,AL,8,0
+178854,Elmar Nascimento,UNIÃO,BA,7,0
+178857,Jorge Solla,PT,BA,8,6
+178858,Mário Negromonte Jr.,PSB,BA,8,0
+178860,Paulo Azi,UNIÃO,BA,9,16
+178866,Luizianne Lins,REDE,CE,9,1
+178871,Evair Vieira de Melo,REPUBLICANOS,ES,6,27
+178873,Helder Salomão,PT,ES,8,7
+178876,Célio Silveira,MDB,GO,9,0
+178881,Aluisio Mendes,REPUBLICANOS,MA,7,0
+178882,André Fufuca,PP,MA,8,0
+178884,Hildo Rocha,MDB,MA,9,12
+178886,Juscelino Filho,PSDB,MA,7,0
+178887,Rubens Pereira Júnior,PT,MA,8,15
+178895,Misael Varella,PSD,MG,4,1
+178896,Newton Cardoso Jr,MDB,MG,8,0
+178905,Fabio Garcia,UNIÃO,MT,9,3
+178908,Delegado Éder Mauro,PL,PA,7,0
+178910,Joaquim Passarinho,PL,PA,9,0
+178927,Aliel Machado,PV,PR,6,6
+178929,Diego Garcia,UNIÃO,PR,7,4
+178931,Luciano Ducci,PSB,PR,9,0
+178933,Sergio Souza,MDB,PR,9,2
+178934,Toninho Wandscheer,PP,PR,9,0
+178937,Altineu Côrtes,PL,RJ,3,44
+178943,Marcos Soares,PSDB,RJ,8,0
+178945,Rosangela Gomes,REPUBLICANOS,RJ,8,0
+178946,Soraya Santos,PL,RJ,9,3
+178947,Sóstenes Cavalcante,PL,RJ,4,138
+178954,Lucio Mosquini,PL,RO,6,0
+178962,Carlos Gomes,REPUBLICANOS,RS,9,0
+178963,Covatti Filho,PP,RS,8,0
+178964,Heitor Schuch,PSD,RS,7,3
+178966,Geovania de Sá,REPUBLICANOS,SC,9,0
+178970,João Daniel,PT,SE,8,2
+178972,Alex Manente,CIDADANIA,SP,6,8
+178975,Baleia Rossi,MDB,SP,3,0
+178983,Marcio Alvino,PL,SP,9,0
+178985,Miguel Lombardi,PL,SP,8,0
+178986,Nilto Tatto,PT,SP,9,15
+178987,Orlando Silva,PCdoB,SP,8,9
+178989,Renata Abreu,PODE,SP,5,7
+178992,Vitor Lippi,PSD,SP,5,1
+178993,Carlos Henrique Gaguim,UNIÃO,TO,9,0
+178997,Moses Rodrigues,UNIÃO,CE,9,0
+179000,Marcelo Álvaro Antônio,PL,MG,9,2
+179001,Márcio Biolchi,MDB,RS,4,0
+180214,Pastor Diniz,UNIÃO,RR,9,1
+188097,Merlong Solano,PT,PI,9,2
+191923,Flávio Nogueira,PT,PI,8,2
+198197,Greyce Elias,PL,MG,7,3
+198783,Emanuel Pinheiro Neto,PSD,MT,9,0
+204351,Dr. Luiz Ovando,PP,MS,8,1
+204353,Aline Gurgel,UNIÃO,AP,5,0
+204355,Da Vitoria,PP,ES,9,0
+204356,Amaro Neto,PP,ES,7,0
+204358,Beto Pereira,REPUBLICANOS,MS,7,0
+204360,Silvia Cristina,PP,RO,9,9
+204361,Carlos Chiodini,MDB,SC,6,0
+204362,Ricardo Guidi,PL,SC,8,0
+204364,Eli Borges,REPUBLICANOS,TO,8,1
+204365,Gilson Marques,NOVO,SC,9,15
+204367,Daniel Freitas,PL,SC,9,0
+204368,Fabio Schiochet,UNIÃO,SC,9,0
+204369,Caroline de Toni,PL,SC,7,5
+204372,Julio Cesar Ribeiro,REPUBLICANOS,DF,9,18
+204374,Bia Kicis,PL,DF,9,6
+204378,Coronel Chrisóstomo,PL,RO,9,0
+204379,Acácio Favacho,MDB,AP,6,1
+204387,Sargento Fahur,PL,PR,9,6
+204388,Bibo Nunes,PL,RS,6,7
+204390,Professor Alcides,PSDB,GO,9,0
+204391,José Nelto,UNIÃO,GO,9,0
+204394,Gervásio Maia,PCdoB,PB,9,0
+204395,Pedro Lupion,REPUBLICANOS,PR,4,3
+204396,Vermelho,PL,PR,7,1
+204398,Felipe Francischini,PODE,PR,9,2
+204404,Lucas Redecker,PSD,RS,9,3
+204406,Pedro Westphalen,PP,RS,8,7
+204407,Fernanda Melchionna,PSOL,RS,9,2
+204408,Gustinho Ribeiro,PP,SE,9,0
+204409,Daniel Trzeciak,PSDB,RS,9,5
+204410,Luisa Canziani,UNIÃO,PR,7,0
+204411,Filipe Barros,PL,PR,9,0
+204412,Dr. Zacharias Calil,MDB,GO,7,1
+204416,Sanderson,PL,RS,9,2
+204419,Glaustin da Fokus,PODE,GO,9,1
+204423,André Ferreira,PL,PE,9,0
+204425,Silvio Costa Filho,REPUBLICANOS,PE,8,0
+204426,Carlos Veras,PT,PE,7,18
+204427,Fernando Rodolfo,PRD,PE,8,0
+204431,Marcos Aurélio Sampaio,MDB,PI,8,0
+204436,Isnaldo Bulhões Jr.,MDB,AL,3,2
+204441,Otoni de Paula,PSD,RJ,6,1
+204444,Helio Lopes,PL,RJ,0,5
+204445,Fernando Mineiro,PT,RN,8,2
+204449,Nelson Barbudo,PODE,MT,9,0
+204450,Doutor Luizinho,PP,RJ,3,1
+204453,Natália Bonavides,PT,RN,8,0
+204455,Luiz Lima,NOVO,RJ,9,0
+204456,Gutemberg Reis,MDB,RJ,9,0
+204457,Juninho do Pneu,PSDB,RJ,9,1
+204459,Daniela do Waguinho,REPUBLICANOS,RJ,8,0
+204460,Carlos Jordy,PL,RJ,9,10
+204462,Chris Tonietto,PL,RJ,9,28
+204464,Talíria Petrone,PSOL,RJ,7,5
+204472,José Medeiros,PL,MT,9,11
+204473,General Girão,PL,RN,7,0
+204474,Juarez Costa,REPUBLICANOS,MT,7,0
+204479,Nicoletti,PL,RR,9,6
+204480,Rogério Correia,PT,MG,8,3
+204481,Dr. Jaziel,PL,CE,7,0
+204482,Euclydes Pettersen,REPUBLICANOS,MG,9,0
+204485,Luiz Carlos Motta,PL,SP,8,20
+204486,Mauro Benevides Filho,UNIÃO,CE,9,0
+204488,Célio Studart,PSD,CE,9,3
+204489,Robério Monteiro,PSB,CE,9,0
+204492,Paulo Guedes,PT,MG,9,4
+204494,Fred Costa,PRD,MG,6,5
+204495,Airton Faleiro,PT,PA,8,3
+204496,Celso Sabino,PDT,PA,9,0
+204497,Júnior Ferrari,PSD,PA,9,1
+204498,Olival Marques,PODE,PA,9,1
+204501,Alencar Santana,PT,SP,9,7
+204504,Cezinha de Madureira,PL,SP,7,3
+204506,Marcos Pereira,REPUBLICANOS,SP,7,0
+204508,Igor Timo,UNIÃO,MG,8,0
+204511,David Soares,PODE,SP,8,0
+204512,Delegado Marcelo Freitas,UNIÃO,MG,9,0
+204517,Zé Vitor,PL,MG,5,1
+204518,Dr. Frederico,PL,MG,8,0
+204520,Junio Amaral,PL,MG,9,0
+204524,Pinheirinho,PP,MG,3,1
+204525,Rosana Valle,PL,SP,7,0
+204526,Luiz Philippe de Orleans e Bragança,PL,SP,9,3
+204528,Adriana Ventura,NOVO,SP,9,18
+204531,Guilherme Derrite,PP,SP,9,0
+204533,Idilvan Alencar,PSB,CE,7,1
+204534,Tabata Amaral,PSB,SP,9,7
+204535,Sâmia Bomfim,PSOL,SP,8,11
+204536,Kim Kataguiri,MISSÃO,SP,9,8
+204539,Hercílio Coelho Diniz,MDB,MG,9,0
+204540,Maria Rosas,REPUBLICANOS,SP,9,2
+204541,Eduardo Bismarck,PV,CE,9,2
+204549,AJ Albuquerque,PP,CE,7,0
+204550,Júnior Mano,PSB,CE,4,0
+204553,Pastor Sargento Isidório,AVANTE,BA,8,3
+204557,Sidney Leite,PSD,AM,8,4
+204558,Marcelo Nilo,REPUBLICANOS,BA,9,0
+204559,Zé Neto,PT,BA,6,0
+204560,Adolfo Viana,PSDB,BA,7,3
+204563,Josimar Maranhãozinho,PL,MA,9,0
+204566,Marreca Filho,PODE,MA,8,0
+204567,Raimundo Costa,PSD,BA,8,0
+204570,Pastor Gil,PL,MA,9,0
+204572,Capitão Alberto Neto,PL,AM,6,9
+204574,Junior Lourenço,MDB,MA,8,0
+205476,Charles Fernandes,PSD,BA,9,0
+205550,Jorge Braz,REPUBLICANOS,RJ,2,0
+206018,Célia Xakriabá,PSOL,MG,9,4
+209189,Joseildo Ramos,PT,BA,8,1
+209787,Nikolas Ferreira,PL,MG,9,1
+210989,Bruno Farias,REPUBLICANOS,MG,2,0
+213762,Carla Dickson,PL,RN,0,1
+214694,Jorge Goetten,REPUBLICANOS,SC,9,0
+215043,Josivaldo JP,UNIÃO,MA,9,0
+220526,Gilvan da Federal,PL,ES,9,0
+220527,Jack Rocha,PT,ES,6,6
+220528,Dr. Victor Linhalis,PSB,ES,6,0
+220529,Gilson Daniel,PODE,ES,8,1
+220530,Messias Donato,UNIÃO,ES,9,6
+220532,Rafael Prudente,MDB,DF,8,0
+220533,Prof. Reginaldo Veras,PV,DF,9,1
+220534,Fred Linhares,REPUBLICANOS,DF,8,0
+220536,Zé Haroldo Cathedral,UNIÃO,RR,9,0
+220537,Helena Lima,PSD,RR,8,0
+220538,Albuquerque,REPUBLICANOS,RR,8,2
+220539,Defensor Stélio Dener,UNIÃO,RR,9,2
+220540,Duda Ramos,PODE,RR,6,21
+220542,Alexandre Guimarães,MDB,TO,9,0
+220543,Ricardo Ayres,REPUBLICANOS,TO,9,29
+220544,Antonio Andrade,PSDB,TO,9,0
+220545,Filipe Martins,PL,TO,9,0
+220546,Rodolfo Nogueira,PL,MS,8,0
+220547,Marcos Pollon,PL,MS,9,0
+220548,Camila Jara,PT,MS,9,3
+220549,Any Ortiz,PP,RS,8,20
+220550,Mauricio Marcon,PL,RS,9,1
+220551,Franciane Bayer,REPUBLICANOS,RS,9,13
+220553,Denise Pessôa,PT,RS,9,5
+220554,Alexandre Lindenmeyer,PT,RS,7,2
+220555,Daiana Santos,PCdoB,RS,9,4
+220556,Ana Paula Lima,PT,SC,7,5
+220557,Daniela Reinehr,PL,SC,9,2
+220558,Zé Trovão,PL,SC,9,3
+220559,Julia Zanatta,PL,SC,8,15
+220560,Thiago de Joaldo,REPUBLICANOS,SE,9,0
+220561,Delegada Katarina,PSD,SE,8,0
+220563,Icaro de Valmir,REPUBLICANOS,SE,9,3
+220564,Yandra Moura,UNIÃO,SE,9,1
+220565,Delegada Adriana Accorsi,PT,GO,0,2
+220566,Lêda Borges,REPUBLICANOS,GO,7,0
+220567,Jeferson Rodrigues,PSDB,GO,9,0
+220568,Gustavo Gayer,PL,GO,9,11
+220569,Silvye Alves,UNIÃO,GO,9,17
+220570,Dr. Ismael Alexandrino,PSD,GO,2,0
+220571,Daniel Agrobom,PSD,GO,9,1
+220572,Marussa Boldrin,REPUBLICANOS,GO,5,3
+220573,Dorinaldo Malafaia,PDT,AP,9,0
+220574,Cabo Gilberto Silva,PL,PB,9,25
+220576,Alfredo Gaspar,PL,AL,8,0
+220578,Josenildo,PDT,AP,9,3
+220581,Luciano Amaral,PSD,AL,8,0
+220582,Daniel Barbosa,PP,AL,9,0
+220583,Delegado Fabio Costa,PP,AL,7,1
+220584,Murilo Galdino,REPUBLICANOS,PB,9,0
+220585,Mersinho Lucena,PSD,PB,8,1
+220586,Rafael Brito,MDB,AL,9,1
+220588,Roberto Duarte,REPUBLICANOS,AC,9,4
+220589,Eduardo Velloso,SOLIDARIEDADE,AC,8,0
+220590,Coronel Ulysses,UNIÃO,AC,9,0
+220591,Meire Serafim,UNIÃO,AC,7,0
+220592,Zezinho Barbary,PP,AC,6,0
+220594,Coronel Assis,PL,MT,8,1
+220595,Coronel Fernanda,PL,MT,9,3
+220597,Thiago Flores,UNIÃO,RO,9,1
+220598,Tarcísio Motta,PSOL,RJ,9,16
+220599,Marcelo Crivella,REPUBLICANOS,RJ,8,0
+220602,Dimas Gadelha,PT,RJ,7,2
+220603,Dani Cunha,PL,RJ,9,0
+220604,Marcos Tavares,PDT,RJ,0,2
+220605,Bandeira de Mello,PV,RJ,8,4
+220606,Reimont,PT,RJ,7,7
+220607,Max Lemos,UNIÃO,RJ,9,0
+220608,Cristiane Lopes,PODE,RO,9,0
+220609,Maurício Carvalho,UNIÃO,RO,8,3
+220610,Dr. Fernando Máximo,PL,RO,0,2
+220611,General Pazuello,PL,RJ,4,4
+220612,Bebeto,PP,RJ,9,6
+220613,Roberto Monteiro Pai,PL,RJ,1,0
+220614,Dr. Daniel Soranz,PSD,RJ,9,1
+220615,Pastor Henrique Vieira,PSOL,RJ,9,1
+220616,Luciano Vieira,PSDB,RJ,8,4
+220617,Murillo Gouvea,PSDB,RJ,9,0
+220618,Sargento Portugal,PODE,RJ,9,0
+220620,Rosângela Reis,PL,MG,8,1
+220621,Sargento Gonçalves,PL,RN,9,0
+220622,Nely Aquino,PODE,MG,9,3
+220623,Duda Salabert,PSOL,MG,9,11
+220624,Robinson Faria,PP,RN,8,0
+220625,Delegada Ione,PL,MG,9,1
+220626,Rafael Simoes,UNIÃO,MG,2,1
+220628,Mauricio do Vôlei,PL,MG,9,1
+220629,Dandara,PT,MG,6,6
+220630,Pedro Aihara,PP,MG,9,0
+220631,Samuel Viana,UNIÃO,MG,7,0
+220632,Ana Pimentel,PT,MG,8,3
+220633,Ricardo Salles,NOVO,SP,5,0
+220635,Bruno Ganem,PODE,SP,9,4
+220637,Marina Silva,REDE,SP,9,2
+220638,Antonio Carlos Rodrigues,PODE,SP,9,0
+220640,Juliana Cardoso,PT,SP,7,9
+220641,Rodrigo Gambale,PODE,SP,9,20
+220642,Delegado Bruno Lima,PODE,SP,9,0
+220643,Sônia Guajajara,PSOL,SP,9,2
+220644,Rosangela Moro,PL,SP,9,0
+220645,Erika Hilton,PSOL,SP,8,13
+220646,Felipe Becari,PODE,SP,8,1
+220647,Mauricio Neves,PP,SP,5,1
+220648,Marangoni,PODE,SP,8,0
+220649,Delegado da Cunha,UNIÃO,SP,9,0
+220650,Paulo Alexandre Barbosa,PSD,SP,8,4
+220651,Simone Marquetto,PP,SP,4,0
+220652,Delegado Palumbo,PODE,SP,9,1
+220653,Fábio Teruel,MDB,SP,9,1
+220654,Delegado Paulo Bilynskyj,PL,SP,8,8
+220655,Mario Frias,PL,SP,9,8
+220656,Fernanda Pessoa,PSD,CE,9,3
+220657,André Fernandes,PL,CE,9,1
+220658,Luiz Gastão,PSD,CE,8,9
+220660,Yury Bruno,MDB,CE,8,2
+220661,Matheus Noronha,PL,CE,9,0
+220662,Lucas Ramos,PSB,PE,7,1
+220663,Eriberto Medeiros,PSB,PE,5,0
+220664,Guilherme Uchoa,PSD,PE,8,0
+220665,Clarissa Tércio,PP,PE,8,1
+220666,Coronel Meira,PL,PE,7,1
+220667,Pedro Campos,PSB,PE,9,4
+220668,Maria Arraes,PSB,PE,9,3
+220669,Lula da Fonte,PP,PE,7,1
+220670,Iza Arruda,MDB,PE,9,1
+220671,Dilvanda Faro,PT,PA,8,2
+220672,Henderson Pinto,UNIÃO,PA,7,0
+220673,Delegado Caveira,PL,PA,8,0
+220674,Dra. Alessandra Haber,PODE,PA,8,1
+220675,Antônio Doido,MDB,PA,9,0
+220676,Andreia Siqueira,PSB,PA,8,0
+220677,Keniston Braga,MDB,PA,7,0
+220681,Fábio Macedo,PODE,MA,9,0
+220682,Tadeu Veneri,PT,PR,8,2
+220683,Beto Richa,PSDB,PR,9,0
+220684,Tião Medeiros,PP,PR,7,2
+220685,Paulo Litro,UNIÃO,PR,8,0
+220686,Duarte Jr.,AVANTE,MA,9,1
+220687,Márcio Honaiser,SOLIDARIEDADE,MA,7,0
+220688,Dr. Francisco,PT,PI,9,0
+220689,Detinha,PL,MA,9,0
+220690,Capitão Alden,PL,BA,9,12
+220691,Diego Coronel,REPUBLICANOS,BA,9,2
+220692,Dal Barreto,UNIÃO,BA,9,0
+220693,Roberta Roma,PL,BA,6,0
+220694,Ricardo Maia,MDB,BA,8,1
+220695,Rogéria Santos,REPUBLICANOS,BA,9,7
+220696,Ivoneide Caetano,PT,BA,9,3
+220697,Jadyel Alencar,REPUBLICANOS,PI,8,1
+220698,Beto Preto,PSD,PR,8,1
+220699,Castro Neto,MDB,PI,5,1
+220700,Florentino Neto,PT,PI,9,1
+220701,Delegado Matheus Laiola,UNIÃO,PR,9,1
+220702,Geraldo Mendes,UNIÃO,PR,9,0
+220703,Neto Carletto,AVANTE,BA,8,0
+220704,Carol Dartora,PT,PR,7,3
+220706,Padovani,PP,PR,7,1
+220707,Amanda Gentil,PP,MA,8,3
+220708,Gabriel Nunes,PSD,BA,9,0
+220712,Fausto Jr.,UNIÃO,AM,9,0
+220713,Saullo Vianna,MDB,AM,8,0
+220714,Adail Filho,MDB,AM,9,0
+220715,Amom Mandel,REPUBLICANOS,AM,8,0
+221148,Alfredinho,PT,SP,9,2
+221328,Adilson Barroso,PL,SP,7,0
+221329,Ricardo Abrão,PSDB,RJ,9,0
+221338,Professora Luciene Cavalcante,PSOL,SP,8,8
+224117,Gabriel Mota,UNIÃO,RR,6,0
+224333,Welter,PT,PR,7,4
+225846,Itamar Paim,PL,PR,8,0
+226075,Priscila Costa,PL,CE,9,17
+226837,Saulo Pedroso,PSD,SP,6,0
+227991,Dr Flávio,PL,RJ,8,0
+230765,Enfermeira Rejane,PCdoB,RJ,2,0
+230767,Rodrigo da Zaeli,PL,MT,9,4
+230768,Zé Adriano,PP,AC,8,6
+230957,João Cury,MDB,SP,7,0
+233218,Nelinho Freitas,MDB,CE,2,0
+233592,Paulo Lemos,PT,AP,9,0
+233594,Rafael Fera,PODE,RO,7,0

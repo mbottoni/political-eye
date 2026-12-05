@@ -1,8 +1,8 @@
 deputado_id,nome,partido,uf,n_votes,n_authored
 1532,MANUEL DOMINGOS,,,0,4
-62881,Danilo Forte,PP,CE,10,1
+62881,Danilo Forte,PP,CE,10,2
 66385,Julio Arcoverde,PP,PI,4,2
-66828,Fausto Pinato,UNIÃO,SP,12,6
+66828,Fausto Pinato,UNIÃO,SP,12,9
 69871,Bacelar,PV,BA,12,7
 72442,Felipe Carreras,PSB,PE,11,14
 73433,Arlindo Chinaglia,PT,SP,11,23
@@ -12,7 +12,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 73588,Mauro Benevides,,,0,1
 73604,Rui Falcão,PT,SP,12,10
 73692,Osmar Terra,PL,RS,12,10
-73701,Benedita da Silva,PT,RJ,12,23
+73701,Benedita da Silva,PT,RJ,12,24
 73768,Dilceu Sperafico,PP,PR,12,1
 73778,Luiz Carlos Hauly,PODE,PR,11,16
 73788,Ricardo Barros,PP,PR,11,11
@@ -21,7 +21,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 74041,Luiz Couto,PT,PB,11,17
 74043,Wellington Roberto,PSD,PB,12,0
 74044,Wilson Santiago,REPUBLICANOS,PB,12,0
-74057,Alice Portugal,PCdoB,BA,12,45
+74057,Alice Portugal,PCdoB,BA,12,47
 74060,Daniel Almeida,PCdoB,BA,12,23
 74075,Elcione Barbalho,MDB,PA,12,0
 74079,José Priante,MDB,PA,10,0
@@ -40,25 +40,25 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 74317,Júlio Cesar,PSD,PI,10,2
 74356,Silas Câmara,REPUBLICANOS,AM,10,1
 74371,Rubens Otoni,PT,GO,10,10
-74374,Geraldo Resende,UNIÃO,MS,12,26
+74374,Geraldo Resende,UNIÃO,MS,12,27
 74376,Vander Loubet,PT,MS,11,32
 74383,Giacobo,PSD,PR,3,0
 74398,Maria do Rosário,PT,RS,12,53
-74400,Paulo Pimenta,PT,RS,12,23
+74400,Paulo Pimenta,PT,RS,12,24
 74428,Mendonça Filho,PL,PE,0,9
 74467,Damião Feliciano,UNIÃO,PB,11,0
 74478,Luciano Bivar,MDB,PE,10,0
 74537,Claudio Cajado,PP,BA,12,6
 74550,João Leão,PP,BA,11,0
-74554,José Rocha,UNIÃO,BA,12,16
+74554,José Rocha,UNIÃO,BA,12,18
 74574,Paulo Magalhães,PSD,BA,12,3
 74581,Gilmar Machado,PT,MG,11,13
 74585,Lincoln Portela,PL,MG,11,1
 74646,Aécio Neves,PSDB,MG,4,2
 74784,Luiza Erundina,PSOL,SP,12,9
 74848,Jandira Feghali,PCdoB,RJ,12,20
-74856,Laura Carneiro,PSD,RJ,11,76
-74858,Lindbergh Farias,PT,RJ,11,13
+74856,Laura Carneiro,PSD,RJ,11,77
+74858,Lindbergh Farias,PT,RJ,11,14
 80815,Leo Prates,REPUBLICANOS,BA,12,2
 81055,Márcio Jerry,PCdoB,MA,12,12
 88256,Clodoaldo Magalhães,PV,PE,12,49
@@ -66,7 +66,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 92102,Leur Lomanto Júnior,UNIÃO,BA,12,10
 92699,Fernando Monteiro,PSD,PE,12,2
 92776,Stefano Aguiar,PSD,MG,10,0
-98057,Lafayette de Andrada,PL,MG,11,6
+98057,Lafayette de Andrada,PL,MG,11,8
 98148,Cobalchini,MDB,SC,11,6
 98615,Ismael,PL,SC,7,3
 104552,Socorro Neri,PP,AC,12,12
@@ -78,7 +78,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 122974,Pedro Lucas Fernandes,UNIÃO,MA,11,15
 123086,Átila Lira,PP,PI,10,6
 123756,Antônia Lúcia,MDB,AC,11,11
-133439,André Figueiredo,PDT,CE,12,38
+133439,André Figueiredo,PDT,CE,12,40
 133810,Marcelo Moraes,PL,RS,5,4
 136811,Afonso Hamm,PP,RS,7,5
 137070,Vicentinho Júnior,PSDB,TO,12,0
@@ -98,11 +98,11 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 141485,Luiz Carlos Busato,UNIÃO,RS,12,6
 141487,Luiz Fernando Faria,UNIÃO,MG,11,2
 141488,Paulo Teixeira,PT,SP,11,10
-141516,Paulo Abi-Ackel,PSDB,MG,12,0
+141516,Paulo Abi-Ackel,PSDB,MG,12,1
 141518,Paulinho da Força,SOLIDARIEDADE,SP,6,0
-141531,Rodrigo de Castro,UNIÃO,MG,12,6
+141531,Rodrigo de Castro,UNIÃO,MG,12,8
 141533,Rodrigo Rollemberg,PSB,DF,12,15
-141555,Vinicius Carvalho,PL,SP,10,6
+141555,Vinicius Carvalho,PL,SP,10,7
 143084,Tiago Dimas,PODE,TO,12,6
 143632,Domingos Neto,PSD,CE,11,6
 150418,Márcio Marinho,REPUBLICANOS,BA,11,42
@@ -112,7 +112,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 156190,Marcel van Hattem,NOVO,RS,12,7
 157130,Túlio Gadêlha,PSD,PE,11,6
 160161,Marcelo Queiroz,PSDB,RJ,12,1
-160508,Afonso Florence,PT,BA,10,11
+160508,Afonso Florence,PT,BA,10,13
 160510,Luis Tibé,AVANTE,MG,11,0
 160512,Aureo Ribeiro,SOLIDARIEDADE,RJ,12,50
 160517,Paulo Folletto,PSB,ES,11,2
@@ -129,7 +129,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 160559,Alceu Moreira,MDB,RS,12,9
 160561,Missionário José Olimpio,PL,SP,11,0
 160569,Waldenor Pereira,PT,BA,12,13
-160575,Erika Kokay,PT,DF,11,31
+160575,Erika Kokay,PT,DF,11,36
 160588,Diego Andrade,PSD,MG,9,9
 160591,Vinicius Gurgel,PL,AP,12,0
 160592,Zeca Dirceu,PT,PR,12,9
@@ -137,7 +137,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 160599,Dimas Fabiano,PP,MG,12,0
 160600,Arthur Oliveira Maia,UNIÃO,BA,11,1
 160601,Pr. Marco Feliciano,PL,SP,12,9
-160604,Pedro Uczai,PT,SC,11,55
+160604,Pedro Uczai,PT,SC,11,56
 160610,Valmir Assunção,PT,BA,11,10
 160621,Sandro Alex,PSD,PR,12,0
 160629,Romero Rodrigues,PODE,PB,12,4
@@ -152,9 +152,9 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 160674,Hugo Motta,REPUBLICANOS,PB,10,0
 160758,Domingos Sávio,PL,MG,11,8
 160976,Tiririca,PSD,SP,11,0
-161440,Pezenti,MDB,SC,12,10
+161440,Pezenti,MDB,SC,12,12
 161550,Emidinho Madeira,PL,MG,11,1
-162067,Kiko Celeguim,PT,SP,2,25
+162067,Kiko Celeguim,PT,SP,2,27
 162332,Luiz Nishimori,PSD,PR,9,3
 165470,Rodrigo Valadares,PL,SE,12,9
 166402,Magda Mofatto,PL,GO,12,0
@@ -168,18 +168,18 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 178835,Afonso Motta,PDT,RS,8,1
 178843,Marx Beltrão,UNIÃO,AL,9,0
 178854,Elmar Nascimento,UNIÃO,BA,9,0
-178857,Jorge Solla,PT,BA,6,21
+178857,Jorge Solla,PT,BA,6,22
 178858,Mário Negromonte Jr.,PSB,BA,12,1
 178860,Paulo Azi,UNIÃO,BA,10,0
 178866,Luizianne Lins,REDE,CE,11,5
-178871,Evair Vieira de Melo,REPUBLICANOS,ES,12,95
-178873,Helder Salomão,PT,ES,12,36
+178871,Evair Vieira de Melo,REPUBLICANOS,ES,12,99
+178873,Helder Salomão,PT,ES,12,38
 178876,Célio Silveira,MDB,GO,10,1
 178881,Aluisio Mendes,REPUBLICANOS,MA,11,6
 178882,André Fufuca,PP,MA,7,0
-178884,Hildo Rocha,MDB,MA,11,21
+178884,Hildo Rocha,MDB,MA,11,24
 178886,Juscelino Filho,PSDB,MA,12,5
-178887,Rubens Pereira Júnior,PT,MA,12,28
+178887,Rubens Pereira Júnior,PT,MA,12,31
 178895,Misael Varella,PSD,MG,12,0
 178896,Newton Cardoso Jr,MDB,MG,11,0
 178905,Fabio Garcia,UNIÃO,MT,10,0
@@ -187,16 +187,16 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 178910,Joaquim Passarinho,PL,PA,12,8
 178927,Aliel Machado,PV,PR,8,1
 178929,Diego Garcia,UNIÃO,PR,12,16
-178931,Luciano Ducci,PSB,PR,12,0
+178931,Luciano Ducci,PSB,PR,12,1
 178933,Sergio Souza,MDB,PR,10,0
-178934,Toninho Wandscheer,PP,PR,12,2
+178934,Toninho Wandscheer,PP,PR,12,3
 178937,Altineu Côrtes,PL,RJ,8,245
 178943,Marcos Soares,PSDB,RJ,12,0
 178945,Rosangela Gomes,REPUBLICANOS,RJ,12,1
 178946,Soraya Santos,PL,RJ,10,5
 178947,Sóstenes Cavalcante,PL,RJ,7,115
 178954,Lucio Mosquini,PL,RO,8,3
-178962,Carlos Gomes,REPUBLIC,RS,0,2
+178962,Carlos Gomes,REPUBLIC,RS,0,3
 178963,Covatti Filho,PP,RS,10,5
 178964,Heitor Schuch,PSD,RS,12,5
 178966,Geovania de Sá,REPUBLICANOS,SC,11,36
@@ -205,7 +205,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 178975,Baleia Rossi,MDB,SP,6,2
 178983,Marcio Alvino,PL,SP,11,0
 178985,Miguel Lombardi,PL,SP,12,0
-178986,Nilto Tatto,PT,SP,12,39
+178986,Nilto Tatto,PT,SP,12,40
 178987,Orlando Silva,PCdoB,SP,9,5
 178989,Renata Abreu,PODE,SP,12,0
 178992,Vitor Lippi,PSD,SP,11,5
@@ -231,7 +231,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 204367,Daniel Freitas,PL,SC,11,7
 204368,Fabio Schiochet,UNIÃO,SC,12,0
 204369,Caroline de Toni,PL,SC,12,12
-204372,Julio Cesar Ribeiro,REPUBLICANOS,DF,12,66
+204372,Julio Cesar Ribeiro,REPUBLICANOS,DF,12,68
 204374,Bia Kicis,PL,DF,12,29
 204378,Coronel Chrisóstomo,PL,RO,12,5
 204379,Acácio Favacho,MDB,AP,10,1
@@ -240,18 +240,18 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 204390,Professor Alcides,PSDB,GO,10,0
 204391,José Nelto,UNIÃO,GO,12,0
 204394,Gervásio Maia,PCdoB,PB,12,1
-204395,Pedro Lupion,REPUBLICANOS,PR,10,11
-204396,Vermelho,PL,PR,9,3
+204395,Pedro Lupion,REPUBLICANOS,PR,10,12
+204396,Vermelho,PL,PR,9,4
 204398,Felipe Francischini,PODE,PR,12,11
 204404,Lucas Redecker,PSD,RS,12,5
 204406,Pedro Westphalen,PP,RS,11,9
-204407,Fernanda Melchionna,PSOL,RS,12,25
+204407,Fernanda Melchionna,PSOL,RS,12,27
 204408,Gustinho Ribeiro,PP,SE,12,2
 204409,Daniel Trzeciak,PSDB,RS,11,3
 204410,Luisa Canziani,UNIÃO,PR,11,1
 204411,Filipe Barros,PL,PR,8,0
 204412,Dr. Zacharias Calil,MDB,GO,12,8
-204416,Sanderson,PL,RS,12,121
+204416,Sanderson,PL,RS,12,127
 204419,Glaustin da Fokus,PODE,GO,11,0
 204423,André Ferreira,PL,PE,12,0
 204425,Silvio Costa Filho,REPUBLICANOS,PE,12,0
@@ -269,53 +269,53 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 204456,Gutemberg Reis,MDB,RJ,12,10
 204457,Juninho do Pneu,PSDB,RJ,12,1
 204459,Daniela do Waguinho,REPUBLICANOS,RJ,12,0
-204460,Carlos Jordy,PL,RJ,12,19
+204460,Carlos Jordy,PL,RJ,12,20
 204462,Chris Tonietto,PL,RJ,12,171
-204464,Talíria Petrone,PSOL,RJ,12,16
+204464,Talíria Petrone,PSOL,RJ,12,17
 204472,José Medeiros,PL,MT,12,64
 204473,General Girão,PL,RN,12,6
 204474,Juarez Costa,REPUBLICANOS,MT,10,0
 204479,Nicoletti,PL,RR,12,1
-204480,Rogério Correia,PT,MG,11,31
+204480,Rogério Correia,PT,MG,11,32
 204481,Dr. Jaziel,PL,CE,11,2
 204482,Euclydes Pettersen,REPUBLICANOS,MG,4,0
 204485,Luiz Carlos Motta,PL,SP,10,3
-204486,Mauro Benevides Filho,UNIÃO,CE,12,8
-204488,Célio Studart,PSD,CE,12,3
+204486,Mauro Benevides Filho,UNIÃO,CE,12,10
+204488,Célio Studart,PSD,CE,12,4
 204489,Robério Monteiro,PSB,CE,12,0
 204491,Gilberto Abramo,REPUBLICANOS,MG,10,4
-204492,Paulo Guedes,PT,MG,12,28
+204492,Paulo Guedes,PT,MG,12,29
 204494,Fred Costa,PRD,MG,8,6
 204495,Airton Faleiro,PT,PA,12,14
 204496,Celso Sabino,PDT,PA,12,0
 204497,Júnior Ferrari,PSD,PA,6,1
 204498,Olival Marques,PODE,PA,12,0
-204501,Alencar Santana,PT,SP,10,41
-204504,Cezinha de Madureira,PL,SP,7,14
+204501,Alencar Santana,PT,SP,10,42
+204504,Cezinha de Madureira,PL,SP,7,16
 204506,Marcos Pereira,REPUBLICANOS,SP,10,0
 204508,Igor Timo,UNIÃO,MG,12,0
 204511,David Soares,PODE,SP,9,0
 204512,Delegado Marcelo Freitas,UNIÃO,MG,12,5
 204515,André Janones,REDE,MG,12,2
-204517,Zé Vitor,PL,MG,8,24
+204517,Zé Vitor,PL,MG,8,25
 204518,Dr. Frederico,PL,MG,12,0
 204520,Junio Amaral,PL,MG,12,7
-204524,Pinheirinho,PP,MG,5,1
+204524,Pinheirinho,PP,MG,5,2
 204525,Rosana Valle,PL,SP,12,3
-204526,Luiz Philippe de Orleans e Bragança,PL,SP,9,14
-204528,Adriana Ventura,NOVO,SP,12,27
+204526,Luiz Philippe de Orleans e Bragança,PL,SP,9,15
+204528,Adriana Ventura,NOVO,SP,12,31
 204531,Guilherme Derrite,PP,SP,12,1
 204533,Idilvan Alencar,PSB,CE,12,1
-204534,Tabata Amaral,PSB,SP,11,17
-204535,Sâmia Bomfim,PSOL,SP,12,71
+204534,Tabata Amaral,PSB,SP,11,19
+204535,Sâmia Bomfim,PSOL,SP,12,75
 204536,Kim Kataguiri,MISSÃO,SP,12,19
 204539,Hercílio Coelho Diniz,MDB,MG,12,1
-204540,Maria Rosas,REPUBLICANOS,SP,12,43
+204540,Maria Rosas,REPUBLICANOS,SP,12,65
 204541,Eduardo Bismarck,PV,CE,12,9
-204549,AJ Albuquerque,PP,CE,11,1
+204549,AJ Albuquerque,PP,CE,11,2
 204550,Júnior Mano,PSB,CE,8,1
 204553,Pastor Sargento Isidório,AVANTE,BA,12,7
-204557,Sidney Leite,PSD,AM,12,33
+204557,Sidney Leite,PSD,AM,12,47
 204559,Zé Neto,PT,BA,12,8
 204560,Adolfo Viana,PSDB,BA,9,57
 204563,Josimar Maranhãozinho,PL,MA,12,0
@@ -327,17 +327,17 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 204574,Junior Lourenço,MDB,MA,6,0
 205476,Charles Fernandes,PSD,BA,12,5
 205550,Jorge Braz,REPUBLICANOS,RJ,12,0
-206018,Célia Xakriabá,PSOL,MG,11,35
+206018,Célia Xakriabá,PSOL,MG,11,37
 209189,Joseildo Ramos,PT,BA,10,9
-209787,Nikolas Ferreira,PL,MG,9,28
+209787,Nikolas Ferreira,PL,MG,9,31
 210989,Bruno Farias,REPUBLICANOS,MG,12,1
 213762,Carla Dickson,PL,RN,11,6
 214694,Jorge Goetten,REPUBLICANOS,SC,11,2
 215043,Josivaldo JP,UNIÃO,MA,12,3
 220526,Gilvan da Federal,PL,ES,12,2
-220527,Jack Rocha,PT,ES,12,28
+220527,Jack Rocha,PT,ES,12,29
 220528,Dr. Victor Linhalis,PSB,ES,12,0
-220529,Gilson Daniel,PODE,ES,12,28
+220529,Gilson Daniel,PODE,ES,12,31
 220530,Messias Donato,UNIÃO,ES,12,47
 220532,Rafael Prudente,MDB,DF,9,1
 220533,Prof. Reginaldo Veras,PV,DF,12,2
@@ -361,19 +361,19 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220553,Denise Pessôa,PT,RS,12,19
 220554,Alexandre Lindenmeyer,PT,RS,11,38
 220555,Daiana Santos,PCdoB,RS,11,11
-220556,Ana Paula Lima,PT,SC,10,24
+220556,Ana Paula Lima,PT,SC,10,25
 220557,Daniela Reinehr,PL,SC,12,13
 220558,Zé Trovão,PL,SC,12,15
-220559,Julia Zanatta,PL,SC,11,110
-220560,Thiago de Joaldo,REPUBLICANOS,SE,9,13
+220559,Julia Zanatta,PL,SC,11,112
+220560,Thiago de Joaldo,REPUBLICANOS,SE,9,14
 220561,Delegada Katarina,PSD,SE,12,1
 220563,Icaro de Valmir,REPUBLICANOS,SE,11,5
 220564,Yandra Moura,UNIÃO,SE,12,0
 220565,Delegada Adriana Accorsi,PT,GO,2,13
 220566,Lêda Borges,REPUBLICANOS,GO,11,7
 220567,Jeferson Rodrigues,PSDB,GO,12,0
-220568,Gustavo Gayer,PL,GO,12,40
-220569,Silvye Alves,UNIÃO,GO,11,47
+220568,Gustavo Gayer,PL,GO,12,41
+220569,Silvye Alves,UNIÃO,GO,11,49
 220570,Dr. Ismael Alexandrino,PSD,GO,10,5
 220571,Daniel Agrobom,PSD,GO,12,28
 220572,Marussa Boldrin,REPUBLICANOS,GO,9,25
@@ -389,7 +389,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220586,Rafael Brito,MDB,AL,11,17
 220588,Roberto Duarte,REPUBLICANOS,AC,12,4
 220589,Eduardo Velloso,SOLIDARIEDADE,AC,12,1
-220590,Coronel Ulysses,UNIÃO,AC,12,0
+220590,Coronel Ulysses,UNIÃO,AC,12,1
 220591,Meire Serafim,UNIÃO,AC,12,0
 220592,Zezinho Barbary,PP,AC,11,0
 220594,Coronel Assis,PL,MT,10,6
@@ -406,9 +406,9 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220608,Cristiane Lopes,PODE,RO,12,0
 220609,Maurício Carvalho,UNIÃO,RO,10,5
 220610,Dr. Fernando Máximo,PL,RO,10,1
-220611,General Pazuello,PL,RJ,12,31
+220611,General Pazuello,PL,RJ,12,32
 220612,Bebeto,PP,RJ,12,12
-220613,Roberto Monteiro Pai,PL,RJ,12,2
+220613,Roberto Monteiro Pai,PL,RJ,12,5
 220614,Dr. Daniel Soranz,PSD,RJ,12,5
 220615,Pastor Henrique Vieira,PSOL,RJ,12,29
 220616,Luciano Vieira,PSDB,RJ,12,1
@@ -417,26 +417,26 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220620,Rosângela Reis,PL,MG,12,0
 220621,Sargento Gonçalves,PL,RN,12,10
 220622,Nely Aquino,PODE,MG,12,3
-220623,Duda Salabert,PSOL,MG,10,30
+220623,Duda Salabert,PSOL,MG,10,31
 220624,Robinson Faria,PP,RN,11,0
-220625,Delegada Ione,PL,MG,12,11
+220625,Delegada Ione,PL,MG,12,15
 220626,Rafael Simoes,UNIÃO,MG,11,4
 220628,Mauricio do Vôlei,PL,MG,12,1
-220629,Dandara,PT,MG,12,23
+220629,Dandara,PT,MG,12,24
 220630,Pedro Aihara,PP,MG,11,0
 220631,Samuel Viana,UNIÃO,MG,12,0
 220632,Ana Pimentel,PT,MG,11,17
 220633,Ricardo Salles,NOVO,SP,9,2
-220635,Bruno Ganem,PODE,SP,11,17
+220635,Bruno Ganem,PODE,SP,11,19
 220637,Marina Silva,REDE,SP,11,0
 220638,Antonio Carlos Rodrigues,PODE,SP,12,0
-220640,Juliana Cardoso,PT,SP,11,39
-220641,Rodrigo Gambale,PODE,SP,12,10
+220640,Juliana Cardoso,PT,SP,11,41
+220641,Rodrigo Gambale,PODE,SP,12,12
 220642,Delegado Bruno Lima,PODE,SP,12,2
 220643,Sônia Guajajara,PSOL,SP,10,10
 220644,Rosangela Moro,PL,SP,12,3
 220645,Erika Hilton,PSOL,SP,11,31
-220646,Felipe Becari,PODE,SP,12,10
+220646,Felipe Becari,PODE,SP,12,13
 220647,Mauricio Neves,PP,SP,3,6
 220648,Marangoni,PODE,SP,9,6
 220649,Delegado da Cunha,UNIÃO,SP,8,0
@@ -448,13 +448,13 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220655,Mario Frias,PL,SP,10,0
 220656,Fernanda Pessoa,PSD,CE,11,2
 220657,André Fernandes,PL,CE,12,6
-220658,Luiz Gastão,PSD,CE,12,25
-220660,Yury Bruno,MDB,CE,10,1
+220658,Luiz Gastão,PSD,CE,12,26
+220660,Yury Bruno,MDB,CE,10,2
 220661,Matheus Noronha,PL,CE,12,0
 220662,Lucas Ramos,PSB,PE,6,13
 220663,Eriberto Medeiros,PSB,PE,12,0
 220664,Guilherme Uchoa,PSD,PE,12,2
-220665,Clarissa Tércio,PP,PE,12,55
+220665,Clarissa Tércio,PP,PE,12,57
 220666,Coronel Meira,PL,PE,1,6
 220667,Pedro Campos,PSB,PE,11,4
 220668,Maria Arraes,PSB,PE,12,6
@@ -470,13 +470,13 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220681,Fábio Macedo,PODE,MA,12,0
 220682,Tadeu Veneri,PT,PR,11,8
 220683,Beto Richa,PSDB,PR,12,1
-220684,Tião Medeiros,PP,PR,12,9
+220684,Tião Medeiros,PP,PR,12,11
 220685,Paulo Litro,UNIÃO,PR,12,0
 220686,Duarte Jr.,AVANTE,MA,7,5
 220687,Márcio Honaiser,SOLIDARIEDADE,MA,12,10
 220688,Dr. Francisco,PT,PI,12,5
 220689,Detinha,PL,MA,12,2
-220690,Capitão Alden,PL,BA,12,100
+220690,Capitão Alden,PL,BA,12,103
 220691,Diego Coronel,REPUBLICANOS,BA,12,4
 220692,Dal Barreto,UNIÃO,BA,12,1
 220694,Ricardo Maia,MDB,BA,12,0
@@ -486,7 +486,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220698,Beto Preto,PSD,PR,12,9
 220699,Castro Neto,MDB,PI,11,28
 220700,Florentino Neto,PT,PI,12,5
-220701,Delegado Matheus Laiola,UNIÃO,PR,12,9
+220701,Delegado Matheus Laiola,UNIÃO,PR,12,10
 220702,Geraldo Mendes,UNIÃO,PR,12,3
 220703,Neto Carletto,AVANTE,BA,11,9
 220704,Carol Dartora,PT,PR,10,24
@@ -507,8 +507,8 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 226075,Priscila Costa,PL,CE,12,7
 226837,Saulo Pedroso,PSD,SP,3,3
 227991,Dr Flávio,PL,RJ,12,0
-230765,Enfermeira Rejane,PCdoB,RJ,12,8
-230767,Rodrigo da Zaeli,PL,MT,12,24
+230765,Enfermeira Rejane,PCdoB,RJ,12,9
+230767,Rodrigo da Zaeli,PL,MT,12,25
 230768,Zé Adriano,PP,AC,12,13
 230957,João Cury,MDB,SP,11,7
 233592,Paulo Lemos,PT,AP,12,13

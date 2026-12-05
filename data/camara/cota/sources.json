@@ -38,13 +38,13 @@
   "cota-2025": {
     "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
     "size": 6933655,
-    "etag": "\"6b0a771b-69cc97\"",
-    "last_modified": "Sat, 28 Nov 2026 06:39:23 GMT"
+    "etag": "\"6b13b0f8-69cc97\"",
+    "last_modified": "Sat, 05 Dec 2026 06:36:40 GMT"
   },
   "cota-2026": {
     "url": "https://www.camara.leg.br/cotas/Ano-2026.csv.zip",
-    "size": 4842165,
-    "etag": "\"6b0a7719-49e2b5\"",
-    "last_modified": "Sat, 28 Nov 2026 06:39:21 GMT"
+    "size": 4939394,
+    "etag": "\"6b13b0f6-4b5e82\"",
+    "last_modified": "Sat, 05 Dec 2026 06:36:38 GMT"
   }
 }

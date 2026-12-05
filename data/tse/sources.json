@@ -13,9 +13,9 @@
   },
   "consulta_cand_2026": {
     "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
-    "size": 3666453,
-    "etag": "\"37f215-66157ed8064e6\"",
-    "last_modified": "Sat, 28 Nov 2026 15:35:34 GMT"
+    "size": 3672522,
+    "etag": "\"3809ca-661e4bf4e24c3\"",
+    "last_modified": "Sat, 05 Dec 2026 15:35:50 GMT"
   },
   "prestacao_de_contas_eleitorais_candidatos_2018": {
     "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/prestacao_contas/prestacao_de_contas_eleitorais_candidatos_2018.zip",
@@ -31,8 +31,8 @@
   },
   "prestacao_de_contas_eleitorais_candidatos_2026": {
     "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/prestacao_contas/prestacao_de_contas_eleitorais_candidatos_2026.zip",
-    "size": 370281982,
-    "etag": "\"16120dfe-661511f0ab5c3\"",
-    "last_modified": "Sat, 28 Nov 2026 07:28:21 GMT"
+    "size": 375542380,
+    "etag": "\"1662526c-661de05ee55dc\"",
+    "last_modified": "Sat, 05 Dec 2026 07:34:30 GMT"
   }
 }

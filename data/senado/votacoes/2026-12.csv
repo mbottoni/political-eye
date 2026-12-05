@@ -1,0 +1,4 @@
+id,data,sessao,sequencial,tipo_sessao,processo_id,materia,sigla,secreta,resultado,votos_sim,votos_nao,votos_abstencao,descricao
+7121,2026-12-02,594184,4435,DOR,8786193,PEC 1/2025,PEC,0,A,59,1,0,"Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno."
+7122,2026-12-02,594184,4436,DOR,8786193,PEC 1/2025,PEC,0,A,63,0,0,"Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno."
+7123,2026-12-02,594184,4437,DOR,9044129,PL 6461/2019,PL,0,A,35,33,0,"Votação nominal da Emenda nº 16 ao Projeto de Lei nº 6.461, de 2019, destacada."

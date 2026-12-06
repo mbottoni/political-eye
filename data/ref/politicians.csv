@@ -3098,6 +3098,8 @@ camara:204471,tse,10000602512,MARA ROCHA,nome_civil+nascimento
 camara:204471,tse,10001639519,MARA ROCHA,outro_cargo:nome_civil+nascimento
 camara:204471,tse,10002533895,MARA ROCHA,outro_cargo:nome_civil+nascimento
 camara:204472,camara,204472,José Medeiros,
+camara:204472,emendas,3792,JOSE MEDEIROS,nome_parlamentar+mandato
+camara:204472,emendas,4153,JOSE MEDEIROS,nome_parlamentar+mandato
 camara:204472,tse,110000611616,JOSE MEDEIROS,nome_civil+nascimento
 camara:204472,tse,110001612757,JOSÉ MEDEIROS,nome_civil+nascimento
 camara:204472,tse,110002552693,ZÉ MEDEIROS,outro_cargo:nome_civil+nascimento
@@ -6306,7 +6308,6 @@ senado:5108,senado,5108,Cidinho Santos,
 senado:5108,emendas,2968,CIDINHO SANTOS,nome_parlamentar+mandato
 senado:5108,tse,110002551968,CIDINHO SANTOS,nome_civil+uf
 senado:5110,senado,5110,Rodrigues Palma,
-senado:5112,senado,5112,José Medeiros,
 senado:5116,senado,5116,Pedro Chaves,
 senado:5116,tse,120000603770,PEDRO CHAVES,nome_civil+uf
 senado:5132,senado,5132,Dalirio Beber,

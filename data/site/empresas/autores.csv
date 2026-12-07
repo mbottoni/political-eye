@@ -582,7 +582,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3064,Capitão Augusto,parlamentar,PL,SP,d57:178829
 3065,Capitão Fábio Abreu,parlamentar,PSD,PI,d56:178924
 3066,Carlos Andrade,parlamentar,PHS,RR,
-3067,Carlos Gomes,parlamentar,REPUBLIC,RS,d57:178962
+3067,Carlos Gomes,parlamentar,REPUBLICANOS,RS,d57:178962
 3068,Carlos Henrique Gaguim,parlamentar,UNIÃO,TO,d57:178993
 3069,Carlos Marun,parlamentar,PMDB,MS,
 3070,Célio Silveira,parlamentar,MDB,GO,d57:178876
@@ -843,7 +843,7 @@ autor_codigo,nome,tipo,partido,uf,link
 3789,Fernando Bezerra Coelho,parlamentar,MDB,PE,s:5540
 3790,Gladson Cameli,parlamentar,PP,AC,s:4558
 3791,Hélio José,parlamentar,PROS,DF,s:5100
-3792,Jose Medeiros,individual,,,
+3792,José Medeiros,parlamentar,PL,MT,d57:204472
 3793,Lasier Martins,parlamentar,PODE,RS,s:5533
 3794,Omar Aziz,parlamentar,PSD,AM,s:5525
 3795,Otto Alencar,parlamentar,PSD,BA,s:5523
@@ -1146,7 +1146,7 @@ autor_codigo,nome,tipo,partido,uf,link
 4150,João H. Campos,parlamentar,PSB,PE,d56:204429
 4151,Joenia Wapichana,parlamentar,REDE,RR,d56:204468
 4152,Jorge Braz,parlamentar,REPUBLICANOS,RJ,d57:205550
-4153,Jose Medeiros,individual,,,
+4153,José Medeiros,parlamentar,PL,MT,d57:204472
 4154,Juarez Costa,parlamentar,REPUBLICANOS,MT,d57:204474
 4155,Kim Kataguiri,parlamentar,MISSÃO,SP,d57:204536
 4156,Léo Motta,parlamentar,REPUBLICANOS,MG,d56:204547

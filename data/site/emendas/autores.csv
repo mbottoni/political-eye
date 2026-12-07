@@ -858,6 +858,7 @@ autor_codigo,pessoa,partido,uf,casa,nome
 3789,senado:5540,MDB,PE,senado,FERNANDO BEZERRA COELHO
 3790,camara:141446,PP,AC,senado,GLADSON CAMELI
 3791,senado:5100,PROS,DF,senado,HELIO JOSE
+3792,camara:204472,PL,MT,camara,José Medeiros
 3793,senado:5533,PODE,RS,senado,LASIER MARTINS
 3794,senado:5525,PSD,AM,senado,OMAR AZIZ
 3795,senado:5523,PSD,BA,senado,OTTO ALENCAR
@@ -1158,6 +1159,7 @@ autor_codigo,pessoa,partido,uf,casa,nome
 4150,camara:204429,PSB,PE,camara,João H. Campos
 4151,camara:204468,REDE,RR,camara,Joenia Wapichana
 4152,camara:205550,REPUBLICANOS,RJ,camara,Jorge Braz
+4153,camara:204472,PL,MT,camara,José Medeiros
 4154,camara:204474,REPUBLICANOS,MT,camara,Juarez Costa
 4155,camara:204536,MISSÃO,SP,camara,Kim Kataguiri
 4156,camara:204547,REPUBLICANOS,MG,camara,Léo Motta

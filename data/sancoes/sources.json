@@ -1,30 +1,30 @@
 {
   "acordos-leniencia": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/acordos-leniencia/20261210_AcordosLeniencia.zip",
-    "size": 40672,
-    "etag": "\"a77278bc14f435d2cbdea59ce170286b\"",
-    "last_modified": "Thu, 10 Dec 2026 21:16:03 GMT",
-    "date": "2026-12-10"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/acordos-leniencia/20261211_AcordosLeniencia.zip",
+    "size": 40668,
+    "etag": "\"b2b6603f93e1296a7a11d5150a516ff7\"",
+    "last_modified": "Fri, 11 Dec 2026 21:18:30 GMT",
+    "date": "2026-12-11"
   },
   "ceis": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/ceis/20261210_CEIS.zip",
-    "size": 3406009,
-    "etag": "\"2c7f5a54471a19b412a7e514c856a217\"",
-    "last_modified": "Thu, 10 Dec 2026 21:15:50 GMT",
-    "date": "2026-12-10"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/ceis/20261211_CEIS.zip",
+    "size": 3484282,
+    "etag": "\"02438b6c6ec8ffdbe7938347f174d93f\"",
+    "last_modified": "Fri, 11 Dec 2026 21:18:17 GMT",
+    "date": "2026-12-11"
   },
   "cepim": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cepim/20261209_CEPIM.zip",
-    "size": 80079,
-    "etag": "\"b8a6573bbc3755f00f0dc8a8bdbdec4e\"",
-    "last_modified": "Thu, 10 Dec 2026 13:37:34 GMT",
-    "date": "2026-12-09"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cepim/20261210_CEPIM.zip",
+    "size": 80125,
+    "etag": "\"d012746388638ee7f4647ea41dbaa413\"",
+    "last_modified": "Fri, 11 Dec 2026 13:36:34 GMT",
+    "date": "2026-12-10"
   },
   "cnep": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cnep/20261210_CNEP.zip",
-    "size": 208396,
-    "etag": "\"7266ef108dc81477f033626a6e605e4e\"",
-    "last_modified": "Thu, 10 Dec 2026 21:15:54 GMT",
-    "date": "2026-12-10"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cnep/20261211_CNEP.zip",
+    "size": 211333,
+    "etag": "\"993f09919a62d4b881352f6d4b4e445b\"",
+    "last_modified": "Fri, 11 Dec 2026 21:18:22 GMT",
+    "date": "2026-12-11"
   }
 }

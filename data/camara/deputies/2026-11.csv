@@ -172,7 +172,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 178858,Mário Negromonte Jr.,PSB,BA,12,1
 178860,Paulo Azi,UNIÃO,BA,10,0
 178866,Luizianne Lins,REDE,CE,11,5
-178871,Evair Vieira de Melo,REPUBLICANOS,ES,12,99
+178871,Evair Vieira de Melo,REPUBLICANOS,ES,12,102
 178873,Helder Salomão,PT,ES,12,38
 178876,Célio Silveira,MDB,GO,10,1
 178881,Aluisio Mendes,REPUBLICANOS,MA,11,6
@@ -205,7 +205,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 178975,Baleia Rossi,MDB,SP,6,2
 178983,Marcio Alvino,PL,SP,11,0
 178985,Miguel Lombardi,PL,SP,12,0
-178986,Nilto Tatto,PT,SP,12,40
+178986,Nilto Tatto,PT,SP,12,41
 178987,Orlando Silva,PCdoB,SP,9,5
 178989,Renata Abreu,PODE,SP,12,0
 178992,Vitor Lippi,PSD,SP,11,5
@@ -235,7 +235,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 204374,Bia Kicis,PL,DF,12,29
 204378,Coronel Chrisóstomo,PL,RO,12,5
 204379,Acácio Favacho,MDB,AP,10,1
-204387,Sargento Fahur,PL,PR,12,15
+204387,Sargento Fahur,PL,PR,12,21
 204388,Bibo Nunes,PL,RS,11,13
 204390,Professor Alcides,PSDB,GO,10,0
 204391,José Nelto,UNIÃO,GO,12,0
@@ -358,7 +358,7 @@ deputado_id,nome,partido,uf,n_votes,n_authored
 220550,Mauricio Marcon,PL,RS,12,7
 220551,Franciane Bayer,REPUBLICANOS,RS,12,17
 220552,Zucco,PL,RS,11,3
-220553,Denise Pessôa,PT,RS,12,19
+220553,Denise Pessôa,PT,RS,12,20
 220554,Alexandre Lindenmeyer,PT,RS,11,38
 220555,Daiana Santos,PCdoB,RS,11,11
 220556,Ana Paula Lima,PT,SC,10,25

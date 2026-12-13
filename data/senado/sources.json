@@ -62,14 +62,14 @@
   "autoria-2025": {
     "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoParlamentarAutor=<code>&dataInicioApresentacao=2025-01-01&dataFimApresentacao=2025-12-31",
     "files": 126,
-    "size": 8716242,
-    "sha256": "f9ebf0a063c2d1866e939d3ff221d8fd2187050f337ac1036f8d4d938c7a1fe2"
+    "size": 8718979,
+    "sha256": "c98214d6dc9899e826db12c408efb7077487d3a633223586ac7bed30a7917355"
   },
   "autoria-2026": {
     "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoParlamentarAutor=<code>&dataInicioApresentacao=2026-01-01&dataFimApresentacao=2026-12-31",
     "files": 126,
-    "size": 5662687,
-    "sha256": "d70230f8ec207484bcc370563dba8233341615d0f283977fc391905f438e746c"
+    "size": 5871160,
+    "sha256": "1b78aa0433cdfa2c74e546586592b7b6bf9c8b2764ceaf4f8b9fb2303cbb6638"
   },
   "orientacao-2018": {
     "url": "https://legis.senado.leg.br/dadosabertos/plenario/votacao/orientacaoBancada/20180101/20181231",
@@ -113,8 +113,8 @@
   },
   "orientacao-2026": {
     "url": "https://legis.senado.leg.br/dadosabertos/plenario/votacao/orientacaoBancada/20260101/20261231",
-    "size": 449000,
-    "sha256": "2a8a44d6031e905952c5c51d579cab8ae5937cbbd6fcb09f8aaf54818f3b4582"
+    "size": 485721,
+    "sha256": "393e173ed6c164dd6a0f118228de115ee30515a839e77ff7b316a3bddf0fd262"
   },
   "senadores-54": {
     "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/legislatura/54.json?exercicio=S",
@@ -133,8 +133,8 @@
   },
   "senadores-57": {
     "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/legislatura/57.json?exercicio=S",
-    "size": 163620,
-    "sha256": "ac13ea0f3407afc2b393aeca10799504d59506d91423bd16361eccfb16c9871f"
+    "size": 163841,
+    "sha256": "bd2a0d6311a335ad84eb9772009dd2d5e4bc238cb50e93e7280a0712be59fa90"
   },
   "votacao-2015": {
     "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2015-01-01&dataFim=2015-12-31",
@@ -193,7 +193,7 @@
   },
   "votacao-2026": {
     "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2026-01-01&dataFim=2026-12-31",
-    "size": 1474192,
-    "sha256": "512354d4e80752176e3218fa7821b93a27082c82cb0e3208c94b4f387f25494e"
+    "size": 1571880,
+    "sha256": "95872b17cea553752f803bd3994982fb6668005da79ff46070cb9d6e64673512"
   }
 }

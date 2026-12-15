@@ -242,16 +242,21 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202319970015,954419,2024-01-09,INSTITUTO DO CANCER ARNALDO VIEIRA DE CARVALHO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,SÃO PAULO (UF),10,302
 202320180002,950114,2023-12-27,ASSOCIACAO DE COMBATE AO CANCER DO BRASIL CENTRAL,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,8980892.00,MINAS GERAIS (UF),10,302
 202320180007,941403,2023-08-02,INSTITUTO MAOS SOLIDARIAS,Implementacao e Desenvolvimento do Projeto Esporte para Todos no Municipio de Uberaba/MG,1000000.00,MINAS GERAIS (UF),27,812
+202320230004,940738,2023-09-01,MUNICIPIO DE SAO JOSE DO SUL,Aquisicao de Maquinas e Equipamentos no municipio de Sao Jose do Sul/RS.,143250.00,SÃO JOSÉ DO SUL - RS,20,608
 202320230004,940739,2023-12-15,MUNICIPIO DE CAPAO BONITO DO SUL,Aquisicao de Maquina Agricola,191000.00,CAPÃO BONITO DO SUL - RS,20,608
+202320230004,940741,2023-11-03,MUNICIPIO DE SANTA MARGARIDA DO SUL,Aquisicao de Maquinas e Equipamentos no Municipio de Santa Margarida do Sul/RS.,191000.00,SANTA MARGARIDA DO SUL - RS,20,608
 202320230004,940746,2024-01-04,MUNICIPIO DE PORTO XAVIER,Aquisicao de Maquinas e/ou Equipamentos no Municipio de Porto Xavier - RS.,143250.00,PORTO XAVIER - RS,20,608
 202320230004,940747,2023-09-01,MUNICIPIO DE RONDA ALTA,Aquisicao de Maquina e Equipamentos no municipio de Ronda Alta/RS,191000.00,RONDA ALTA - RS,20,608
 202320230004,940748,2023-09-01,MUNICIPIO DE RONDINHA,"AQUISICAO DE MAQUINAS E/OU EQUIPAMENTOS NO MUNICIPIO DE RONDINHA, RS",191000.00,RONDINHA - RS,20,608
+202320230004,940750,2024-01-04,MUNICIPIO DE PALMEIRA DAS MISSOES,Aquisicao de Maquinas e Equipamentos - Municipio de Palmeira das Missoes/RS.,143250.00,PALMEIRA DAS MISSÕES - RS,20,608
 202320230004,940754,2023-09-01,MUNICIPIO DE PORTO VERA CRUZ,"Aquisicao de maquina e/ou equipamento, Municipio de Porto Vera Cruz.",191000.00,PORTO VERA CRUZ - RS,20,608
 202320230004,940755,2023-11-03,MUNICIPIO DE GUABIJU,Aquisicao de Maquinas e equipamento ao municipio de Guabiju/RS,191000.00,GUABIJU - RS,20,608
 202320230004,940756,2024-01-08,MUNICIPIO DE SEDE NOVA,Aquisicao de Maquinas e Equipamentos para o Municipio de Sede Nova/RS,184980.00,SEDE NOVA - RS,20,608
+202320230004,940760,2023-09-01,MUNICIPIO DE BARRA DO RIO AZUL,"Aquisicao de Maquinas e Equipamentos, Municipio de Barra do Rio Azul/RS.",191000.00,BARRA DO RIO AZUL - RS,20,608
 202320230004,940761,2023-12-15,MUNICIPIO DE SENTINELA DO SUL,Aquisicao de Maquinas e Equipamentos no Municipio de Sentinela do Sul/RS,143250.00,SENTINELA DO SUL - RS,20,608
 202320230004,941160,2023-11-03,MUNICIPIO DE ARARICA,Aquisicao de Maquinas e Equipamentos para o Municipio de Ararica/RS.,143250.00,ARARICÁ - RS,20,608
 202320230004,942461,2023-11-03,MUNICIPIO DE MATO QUEIMADO,Aquisicao de Maquinas e Equipamentos no Municipio de Mato Queimado/RS,143250.00,MATO QUEIMADO - RS,20,608
+202320230004,942799,2024-01-15,MUNICIPIO DE ESMERALDA,Aquisicao de maquinas e equipamentos,191000.00,ESMERALDA - RS,20,608
 202320230004,945281,2024-01-05,MUNICIPIO DE MULITERNO,Aquisicao de maquinas e equipamentos,191000.00,MULITERNO - RS,20,608
 202320230005,944031,2023-12-01,HOSPITAL ANA NERY SANTA CRUZ DO SUL,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,100000.00,RIO GRANDE DO SUL (UF),10,302
 202320230005,945703,2023-12-22,ASSOCIACAO PRO-ENSINO EM SANTA CRUZ DO SUL - APESC,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,939148.00,RIO GRANDE DO SUL (UF),10,302
@@ -356,7 +361,9 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202320380007,950680,2023-12-28,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE QUITANDI NHA,O presente projeto tem a finalidade de adquirir equipamentos e materiais permanentes para auxiliar na execucao dos servicos prestados no atendimento a demanda e a necessidade da APAE.,100000.00,PARANÁ (UF),12,368
 202320380007,950681,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE HONORIO SERPA - APAE,Aquisicao de Investimentos/Equipamentos para atendimento a demanda e a necessidade da APAE de Honorio Serpa.,100000.00,PARANÁ (UF),12,368
 202320380007,950969,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEP DE JACAREZINHO,A aquisicao de materiais permanentes/equipamentos trara melhor desempenho para nossos alunos.,100000.00,PARANÁ (UF),12,368
+202320380007,950971,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DE EXCEPCIONAIS DE MATINHOS,AQUISICAO DE EQUIPAMENTOS PARA A REALIZACAO DAS ATIVIDADES DA APAE,100000.00,PARANÁ (UF),12,368
 202320380007,950974,2023-12-28,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS,"Esse projeto tem como intuito adquirir um veiculo para o transporte dos alunos e materiais garantindo a realizacao de atividades escolares, a aquisicao de materiais imprescindiveis a execucao das atividades propostas e desenvolvimento das tarefas da oficina pedagogica (Oficina de jardinagem e artesanato), educar os alunos a beber agua para hidratar seu corpo adquirindo garrafinhas de agua, bem como proporcionar segur",100000.00,PARANÁ (UF),12,368
+202320380007,951289,2023-12-28,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE ASTORGA,Melhorar e garantir acesso a educacao com qualidade para as pessoas com deficiencia.,192301.00,PARANÁ (UF),12,368
 202320380007,951315,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCION DE CAMBIRA,"Aquisicao de equipamentos e materiais de consumo que possam subsidiar o trabalho pedagogico de qualidade a todos, bem como o desenvolvimento motor para as criancas na Educacao Infantil da APAE de Cambira.",100000.00,PARANÁ (UF),12,368
 202320380007,951843,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE MARINGA,"Aquisicao de equipamentos, material de consumo e mobiliario para atender os alunos da Associacao de Pais e Amigos dos Excepcionais de Maringa de acordo com a especificidade de cada um, bem como ampliar atraves das aquisicoes a qualidade de ensino e permanencia em sala de aula.",200000.00,PARANÁ (UF),12,368
 202320380007,951853,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS TEL BORBA,Aquisicao de materiais de consumo e permanente para melhoria do atendimento/servico prestado pela entidade.,100000.00,PARANÁ (UF),12,368
@@ -371,22 +378,27 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202320380007,952279,2024-01-03,APAE ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS DE ASSAI,O presente objeto tem a finalidade de adquirir materiais de custeio para melhoria na qualidade da alimentacao auxiliando na execucao dos servicos prestados no atendimento a demanda da APAE de Assai Estado do Parana.,160000.00,PARANÁ (UF),12,368
 202320380007,952411,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS PIRAQUARA,Aquisicao de equipamentos para atendimento a demanda e a necessidade da APAE PIRAQUARA.,100000.00,PARANÁ (UF),12,368
 202320380007,952413,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE APUCARANA,"A proposta preve a transferencia de recursos para financiamento de acoes de investimento na Educacao basica na modalidade de Educacao Especial, material de consumo: material educativo e esportivo, material de processamento de dados. Material Permanente com equipamentos de processamento de dados e para sala de recursos multifuncionais, outros veiculos afins.",100000.00,PARANÁ (UF),12,368
+202320380007,952414,2024-01-03,"ASSOCIACAO MEDIANEIRENSE DE ATENDIMENTO ESPECIALIZADO, REABILITACAO E ASSISTENCIA A CRIANCA E AO ADOLESCENTE","Serao adquiridos com o repasse do recurso mesas, cadeiras,mobiliarios escolar, equipamentos de som para uso em sala de aula,material de limpeza e material de processamento de dados.",100000.00,PARANÁ (UF),12,368
 202320380007,952415,2024-01-03,ASS DE PAIS E AMIGOS DOS EXCEPCIONAIS DE PORTO AMAZONAS,"O objeto do Termo de Fomento/Termo de Colaboracao e estabelecer uma parceria entre a entidade governamental e a APAE para viabilizar a prestacao de servicos de assistencia e suporte as pessoas com deficiencia intelectual e multipla, bem como suas familias. Essa parceria nos auxiliara na compra de materiais, capacitacoes e treinamentos, entre outras formas de apoio. O objetivo e fortalecer a atuacao da APAE na promoc",100000.00,PARANÁ (UF),12,368
 202320380007,952417,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEP APAE DE COLOMBO,"Aquisicao de equipamentos e mobiliarios para atender os alunos no processo de ensino aprendizagem de acordo com a especificidade de cada um, bem como ampliar atraves das aquisicoes, a qualidade de ensino e a permanencia em sala de aula da APAE de Colombo.",100000.00,PARANÁ (UF),12,368
+202320380007,952454,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DE EXCEPCIONAIS APAE,"Aquisicao de Mobiliario para salas de aula, material de expediente e material de processamento de dados, para atender as necessidades a APAE de Cambe.",100000.00,PARANÁ (UF),12,368
 202320380007,953186,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS DEFICIENTES VISUAIS,"Aquisicao de equipamentos e materiais de consumo, visando atender as necessidades da APADEVI.",100000.00,PARANÁ (UF),12,368
 202320380007,953213,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DE PORT.DE SIND.DOWN,"Aquisicao de aparelhos e utensilios domesticos, instrumentos musicais e artisticos, equipamentos graficos, equipamentos para som e imagem, equipamentos de processamento de dados e informatica, e imobiliario em geral. Materiais de consumo educativo e esportivo, expediente, materiais pedagogicos, processamento de dados, acondicionamento e embalagem, de copa e cozinha, limpeza e higiene, manutencao e produtos alimentici",100000.00,PARANÁ (UF),12,368
 202320380007,953260,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS - APAE DE CORONEL VIVIDA,"O presente projeto tem a finalidade de adquirir equipamentos , e material de consumo, visando beneficiar os alunos da APAE de Coronel Vivida.",150000.00,PARANÁ (UF),12,368
 202320380007,953265,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS,"Este projeto destina-se a acrescentar recursos para ampliar o atendimento escolar de qualidade em todas as etapas e modalidades da educacao especial, em colaboracao com a entidade, visando com melhorias do fluxo escolar e da aprendizagem, visando ao pleno desenvolvimento da pessoa na perspectiva da educacao ao longo da vida e a formacao cidada, contemplando as especificidades da diversidade e da inclusao e sera apli",100000.00,PARANÁ (UF),12,368
 202320380007,953267,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DE EXCEPCIONAIS - APAE,"Aquisicao de aparelhos e utensilios domesticos, equipamentos de som e imagem, e mobiliarios para compor as atividades e atendimentos disponibilizados aos 95 alunos com deficiencia intelectual e multipla da APAE de Medianeira",100000.00,PARANÁ (UF),12,368
 202320380007,953269,2024-01-03,ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS DE MANGUEIRINHA,"O presente projeto tem a finalidade de adquirir materiais de consumo para auxiliar na execucao dos servicos prestados no atendimento a demanda e a necessidade da APAE de Mangueirinha, bem como equipamentos para utilizacao em sala de aula, dinamizando e melhorando a qualidade do ensino aos alunos especiais.",149810.96,PARANÁ (UF),12,368
+202320380007,953568,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE PARANAVAI,Aquisicao de equipamento e materiais de consumo para atendimento a demanda e as necessidades da APAE DE PARANAVAI.,100000.00,PARANÁ (UF),12,368
 202320380007,953578,2024-01-03,ASSOC. DE PAIS E AMIGOS DOS EXCEPCIONAIS DE ABATIA,"Atender as necessidades da entidade, melhorando a estrutura para os alunos com equipamentos, mobiliario e material de consumo.",189853.00,PARANÁ (UF),12,368
 202320380007,953580,2024-01-03,ASSOC DE PAIS E AMIGOS DOS EXCEPC DA FAZENDA RIO GRANDE,"O presente projeto tem a finalidade de adquirir sistema de seguranca, cabeamento de internet, compra de equipamentos, brinquedos e jogos pedagogicos, material de consumo.",100000.00,PARANÁ (UF),12,368
+202320380007,953581,2024-01-03,ASSOCIACAO DE PAIS AMIGOS DOS EXCEPCIONAIS DE PALMEIRA,O presente projeto tem a finalidade de adquirir materiais permanentes para auxiliar na execucao dos servicos educacionais prestados pela Escola Ernesto de Oliveira no atendimento de 235 alunos com Deficiencia Intelectual e Multiplas deficiencias e a necessidade da APAE de Palmeira.,100000.00,PARANÁ (UF),12,368
 202320380007,953583,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE IBAITI - APAE,"A presente proposta tem como finalidade a aquisicao de material de consumo, aparelhos e utensilios domesticos e equipamentos para som e imagem, visando atender e beneficiar os alunos com deficiencia intelectual e multipla e transtornos globais de desenvolvimento atendidos pela APAE DE IBAITI, auxiliando no processo de aprendizagem, direcionados a melhoria da qualidade de vida e a construcao de uma sociedade justa e",200000.00,PARANÁ (UF),12,368
 202320380007,953715,2024-01-03,INSTITUTO DE RECUPERACAO PEDAGOGICO-ENSINO ESPECIAL,O presente projeto tem a finalidade de adquirir equipamentos para promover qualidade de vida a pessoas com deficiencia intelectual e/ou multiplas deficiencias do INSTITUTO DE RECUPERACAO PEDOGICO-ENSINO ESPECIAL,100000.00,PARANÁ (UF),12,368
 202320380007,954040,2024-01-03,ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS DE COLORADO,"Aquisicao de equipamentos, mobiliario, materiais de consumo, materiais de expediente e generos alimenticios para auxiliar na execucao dos servicos prestados APAE de Colorado.",100000.00,PARANÁ (UF),12,368
 202320380007,954062,2024-01-03,ASSOCIACAO MANTENEDORA DO CENTRO INTEGRADO DE PREVENCAO,O presente projeto tem a finalidade de adquirir equipamentos para proporcionar a melhoria na qualidade de vida a pessoas com deficiencia intelectual e/ou multiplas deficiencias da AMCIP de Curitiba.,100000.00,PARANÁ (UF),12,368
 202320380007,954478,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE QUINTA DO SOL,"Aquisicao de equipamentos, mobiliarios e materiais permanentes para a APAE de Quinta do Sol",100000.00,PARANÁ (UF),12,368
 202320380007,954480,2024-01-03,ASSOCIACAO DOS PAIS E AMIGOS DOS EXCEP DE SANTA MARIANA,"Aquisicao de equipamentos de informatica, equipamentos eletronicos, mobiliarios, brinquedos pedagogicos, educativos, material de consumo: alimentacao, material de higiene e limpeza, material de expediente: copa e cozinha, para prestar servico especializado de natureza educacional a alunos com necessidades especiais da APAE de Santa Mariana -PR.",200000.00,PARANÁ (UF),12,368
+202320380007,954482,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE FENIX,Aquisicao de Equipamentos e mobiliarios para atender as necessidades da APAE de Fenix,100000.00,PARANÁ (UF),12,368
 202320380007,954485,2024-01-03,ASSOCIACAO MEDIANEIRENSE DE SURDOS,"A presente proposta tem a finalidade de adquirir materiais educativos e esportivos, de som e imagem, visando atender e beneficiar alunos surdos e com deficiencia auditiva da AMESFI- Associacao Medianeirense de Surdos, auxiliando no processo de aprendizagem, inclusao e quebras de barreiras de comunicacao e sociais",100000.00,PARANÁ (UF),12,368
 202320380007,954576,2024-01-03,A.P.M.F. DO COLEGIO ESTADUAL DO INSTITUTO LONDRINENSE DE EDUCACAO DE SURDOS,"Aquisicao de materiais de consumo, materiais de expediente e generos alimenticios visando auxiliar na execucao dos servicos prestados no atendimento e nas demandas necessarias da APMF do Colegio Estadual do Instituto Londrinense de Educacao de Surdos.",100000.00,PARANÁ (UF),12,368
 202320380007,954691,2024-01-03,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE NOVA PRATA DO IGUACU,"Atender as necessidades da entidade, melhorando a estrutura para os alunos com mobiliario.",100000.00,PARANÁ (UF),12,368
@@ -811,6 +823,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202328180003,945702,2023-11-30,ASSOCIACAO CASA FONTE DA VIDA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,561000.00,SÃO PAULO (UF),10,302
 202328180003,947264,2023-11-28,FUNDACAO ZERBINI,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,500000.00,SÃO PAULO (UF),10,302
 202328180011,940829,2023-08-02,MUNICIPIO DE PORANGABA,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA PORANGABA/SP,143250.00,PORANGABA - SP,20,608
+202328180011,941136,2023-07-25,UNIAO DOS MUNICIPIOS DA MEDIA SOROCABANA - UMMES,Aquisicao de Maquinas e Equipamentos para o consorcio publico UMMES - Uniao dos Municipios da Media Sorocabana.,477500.00,SÃO PAULO (UF),20,608
 202328260001,943375,2023-09-22,DEPARTAMENTO INTERSINDICAL DE EST ESTS SOCIO ECONOMICOS,"O objeto do presente Termo de Fomento e o fortalecimento das acoes do Observatorio Nacional do Mercado de Trabalho e necessidade de se avancar na construcao de conhecimento critico sobre o mundo do trabalho, cujas operacoes limitadas no tempo resultem em produtos destinados a satisfacao de interesses compartilhados pela Administracao Publica e DIEESE, em temas relevantes para a compreensao das questoes relativas ao m",912484.00,Nacional,11,571
 202328260003,948738,2023-12-07,CASA DE CULTURA TELAR - CCT,"Realizar o projeto Elas por Elas - 2a Edicao, que visa a realizacao de cursos de qualificacao para mulheres em situacao de vulnerabilidade financeira de Regioes administrativas do Distrito Federal.",488762.00,DISTRITO FEDERAL (UF),14,422
 202328260005,942436,2023-11-03,PROGRAMANDO O FUTURO,"Promover a manutencao da rede do CRC METARRECICLAGEM contribuindo para a formacao de jovens e adultos para o mercado de trabalho, doacao de computadores para inclusao digital e a destinacao de lixo eletronico adequadamente.",2167523.00,DISTRITO FEDERAL (UF),24,126
@@ -1142,6 +1155,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202330770002,942782,2023-08-15,MUNICIPIO DE CONDOR,Construcao de uma Piscina Termica no Municipio de Condor/RS.,238750.00,CONDOR - RS,27,812
 202330770002,942785,2023-08-09,MUNICIPIO DE TRES PASSOS,"Construcao de Quadra Esportiva Coberta no Municipio de Tres Passos, RS.",238750.00,TRÊS PASSOS - RS,27,812
 202330770003,940767,2023-12-15,MUNICIPIO DE WESTFALIA,AQUISCAO DE MAQUINAS E EQUIPAMENTOS para o Municipio de Westfalia/RS,286500.00,WESTFALIA - RS,20,608
+202330770003,940770,2023-07-25,MUNICIPIO DE ENTRE IJUIS,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,143250.00,ENTRE-IJUÍS - RS,20,608
 202330770003,940831,2023-09-01,MUNICIPIO DE SANTIAGO,Aquisicao de maquinas e equipamentos.,100275.00,SANTIAGO - RS,20,608
 202330770003,940846,2023-11-03,MUNICIPIO DE CORONEL BARROS,Aquisicao de Maquinas e Equipamentos no municipio de Coronel Barros-RS.,223342.99,CORONEL BARROS - RS,20,608
 202330770003,941037,2023-06-28,MUNICIPIO DE PASSA SETE,Reforma e Ampliacao da Casa do Produtor Rural,238750.00,PASSA SETE - RS,20,608
@@ -1269,6 +1283,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202332400001,940772,2023-07-25,MUNICIPIO DE SALVADOR DO SUL,Aquisicao de Maquinas e Equipamentos no Municipio de Salvador do Sul/RS,238750.00,SALVADOR DO SUL - RS,20,608
 202332400001,940774,2023-11-03,MUNICIPIO DE COLINAS,Aquisicao de maquinas e equipamentos agricolas para o Municipio de Colinas/RS.,238750.00,COLINAS - RS,20,608
 202332400001,940775,2023-11-03,MUNICIPIO DE PRESIDENTE LUCENA,Aquisicao de Maquinas e Equipamentos Municipio de Presidente Lucena,238750.00,PRESIDENTE LUCENA - RS,20,608
+202332400001,942463,2024-01-15,MUNICIPIO DE FARROUPILHA,Aquisicao de maquinas e equipamentos,238750.00,FARROUPILHA - RS,20,608
 202332400001,942796,2023-11-03,MUNICIPIO DE ANTONIO PRADO,Aquisicao de Maquinas e Equipamentos.,273618.01,ANTÔNIO PRADO - RS,20,608
 202332400004,941094,2023-06-30,MUNICIPIO DE PANTANO GRANDE,Aquisicao e Instalacao de Parque Infantil nas Pracas do Municipio de Pantano Grande/RS,164604.00,PANTANO GRANDE - RS,27,812
 202332400004,941180,2023-07-04,MUNICIPIO DE DILERMANDO DE AGUIAR,Aquisicao e Instalacao de Academias ao Ar livre no Municipio de Dilermando de Aguiar/RS.,150000.00,DILERMANDO DE AGUIAR - RS,27,812
@@ -1289,12 +1304,15 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202332620008,954502,2024-01-09,MUNICIPIO DE CORIBE,"Pavimentacao em paver - bloquete de concreto, de vias no interior do Municipio de Coribe - Bahia",477500.00,CORIBE - BA,20,608
 202332620010,878781,2018-10-04,FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE,Desenvolver as atividades de apoio as Operacoes Antarticas.,19952252.65,Nacional,05,571
 202332980002,940776,2023-11-03,MUNICIPIO DE CARAA,Aquisicao de maquinas e equipamentos agricolas para o municipio de Caraa/RS.,114600.00,CARAÁ - RS,20,608
+202332980002,940778,2023-11-03,MUNICIPIO DE JACUIZINHO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O MUNICIPIO DE JACUIZINHO - RS,143250.00,JACUIZINHO - RS,20,608
 202332980002,940781,2023-09-01,MUNICIPIO DE PARAI,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,105050.00,PARAÍ - RS,20,608
 202332980002,940782,2023-11-03,MUNICIPIO DE ARROIO DO TIGRE,Aquisicao de Maquinas e Equipamentos.,238750.00,ARROIO DO TIGRE - RS,20,608
 202332980002,940783,2023-07-25,MUNICIPIO DE PALMITINHO,Aquisicao de Maquinas e Equipamentos no Municipio de Palmitinho/RS,143250.00,PALMITINHO - RS,20,608
 202332980002,940784,2024-01-12,MUNICIPIO DE SAO MARTINHO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,114600.00,SÃO MARTINHO - RS,20,608
 202332980002,940786,2023-07-25,MUNICIPIO DE NOVA PALMA,Aquisicao de Maquinas e Equipamentos para o Municipio de Nova Palma RS,162350.00,NOVA PALMA - RS,20,608
 202332980002,940788,2023-11-03,MUNICIPIO DE BARAO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,143250.00,BARÃO - RS,20,608
+202332980002,940792,2023-09-01,MUNICIPIO DE SERIO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O MUNICIPIO DE SERIO/RS,238750.00,SÉRIO - RS,20,608
+202332980002,940900,2023-11-03,MUNICIPIO DE SANTA MARIA,Aquisicao de Maquinas e Equipamentos no Municipio de Santa Maria/RS.,238750.00,SANTA MARIA - RS,20,608
 202332980002,941033,2023-06-05,MUNICIPIO DE QUINZE DE NOVEMBRO,Construcao de infraestrutura Pavilhao para instalacao de feira livre,382000.00,QUINZE DE NOVEMBRO - RS,20,608
 202332980002,941036,2023-06-21,MUNICIPIO DE TUPANCIRETA,Pavimentacao de estradas vicinais do Municipio de Tupancireta/RS,286500.00,TUPANCIRETÃ - RS,20,608
 202332980002,941039,2023-06-30,MUNICIPIO DE VALE DO SOL,Construcao do Centro Municipal de Formacao em Agropecuaria em Vale do Sol/RS Modulo II,573000.00,VALE DO SOL - RS,20,608
@@ -1376,6 +1394,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202336460010,1AAQGL,2023-12-26,"FUNDACAO DA UNIVERSIDADE FEDERAL DO PARANA PARA O DESENVOLVIMENTO DA CIENCIA,TECNOLOGIA E DA CULTURA","PLANEJAMENTO, AVALIAÇÃO E SISTEMAS MUNICIPAIS DE ESPORTE II",140000.00,PARANÁ (UF),12,364
 202336460010,1AAQNH,2023-12-29,"FUNDACAO DA UNIVERSIDADE FEDERAL DO PARANA PARA O DESENVOLVIMENTO DA CIENCIA,TECNOLOGIA E DA CULTURA",DAR APOIO AO PROJETO DE EXTENSÃO INTITULADO 'VIGILÂNCIA E PROMOÇÃO DA SAÚDE NO ENSINO SUPERIOR',238750.00,PARANÁ (UF),12,364
 202336460010,852894,2017-12-26,"FUNDACAO DA UNIVERSIDADE FEDERAL DO PARANA PARA O DESENVOLVIMENTO DA CIENCIA,TECNOLOGIA E DA CULTURA","Conjugacao de esforcos entre os participes visando a execucao do projeto intitulado Edital de Pesquisa UFPR, de acordo com o Plano de Trabalho devidamente aprovado.",30000000.00,PARANÁ (UF),12,364
+202336460011,940737,2023-07-25,MUNICIPIO DE QUITANDINHA,Aquisicao de Maquinas e Equipamentos no municipio de Quitandinha/PR,286500.00,QUITANDINHA - PR,20,608
 202336460011,947894,2023-12-15,MUNICIPIO DE BALSA NOVA,Aquisicao de maquinas e equipamentos.,334599.97,BALSA NOVA - PR,20,608
 202336460012,940559,2023-05-25,MUNICIPIO DE RIO NEGRO,ESTRUTURACAO DA REDE DE SERVICOS DO SISTEMA UNICO DE ASSISTENCIA SOCIAL - SUAS - REFORMA DE CENTRO PUBLICO DE CONVIVENCIA - CC,388973.00,RIO NEGRO - PR,08,244
 202336460014,941620,2023-08-24,COMUNIDADE TERAPEUTICA SAO JOSE,Dar continuidade ao custeio de insumos e recursos necessarios para suprir as necessidades da Comunidade Terapeutica no tratamento de todos os seus acolhidos e aprimorar a reinsercao social.,462920.00,PARANÁ (UF),08,244
@@ -1960,7 +1979,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202339500008,952443,2024-01-22,ASSOCIACAO CASA DO PAI - P.A.I,Atender criancas em situacao de vulnerabilidade com atividades educativas e de convivencia.,1500000.00,RIO DE JANEIRO (UF),14,422
 202339510004,944018,2023-12-22,ASSOCIACAO PELOTENSE DE ASSISTENCIA E CULTURA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,560527.00,Sul,10,302
 202339510004,944093,2023-11-29,SANTA CASA DE MISERICORDIA DE PELOTAS,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,500000.00,Sul,10,302
-202339510006,953182,2023-12-27,"FUNDACAO ENNIO DE JESUS PINHEIRO AMARAL DE APOIO AO INSTITUTO FEDERAL DE EDUCACAO,CIENCIA E TECNOLOGIA SUL-RIO-GRANDENSE","Este projeto visa a implantacao de um sistema para controle de acesso de estudantes as dependencias do Campus Pelotas,caracterizando-se como uma acao importante para o alcancede objetivos estrategicos previstos no Plano de desenvolvimento Institucional 2020-2024 do Instituto Federal Sul-Rio-Grandense (IFSul), especialmente no que diz respeito a permanencia e exito dos estudantes.",260802.10,RIO GRANDE DO SUL (UF),12,363
+202339510006,953182,2023-12-27,"FUNDACAO ENNIO DE JESUS PINHEIRO AMARAL DE APOIO AO INSTITUTO FEDERAL DE EDUCACAO,CIENCIA E TECNOLOGIA SUL-RIO-GRANDENSE","Este projeto visa a implantacao de um sistema para controle de acesso de estudantes as dependencias do Campus Pelotas,caracterizando-se como uma acao importante para o alcancede objetivos estrategicos previstos no Plano de desenvolvimento Institucional 2020-2024 do Instituto Federal Sul-Rio-Grandense (IFSul), especialmente no que diz respeito a permanencia e exito dos estudantes.",261855.20,RIO GRANDE DO SUL (UF),12,363
 202339520004,941981,2023-12-08,CASA DO MENOR SAO MIGUEL ARCANJO,"Promover prevencao atraves da insercao de criancas, adolescentes e jovens, em situacao de risco pessoal e vulnerabilidade social no programa de Desenvolvimento Comunitario da Casa do Menor por meio do oficinas culturais, educativas e esportivas em Belford Roxo, Nova Iguacu e redondezas.",500000.00,RIO DE JANEIRO (UF),08,244
 202339520005,942985,2023-08-07,NUCLEO SOCIAL BEM VIVER,"Formar jovens e adultos em Construcao Civil com enfase em Eletricista Instalador Predial de Baixa Tensao e Pintor de Obras Imobiliarias, no muniipio de Belford Roxo/RJ.",414603.00,RIO DE JANEIRO (UF),08,244
 202339520006,946765,2024-01-02,INSTITUTO ECOVIDA,"Incentivar a autogestao das Feiras do CIRCUITO BEL no municipio de Belford Roxo,RJ.",150000.00,RIO DE JANEIRO (UF),11,334
@@ -2035,6 +2054,8 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202339770006,944195,2023-12-04,ASSOCIACAO HOSPITALAR SANTA CASA DE LINS,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,428000.00,SÃO PAULO (UF),10,302
 202339770006,947798,2023-12-19,SANTA CASA DE POMPEIA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,288234.00,SÃO PAULO (UF),10,302
 202339770006,950442,2024-01-05,HOSPITAL SAO MARCOS,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,240213.00,SÃO PAULO (UF),10,302
+202339770007,940735,2023-07-25,MUNICIPIO DE PARAGUACU PAULISTA,Aquisicao de Maquinas e Equipamentos no Municipio de Paraguacu Paulista-SP,420625.93,PARAGUAÇU PAULISTA - SP,20,608
+202339770007,940827,2023-07-25,MUNICIPIO DE IEPE,Aquisicao de Maquinas e Equipamentos no Municipio de Iepe/SP,668500.00,IEPÊ - SP,20,608
 202339780002,943992,2024-01-12,ASSOCIACAO DE PROTECAO A MATERNIDADE E A INFANCIA DE ATALEIA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,247446.00,MINAS GERAIS (UF),10,302
 202339780005,941264,2023-12-05,INSTITUTO TERRA E TRABALHO,"Mapeamento e diagnostico de unidades produtivas, capacitacao/qualificacao de agricultores e realizacao de inseminacoes debovinos, objetivando o melhoramento genetico da cadeia produtiva da pecuaria de corte e/ou leite no Estado de Minas Gerais.",1000000.00,MINAS GERAIS (UF),21,606
 202339810006,941277,2023-09-29,INSTITUTO CARIOCA DE ATIVIDADES - ICA,"Implementacao e Desenvolvimento do Projeto Incentiva Rio Esporte, no Estado do Rio de Janeiro",7416889.99,RIO DE JANEIRO (UF),27,812
@@ -2207,6 +2228,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202340310004,940949,2023-07-25,ASSOCIACAO DE PESQUISA E ENSINO SOLIDARIO,Implementacao e Desenvolvimento do Projeto Esporte em Acao no Municipio de Jequie/BA,814604.00,BAHIA (UF),27,812
 202340330002,941518,2023-12-18,SECRETARIA DA CULTURA,"Restauracao de molduras, telas e pinturas historicas da colecao iconografica do Museu Julio de Castilhos.",244381.00,RIO GRANDE DO SUL (UF),13,392
 202340330004,940808,2023-12-15,MUNICIPIO DE CRUZALTENSE,Aquisicao de Maquinas e Equipamentos.,143250.00,CRUZALTENSE - RS,20,608
+202340330004,940809,2024-01-15,MUNICIPIO DE GENERAL CAMARA,Aquisicao de maquinas e equipamentos.,323517.71,GENERAL CÂMARA - RS,20,608
 202340330005,943131,2023-08-11,MUNICIPIO DE CHAPADA,Pavimentacao de vias publicas urbanas do municipio de Chapada- RS.,238856.00,CHAPADA - RS,15,451
 202340330005,943136,2023-09-01,MUNICIPIO DE MUCUM,Pavimentacao e drenagem de vias urbanas-municipio de Mucum/RS,238856.00,MUÇUM - RS,15,451
 202340330005,948068,2023-12-04,MUNICIPIO DE MINAS DO LEAO,Intervencao de qualificacao viaria no Perimetro urbano do Municipio de Minas do Leao.,459326.00,MINAS DO LEÃO - RS,15,451
@@ -2742,6 +2764,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202341320005,948012,2024-01-29,ASSOCIACAO DE EDUCACAO DO HOMEM DE AMANHA,"Acolher e promover a formacao cidada e inclusao digital, com enfase na informatica e robotica, para adolescentes matriculados nas Escolas Publicas do municipio de Salto/SP, provenientes de familias com vulnerabilidade social e, atraves de acoes voltadas a promocao da integracao no mercado de trabalho formal, possibilitando o aumento da renda familiar. Subsidiar a permanencia desses adolescentes nas escolas publicas i",439418.30,SÃO PAULO (UF),14,422
 202341320005,951423,2024-01-19,INSTITUTO DE DEFESA DOS DIREITOS SOCIAIS E CIDADANIA IGUALDADE - INDESCI,"O projeto tem como objeto formar um grupo de 15 adolescentes que menstruam* capacitadas para realizar acoes de Educacao Menstrual e Direitos Sexuais em equipamentos e instituicoes publicas e suas comunidades e realizar essas acoes nas comunidades e equipamentos/servicos publicos da cidade de Sao Vicente, alcancando 1100 pessoas.",481301.00,SÃO PAULO (UF),14,422
 202341320006,953720,2024-01-10,FUNDACAO FACULDADE DE MEDICINA,FOMENTAR PESQUISAS CIENTIFICAS E TECNOLOGICAS EM SAUDE ESTRATEGICAS PARA O SUS,268500.00,SÃO PAULO (UF),10,571
+202341320006,953721,2024-01-05,FUNDACAO FACULDADE DE MEDICINA,FOMENTAR PESQUISAS CIENTIFICAS E TECNOLOGICAS EM SAUDE ESTRATEGICAS PARA O SUS,245900.00,SÃO PAULO (UF),10,571
 202341320007,940968,2024-01-04,ASSOCIACAO MAO NO ARADO,Implementacao e Desenvolvimento do Projeto na Ginga do Berimbau no Municipio de Sao Paulo / SP,150000.00,SÃO PAULO (UF),27,812
 202341320007,941523,2023-08-04,"ASSOCIACAO EDUCACIONAL, CULTURAL E ESPORTIVA GOTAS DE CIDADANIA","Implementacao e Desenvolvimento do Projeto Esporte, Educacao e Cidadania, Basquete 3x3 e Judo no Municipio de Taubate/SP",266140.00,SÃO PAULO (UF),27,812
 202341320007,941531,2023-08-02,BUT FUTEBOL CLUBE,Implementacao e Desenvolvimento do Projeto Escolinha de Futebol BUT FC no Municipio de Sao Paulo/SP,179495.39,SÃO PAULO (UF),27,812
@@ -2973,6 +2996,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202341680002,947310,2023-11-27,ASSOCIACAO HOSPITALAR RIO BRANCO DE PEJUCARA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,100000.00,RIO GRANDE DO SUL (UF),10,302
 202341680002,947317,2023-11-30,FUNDACAO IVAN GOULART,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,350000.00,RIO GRANDE DO SUL (UF),10,302
 202341680002,949396,2023-12-04,HOSPITAL DE CLINICAS DE PASSO FUNDO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1969988.00,RIO GRANDE DO SUL (UF),10,302
+202341680005,940810,2024-01-15,MUNICIPIO DE SAO MARTINHO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,199039.19,SÃO MARTINHO - RS,20,608
 202341680005,940813,2023-11-03,MUNICIPIO DE FORTALEZA DOS VALOS,Aquisicao de Maquinas e equipamentos,191000.00,FORTALEZA DOS VALOS - RS,20,608
 202341680005,941362,2023-06-27,MUNICIPIO DE SALVADOR DAS MISSOES,Pavimentacao de Estradas Vicinais no Interior do Municipio.,286500.00,SALVADOR DAS MISSÕES - RS,20,608
 202341680005,941363,2023-07-19,MUNICIPIO DE TAQUARI,Pavimentacao asfaltica de um trecho da estrada TQ 030 que da acesso a Comunidade Pella Bethania do municipio de Taquari.,1719000.00,TAQUARI - RS,20,608
@@ -3469,6 +3493,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202360110001,955355,2024-01-08,MUNICIPIO DE SAO VICENTE FERRER,Pavimentacao com Iluminacao e Ciclovia de Acesso a Praca da Matriz no municipio de Sao Vicente de Ferrer/MA,1912356.00,SÃO VICENTE FERRER - MA,23,695
 202360110001,955360,2024-01-11,MUNICIPIO DE BARAO DE GRAJAU,Construcao de Praca no municipio de Barao de Grajau/MA.,1168111.00,BARÃO DE GRAJAÚ - MA,23,695
 202360110001,955361,2024-01-04,MUNICIPIO DE CARAMBEI,"Construcao e revitalizacao de infraestrutura de acesso ao Museu Parque Historico de Carambei, no municipio de Carambei/PR.",1441714.00,CARAMBEÍ - PR,23,695
+202360110001,955455,2024-01-05,MUNICIPIO DE SAO JOSE DOS PINHAIS,"1a ETAPA de Construcao do Centro de Convencoes e Eventos, no Municipio de Sao Jose dos Pinhais/PR",3949109.00,SÃO JOSÉ DOS PINHAIS - PR,23,695
 202360110002,1AAQKR,2023-12-29,INST INTERAMERICANO DE COOPERACAO PARA A AGRICULTURA,PROJETO DE COOPERAÇÃO TÉCNICA FORTALECER OS INSTRUMENTOS DE GOVERNANÇAORDENAMENTO TERRITORIAL VOLTADOS À INCLUSÃO ECONÔMICA SÓCIO PRODUTIVA.,80000000.00,Nacional,20,608
 202360110002,919958,2022-01-21,MUNICIPIO DE JANDAIRA,Convenio aguardando detalhamento das informações. Fonte: LC131.,6999840.34,JANDAÍRA - BA,20,608
 202360110002,942845,2024-01-05,MUNICIPIO DE ARACAGI,Aquisicao de Equipamentos para Apoio a Producao,779211.57,ARAÇAGI - PB,20,608
@@ -4100,6 +4125,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202360110002,950332,2023-12-22,MUNICIPIO DE BETANIA DO PIAUI,Pavimentacao de Estradas Vicinais no municipio de Betania do Piaui/PI.,287306.00,BETÂNIA DO PIAUÍ - PI,20,608
 202360110002,950333,2023-12-13,MUNICIPIO DE CORONEL JOSE DIAS,Pavimentacao de Estradas Vicinais no municipio de Coronel Jose Dias/PI.,287306.00,CORONEL JOSÉ DIAS - PI,20,608
 202360110002,950334,2023-12-18,MUNICIPIO DE UNIAO,PAVIMENTACAO ASFALTICA DE VIAS EM AREAS RURAIS DO MUNICIPIO DE UNIAO - PI,960019.00,UNIÃO - PI,20,608
+202360110002,950336,2024-01-11,MUNICIPIO DE MUCAJAI,Construcao de Ponte no Municipio de Mucajai/RR.,7104992.61,MUCAJAÍ - RR,20,608
 202360110002,950338,2023-12-15,MUNICIPIO DE CONCEICAO DOS OUROS,Adequacao de Estradas Vicinais,481104.00,CONCEIÇÃO DOS OUROS - MG,20,608
 202360110002,950339,2023-12-07,MUNICIPIO DE CAREACU,Pavimentacao de vias vicinais no Municipio de Careacu.,481104.00,CAREAÇU - MG,20,608
 202360110002,950340,2023-12-14,MUNICIPIO DE CABECEIRAS DO PIAUI,Adequacao de Estradas Vicinais no municipio de Cabeceiras do Piaui- PI.,335755.00,CABECEIRAS DO PIAUÍ - PI,20,608
@@ -4768,6 +4794,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202360110003,945258,2024-01-05,MUNICIPIO DE LAGOA NOVA,Pavimentacao no municipio de Lagoa Nova/RN,3181513.00,LAGOA NOVA - RN,15,451
 202360110003,945260,2023-11-13,MUNICIPIO DE PORTALEGRE,Pavimentacao de Vias Publicas no Perimetro Urbano do Municipio de Portalegre/RN.,403585.00,PORTALEGRE - RN,15,451
 202360110003,945261,2023-12-05,MUNICIPIO DE GUAJARA-MIRIM,PAVIMENTACAO NAS AVENIDAS DO MUNICIPIO DE GUAJARA MIRIM/RO,6701628.00,GUAJARÁ-MIRIM - RO,15,451
+202360110003,945262,2023-11-28,MUNICIPIO DE CAROEBE,"Urbanizacao De Vias Publicas por meio da execucao dos servicos de ajustes de sinalizacao viaria, canteiros, implantacao de calcadas com acessibilidade universal e vias para fins de seguranca e conforto aos usuarios de todos os modos de transporte nos deslocamentos urbanos e com os servicos de Pavimentacao, compreendendo a reconstrucao por recapeamento do pavimento das vias publicas dos bairros da sede do Municipio de",4306992.00,CAROEBE - RR,15,451
 202360110003,945264,2024-01-10,MUNICIPIO DE SAO JOAO DA BALIZA,Pavimentacao de ruas no Municipio de Sao Joao da Baliza/RR.,4306992.00,SÃO JOÃO DA BALIZA - RR,15,451
 202360110003,945265,2023-10-23,MUNICIPIO DE ANTA GORDA,Pavimentacao Urbana,384205.00,ANTA GORDA - RS,15,451
 202360110003,945267,2023-10-18,MUNICIPIO DE BOA VISTA DO SUL,"Pavimentacao de Via Urbana, no Municipio de Boa Vista do Sul/RS.",481104.00,BOA VISTA DO SUL - RS,15,451
@@ -5469,6 +5496,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202371170006,941860,2024-01-04,MUNICIPIO DE BOM JESUS DO SUL,Aquisicao de Maquinas e Equipamentos,573000.00,BOM JESUS DO SUL - PR,20,608
 202371170006,941861,2023-11-27,MUNICIPIO DE MARQUINHO,Aquisicao de maquinas e Equipamentos Agricolas,382000.00,MARQUINHO - PR,20,608
 202371170006,941864,2024-01-04,MUNICIPIO DE GUAMIRANGA,Aquisicao de Maquinas e Equipamentos,955000.00,GUAMIRANGA - PR,20,608
+202371170006,941865,2024-01-08,MUNICIPIO DE MALLET,Aquisicao de Patrulha Mecanizada,1146000.00,MALLET - PR,20,608
 202371170006,941866,2023-12-06,MUNICIPIO DE PALMITAL,AQUISICAO DE MAQUINAS E EQUIPAMENTOS.,496600.00,PALMITAL - PR,20,608
 202371170006,941867,2023-12-06,MUNICIPIO DE PALMITAL,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,238750.00,PALMITAL - PR,20,608
 202371170006,941868,2023-12-06,MUNICIPIO DE PALMITAL,Aquisicao de maquinas e implementos agricolas.,100275.00,PALMITAL - PR,20,608
@@ -5487,13 +5515,22 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202371170006,941892,2023-11-27,MUNICIPIO DE PINHALAO,Aquisicao de Maquinas e Equipamentos.,477500.00,PINHALÃO - PR,20,608
 202371170006,941894,2023-12-06,MUNICIPIO DE TIBAGI,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,477500.00,TIBAGI - PR,20,608
 202371170006,941896,2024-01-11,MUNICIPIO DE ENEAS MARQUES,Aquisicao de Maquina Agricola,382000.00,ENÉAS MARQUES - PR,20,608
+202371170006,941897,2023-11-27,MUNICIPIO DE ENEAS MARQUES,Aquisicao de Maquina Agricola,573000.00,ENÉAS MARQUES - PR,20,608
+202371170006,941898,2023-11-27,MUNICIPIO DE MARMELEIRO,Aquisicao de Maquinas Agricolas,286500.00,MARMELEIRO - PR,20,608
 202371170006,941899,2024-01-05,MUNICIPIO DE SALTO DO LONTRA,Aquisicao de Maquina e Equipamentos Agricolas,1241500.00,SALTO DO LONTRA - PR,20,608
 202371170006,941905,2024-01-04,MUNICIPIO DE ANDIRA,Aquisicao de Maquinas Agricolas,764000.00,ANDIRÁ - PR,20,608
+202371170006,941908,2024-01-05,MUNICIPIO DE SAO JERONIMO DA SERRA,Aquisicao de Maquinas e Equipamentos para Melhoria e Conservacao de Estradas Rurais,2177400.00,SÃO JERÔNIMO DA SERRA - PR,20,608
+202371170006,941909,2023-12-06,MUNICIPIO DE JANIOPOLIS,Aquisicao de Maquinas e Equipamentos (Aquisicao de 01 Trator Agricola Novo para o Municipio de Janiopolis Parana).,334250.00,JANIÓPOLIS - PR,20,608
+202371170006,941911,2023-12-06,MUNICIPIO DE JUNDIAI DO SUL,Aquisicao de Maquinas e Equipamentos Agricolas,477500.00,JUNDIAÍ DO SUL - PR,20,608
 202371170006,941913,2023-11-27,MUNICIPIO DE WENCESLAU BRAZ,Aquisicao de Maquinas e Equipamentos Agricolas,100275.00,WENCESLAU BRAZ - PR,20,608
+202371170006,941914,2023-12-15,MUNICIPIO DE FENIX,Aquisicao de Maquinas e Equipamentos,286500.00,FÊNIX - PR,20,608
 202371170006,941916,2024-01-05,MUNICIPIO DE CARLOPOLIS,Implementos Agricolas Novos,100275.00,CARLÓPOLIS - PR,20,608
+202371170006,941919,2023-11-27,MUNICIPIO DE SANTO ANTONIO DA PLATINA,AQUISICAO DE MAQUINAS E EQUIPAMENTOS,267400.00,SANTO ANTÔNIO DA PLATINA - PR,20,608
 202371170006,941920,2023-12-15,MUNICIPIO DE QUERENCIA DO NORTE,Aquisicao de Maquinas e Equipamentos,462585.00,QUERÊNCIA DO NORTE - PR,20,608
 202371170006,941921,2023-11-27,MUNICIPIO DE SANTA ISABEL DO IVAI,"Maquinas e Equipamentos Agricolas, Novos.",549125.00,SANTA ISABEL DO IVAÍ - PR,20,608
+202371170006,941922,2024-01-15,MUNICIPIO DE TAMBOARA,Aquisicao de Maquinas e Equipamentos Agricolas,334250.00,TAMBOARA - PR,20,608
 202371170006,941923,2024-01-05,MUNICIPIO DE PRUDENTOPOLIS,Aquisicao de Maquinas e equipamentos,477500.00,PRUDENTÓPOLIS - PR,20,608
+202371170006,941924,2023-11-27,MUNICIPIO DE FRANCISCO BELTRAO,Aquisicao de Maquinas e Equipamentos,382000.00,FRANCISCO BELTRÃO - PR,20,608
 202371170006,941925,2023-12-07,MUNICIPIO DE AMPERE,Aquisicao de Maquinas e Equipamentos Agricolas,143250.00,AMPÉRE - PR,20,608
 202371170006,941928,2023-11-27,MUNICIPIO DE NOVA PRATA DO IGUACU,Aquisicao de Equipamentos Agricolas,673275.00,NOVA PRATA DO IGUAÇU - PR,20,608
 202371170006,941929,2023-12-07,MUNICIPIO DE DOURADINA,Aquisicao de Maquinas e Equipamentos,477500.00,DOURADINA - PR,20,608
@@ -5508,8 +5545,10 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202371170006,941942,2024-01-11,MUNICIPIO DE HONORIO SERPA,Aquisicao de Maquina Agricola,420200.00,HONÓRIO SERPA - PR,20,608
 202371170006,941944,2023-11-27,MUNICIPIO DE NOVA LARANJEIRAS,AQUISICAO DE MAQUINAS E EQUIPAMENTOS AGRICOLAS,238750.00,NOVA LARANJEIRAS - PR,20,608
 202371170006,941949,2023-11-27,MUNICIPIO DE PINHAL DO SAO BENTO,Aquisicao de Maquinas e Equipamentos Agricolas,100275.00,PINHAL DE SÃO BENTO - PR,20,608
+202371170006,941950,2023-12-07,MUNICIPIO DE RANCHO ALEGRE D'OESTE,Aquisicao de Maquinas e Equipamentos Agricola,478970.70,RANCHO ALEGRE D'OESTE - PR,20,608
 202371170006,941952,2023-12-07,MUNICIPIO DE SAO MIGUEL DO IGUACU,Convenio aguardando detalhamento das informações. Fonte: LC131.,764000.00,SÃO MIGUEL DO IGUAÇU - PR,20,608
 202371170006,942000,2024-01-05,MUNICIPIO DE IRATI,Aquisicao de Equipamento Agricola.,200275.00,IRATI - PR,20,608
+202371170006,942004,2024-01-08,MUNICIPIO DE SAO JOSE DOS PINHAIS,Aquisicao de maquinas e equipamentos agricolas,907250.00,SÃO JOSÉ DOS PINHAIS - PR,20,608
 202371170006,942006,2024-01-04,MUNICIPIO DE PITANGA,Aquisicao de Maquinas e Equipamentos,191477.50,PITANGA - PR,20,608
 202371170006,942009,2024-01-11,MUNICIPIO DE DOIS VIZINHOS,Aquisicao de Maquinas e equipamentos,233975.00,DOIS VIZINHOS - PR,20,608
 202371170006,942011,2023-12-06,MUNICIPIO DE QUEDAS DO IGUACU,Aquisicao de Patrulha mecanizada.,429750.00,QUEDAS DO IGUAÇU - PR,20,608
@@ -5529,8 +5568,10 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202371170006,942964,2023-11-27,MUNICIPIO DE MANDAGUARI,Aquisicao de Maquinas e Equipamentos.,286500.00,MANDAGUARI - PR,20,608
 202371170006,942965,2024-01-05,MUNICIPIO DE LOANDA,Maquina(s) e/ou equipamento(s) agricola(s) Novo(s).,1117095.97,LOANDA - PR,20,608
 202371170006,942966,2023-11-27,MUNICIPIO DE PAULO FRONTIN,Aquisicao de Maquina Agricola,487050.00,PAULO FRONTIN - PR,20,608
+202371170006,942968,2024-01-04,MUNICIPIO DE ITAPERUCU,Aquisicao de maquinas e equipamentos,1910000.00,ITAPERUÇU - PR,20,608
 202371170006,942969,2023-12-13,MUNICIPIO DE SANTA MONICA,Aquisicao de maquina(s) e/ou equipamento(s) agricola(s) Novo(s).,238750.00,SANTA MÔNICA - PR,20,608
 202371170006,942973,2023-11-27,MUNICIPIO DE MERCEDES,Aquisicao de Maquina Agricola.,334250.00,MERCEDES - PR,20,608
+202371170006,942974,2024-01-05,MUNICIPIO DE FORMOSA DO OESTE,AQUISICAO DE MAQUINAS E EQUIPAMENTOS AGRICOLAS,477500.00,FORMOSA DO OESTE - PR,20,608
 202371170006,945322,2023-11-27,MUNICIPIO DE ANAHY,Aquisicao de Maquinas e equipamentos,478970.70,ANAHY - PR,20,608
 202371170006,945324,2024-01-05,MUNICIPIO DE NOVA TEBAS,Aquisicao de maquinas e equipamentos.,133700.00,NOVA TEBAS - PR,20,608
 202371170006,945326,2024-01-05,MUNICIPIO DE NOVA TEBAS,Aquisicao de maquinas e equipamentos.,100275.00,NOVA TEBAS - PR,20,608
@@ -5568,6 +5609,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202371180013,952326,2024-01-03,MUNICIPIO DE MACAPARANA,Convenio aguardando detalhamento das informações. Fonte: LC131.,500000.00,MACAPARANA - PE,20,608
 202371180013,952356,2024-01-03,MUNICIPIO DA LAGOA DOS GATOS,Aquisicao de Caminhao Pipa no Municipio de Lagoa dos Gatos/PE.,500000.00,LAGOA DOS GATOS - PE,20,608
 202371180014,942949,2023-11-27,MUNICIPIO DE SERRA TALHADA,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O MUNICIPIO DE SERRA TALHADA PE.,374360.00,SERRA TALHADA - PE,20,608
+202371180014,942950,2024-01-15,MUNICIPIO DE AGRESTINA,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O MUNICIPIO DE AGRESTINA PE.,374360.00,AGRESTINA - PE,20,608
 202371180014,945312,2024-01-16,MUNICIPIO DE TACAIMBO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS.,787925.62,TACAIMBÓ - PE,20,608
 202371180014,945316,2024-01-15,MUNICIPIO DE CAPOEIRAS,AQUISICAO DE MAQUINAS E EQUIPAMENTOS.,186225.00,CAPOEIRAS - PE,20,608
 202371180014,945317,2024-01-16,MUNICIPIO DE CALCADO,AQUISICAO DE MAQUINAS E EQUIPAMENTOS.,186225.00,CALÇADO - PE,20,608
@@ -5676,6 +5718,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202371260008,942063,2023-08-02,ASSOCIACAO ARTE MAIS SUAVE,Implementacao e Desenvolvimento do Projeto Lutando a Favor da Familia no Municipio de Brusque/SC,100000.00,SANTA CATARINA (UF),27,812
 202371260008,942521,2023-11-03,MUNICIPIO DE FORQUILHINHA,Implementacao e Desenvolvimento do Projeto Projetando Vidas no Municipio de Forquilhinha/SC,300000.00,FORQUILHINHA - SC,27,812
 202371260010,942926,2024-01-05,MUNICIPIO DE LUIZ ALVES,Aquisicao de Maquinas e Equipamentos.,200000.00,LUIZ ALVES - SC,20,608
+202371260010,942928,2024-01-05,MUNICIPIO DE ITUPORANGA,Aquisicao de Maquinas e Equipamentos,382000.00,ITUPORANGA - SC,20,608
 202371260010,942930,2023-12-07,MUNICIPIO DE ALFREDO WAGNER,Aquisicao de Maquinas e Equipamentos,382000.00,ALFREDO WAGNER - SC,20,608
 202371260010,942933,2024-01-15,MUNICIPIO DE PRESIDENTE GETULIO,Aquisicao de Maquinas e Equipamentos.,100000.00,PRESIDENTE GETÚLIO - SC,20,608
 202371260010,942934,2023-12-06,MUNICIPIO DE SUL BRASIL,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA O MUNICIPIO DE SUL BRASIL - SC.,100000.00,SUL BRASIL - SC,20,608

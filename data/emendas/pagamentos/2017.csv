@@ -16559,7 +16559,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-08,,Pessoa Fisica,CE,RUSSAS,1,1046.40
 ,2017-08,,Pessoa Fisica,CE,SOBRAL,1,1270.26
 ,2017-08,,Pessoa Fisica,CE,TIANGUÁ,1,1046.40
-,2017-08,,Pessoa Fisica,DF,BRASÍLIA,250,833566.50
+,2017-08,,Pessoa Fisica,DF,BRASÍLIA,252,835482.30
 ,2017-08,,Pessoa Fisica,ES,ALEGRE,2,2092.80
 ,2017-08,,Pessoa Fisica,ES,CACHOEIRO DE ITAPEMIRIM,2,1915.80
 ,2017-08,,Pessoa Fisica,ES,COLATINA,1,1141.40
@@ -16602,7 +16602,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-08,,Pessoa Fisica,MG,ARAXÁ,1,1046.40
 ,2017-08,,Pessoa Fisica,MG,ARAÇUAÍ,1,1495.40
 ,2017-08,,Pessoa Fisica,MG,BARBACENA,1,401.85
-,2017-08,,Pessoa Fisica,MG,BELO HORIZONTE,84,101984.91
+,2017-08,,Pessoa Fisica,MG,BELO HORIZONTE,83,100938.51
 ,2017-08,,Pessoa Fisica,MG,BRASÍLIA DE MINAS,1,1046.40
 ,2017-08,,Pessoa Fisica,MG,CANDEIAS,1,1046.40
 ,2017-08,,Pessoa Fisica,MG,CAPELINHA,1,1046.40
@@ -16824,7 +16824,6 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-08,,Pessoa Fisica,SC,TUBARÃO,1,828.70
 ,2017-08,,Pessoa Fisica,SC,VIDEIRA,2,3840.66
 ,2017-08,,Pessoa Fisica,SE,ARACAJU,12,10145.06
-,2017-08,,Pessoa Fisica,SE,ESTÂNCIA,1,869.40
 ,2017-08,,Pessoa Fisica,SE,ITABAIANA,1,869.40
 ,2017-08,,Pessoa Fisica,SE,NOSSA SENHORA DAS DORES,1,869.40
 ,2017-08,,Pessoa Fisica,SE,PROPRIÁ,1,869.40
@@ -18872,7 +18871,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 201730880008,2017-08,,Pessoa Fisica,MS,CORUMBÁ,2,928.15
 201730880008,2017-08,,Pessoa Fisica,MS,DOURADOS,1,496.85
 201730880008,2017-08,,Pessoa Fisica,MT,CUIABÁ,3,1395.55
-201730880008,2017-08,,Pessoa Fisica,PA,BELÉM,4,1987.40
+201730880008,2017-08,,Pessoa Fisica,PA,BELÉM,3,1490.55
 201730880008,2017-08,,Pessoa Fisica,PA,MARABÁ,1,496.85
 201730880008,2017-08,,Pessoa Fisica,PE,GARANHUNS,2,993.70
 201730880008,2017-08,,Pessoa Fisica,PE,OLINDA,2,898.70
@@ -18884,7 +18883,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 201730880008,2017-08,,Pessoa Fisica,RJ,MACAÉ,1,496.85
 201730880008,2017-08,,Pessoa Fisica,RJ,NITERÓI,1,496.85
 201730880008,2017-08,,Pessoa Fisica,RJ,RESENDE,4,1987.40
-201730880008,2017-08,,Pessoa Fisica,RJ,RIO DE JANEIRO,4,1987.40
+201730880008,2017-08,,Pessoa Fisica,RJ,RIO DE JANEIRO,5,2484.25
 201730880008,2017-08,,Pessoa Fisica,RJ,VALENÇA,1,431.30
 201730880008,2017-08,,Pessoa Fisica,RO,GUAJARÁ-MIRIM,1,496.85
 201730880008,2017-08,,Pessoa Fisica,RR,BOA VISTA,1,496.85
@@ -20232,7 +20231,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-09,19220755000120,Pessoa Jurídica,MG,CORAÇÃO DE JESUS,1,1.83
 ,2017-09,19243500000182,Pessoa Jurídica,MG,SÃO PEDRO DOS FERROS,1,122925.00
 ,2017-09,19484953000109,Pessoa Jurídica,RR,BOA VISTA,1,9744.00
-,2017-09,19493258000103,Pessoa Jurídica,SC,SÃO JOSÉ,1,890.00
+,2017-09,19493258000103,Pessoa Jurídica,SC,FLORIANÓPOLIS,1,890.00
 ,2017-09,19542911000179,Pessoa Jurídica,RJ,RIO DE JANEIRO,1,148.40
 ,2017-09,19595110000171,Pessoa Jurídica,MG,BELO HORIZONTE,1,254400.00
 ,2017-09,19630659000150,Pessoa Jurídica,MT,CAMPO VERDE,1,401.82
@@ -30300,7 +30299,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-12,,Pessoa Fisica,BA,PORTO SEGURO,1,212.40
 ,2017-12,,Pessoa Fisica,BA,POÇÕES,1,1296.30
 ,2017-12,,Pessoa Fisica,BA,RIBEIRA DO POMBAL,4,1617.50
-,2017-12,,Pessoa Fisica,BA,SALVADOR,33,28583.10
+,2017-12,,Pessoa Fisica,BA,SALVADOR,32,27798.40
 ,2017-12,,Pessoa Fisica,BA,SANTA RITA DE CÁSSIA,1,956.58
 ,2017-12,,Pessoa Fisica,BA,SANTANA,1,760.08
 ,2017-12,,Pessoa Fisica,BA,SANTO AMARO,1,1921.02
@@ -30330,7 +30329,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-12,,Pessoa Fisica,CE,TAUÁ,1,251.70
 ,2017-12,,Pessoa Fisica,CE,TIANGUÁ,1,895.44
 ,2017-12,,Pessoa Fisica,CE,VARJOTA,1,157.49
-,2017-12,,Pessoa Fisica,DF,BRASÍLIA,208,208258.78
+,2017-12,,Pessoa Fisica,DF,BRASÍLIA,210,209558.60
 ,2017-12,,Pessoa Fisica,ES,ALEGRE,5,3665.06
 ,2017-12,,Pessoa Fisica,ES,CACHOEIRO DE ITAPEMIRIM,4,1943.32
 ,2017-12,,Pessoa Fisica,ES,CARIACICA,3,1008.27
@@ -30383,7 +30382,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 ,2017-12,,Pessoa Fisica,MG,ARAGUARI,5,2903.40
 ,2017-12,,Pessoa Fisica,MG,ARAXÁ,1,1603.44
 ,2017-12,,Pessoa Fisica,MG,ARAÇUAÍ,1,1452.48
-,2017-12,,Pessoa Fisica,MG,BELO HORIZONTE,65,46929.59
+,2017-12,,Pessoa Fisica,MG,BELO HORIZONTE,64,46414.47
 ,2017-12,,Pessoa Fisica,MG,BOM DESPACHO,1,217.82
 ,2017-12,,Pessoa Fisica,MG,CAPELINHA,1,692.40
 ,2017-12,,Pessoa Fisica,MG,CATAGUASES,1,1046.40
@@ -33926,7 +33925,7 @@ codigo_emenda,ano_mes,favorecido,tipo_favorecido,uf,municipio,n_favorecidos,valo
 201628500003,2017-12,79373767000116,Pessoa Jurídica,SC,APIÚNA,1,122925.00
 201628500003,2017-12,81531162000158,Pessoa Jurídica,SC,FORQUILHINHA,1,122925.00
 201628500007,2017-12,83009886000161,Pessoa Jurídica,SC,ABELARDO LUZ,1,121875.00
-201628520001,2017-12,83755850000127,Pessoa Jurídica,RS,PORTO ALEGRE,1,97500.00
+201628520001,2017-12,83755850000127,Pessoa Jurídica,SC,PONTE ALTA,1,97500.00
 201628520002,2017-12,84592369000120,Pessoa Jurídica,SC,JOAÇABA,1,162910.00
 201628520009,2017-12,01566620000155,Pessoa Jurídica,SC,TIGRINHOS,1,49170.00
 201628530002,2017-12,83102558000105,Pessoa Jurídica,SC,IRINEÓPOLIS,1,49170.00

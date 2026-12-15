@@ -76,6 +76,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202414050011,961382,2024-12-24,HOSPITAL E MATERNIDADE THEREZINHA DE JESUS,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,996500.00,MINAS GERAIS (UF),10,302
 202414050011,971011,2025-01-03,INSTITUTO EVANDRO RIBEIRO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,735000.00,MINAS GERAIS (UF),10,302
 202414070005,967740,2025-01-10,SERVICO DE OBRAS SOCIAIS DE LAMBARI,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,800000.00,MINAS GERAIS (UF),10,302
+202414070005,969179,2025-01-10,FUNDO MUNICIPAL DE SAUDE DE ITAJUBA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,699973.00,ITAJUBÁ - MG,10,302
 202414080007,971660,2024-12-30,IRMANDADE DOS ATORES DA PANDEGA,"Realizar a 20a edicao do Lapinha Museu Vivo, 2024, um encontro de culturas populares que reune Mestras, Mestres, artistas e grupos culturais guardioes de saberes e praticas de matrizes africanas, afro-brasileiras e indigenas com a finalidade de valorizar, divulgar e promover a salvaguarda e preservacao desses patrimonios imateriais e seus detentores em interlocucao com a preservacao do patrimonio material ecologico",100000.00,MINAS GERAIS (UF),13,392
 202414080014,964870,2024-08-07,ASSOCIACAO CULTURAL PONTO DE PARTIDA,Formacao na area cultural para 1.100 educadoras e educadores da rede publica de Barbacena,200000.00,MINAS GERAIS (UF),13,392
 202414080014,972528,2025-01-14,ASSOCIACAO FAMILIA DE RUA,Duelo de MCs Nacional 2025 A Grande Final: Oficinas de Capacitacao para Agentes do Hip Hop,350000.00,MINAS GERAIS (UF),13,392
@@ -485,6 +486,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202426160019,972247,2025-02-10,FUNDACAO UNIVERSITARIA JOSE BONIFACIO,Muitos de nos com todas,200000.00,RIO DE JANEIRO (UF),12,364
 202426160019,972947,2026-06-23,FUNDACAO UNIVERSITARIA JOSE BONIFACIO,"Implementacao do Projeto NATI: Nucleo de Acessibilidade, Tecnologia Assistiva e Inclusao",200000.00,RIO DE JANEIRO (UF),12,364
 202426160024,971423,2025-01-01,ASSOCIACAO DOS ESTUDANTES SECUNDARISTAS DO ESTADO DO RIO DE JANEIRO AERJ,"Realizar cursos de qualificacao profissional para 540 pessoas no sentido de contribuir para o acesso ao trabalho, emprego e renda para a populacao com maior vulnerabilidade social no ambito do Programa Manuel Querino de Qualificacao Social e Profissional - PMQ, do Ministerio do Trabalho e Emprego.",3000000.00,RIO DE JANEIRO (UF),11,333
+202426760011,973602,2025-01-09,"CASA BRASIL - ASSOCIACAO ASSISTENCIA SOCIAL E PROMOCAO DA CULTURA, DESPORTO, EDUCACAO E SAUDE",Apoio a Realizacao do Circuito Estadual de Esportes Eletronicos no Estado do Amapa,1150000.00,AMAPÁ (UF),27,812
 202426860005,959607,2024-10-23,MUNICIPIO DE RODRIGUES ALVES,AQUISICAO DE EQUIPAMENTO AGRICOLA,228800.00,ACRE (UF),05,244
 202426860006,956097,2024-08-16,MUNICIPIO DE MANCIO LIMA,Aquisicao de Maquinas e Equipamentos.,296050.00,MÂNCIO LIMA - AC,20,608
 202426860006,956100,2024-07-19,MUNICIPIO DE SENADOR GUIOMARD,Aquisicao de Maquinas e Equipamentos,764000.00,SENADOR GUIOMARD - AC,20,608
@@ -734,6 +736,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202428260020,964346,2024-08-07,APAE ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DO DF,"Aquisicao de materiais, equipamentos de informatica e pedagogicos para as unidades da APAE-DF.",600000.00,DISTRITO FEDERAL (UF),14,422
 202428260020,966283,2024-12-27,ASSOCIACAO DFDOWN,"Realizacao de suporte aos cuidadores, especialmente as maes de pessoas com sindrome de Down, assim como palestras de conscientizacao sobre direito da pessoa com deficiencia a comunidade em geral.",300000.00,DISTRITO FEDERAL (UF),14,422
 202428260021,963562,2024-09-03,"INSTITUTO ROSA DOS VENTOS DE ARTE, CULTURA E CIDADANIA",Capacitar jovens do Sol Nascente e Ceilandia para liderar iniciativas de advocacia por direitos e melhorias sociais em suas comunidades.,100000.00,DISTRITO FEDERAL (UF),14,422
+202428330004,970348,2024-12-19,ASSOCIACAO DOS DEFICIENTES FISICOS DO ESTADO DE GOIAS,AQUISICAO DE UNIDADE MOVEL DE SAUDE,304800.00,GOIÁS (UF),10,302
 202428490001,964347,2024-10-31,MOVIMENTO E ACAO INSTITUTO,"Realizacao de pre-producao do 5o Encontro Nacional de Estudantes LGBT: Formacao politico-cultural de jovens e estudantes para promocao e defesa dos direitos de pessoasLGBTQIA+, de 01 a 03 de Novembro, a ser realizado na cidade do Rio de Janeiro, para 1000 pessoas estudantes LGBTQIA+.",200000.00,PARANÁ (UF),14,422
 202428490002,971700,2024-12-31,SECRETARIA DE ESTADO DA SEGURANCA PUBLICA,"Modernizar a infraestrutura da Policia Militar do Parana por meio da aquisicao de Mobiliarios, itens de Informatica, Radiocomunicacao, Veiculos e Instrumentos de Menor Poder Ofensivo.",2600000.00,PARANÁ (UF),06,181
 202428490003,955794,2024-06-06,INSTITUTO ATHUS,Realizacao do Evento Liibra Parana - Basquete 3x3 em Curitiba/PR,400000.00,PARANÁ (UF),27,812
@@ -1268,6 +1271,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202437990011,961592,2024-08-21,INSTITUTO MAAYAN,"O objeto do convenio consiste em realizar uma ampla analise da empregabilidade e geracao de renda no municipio do Rio de Janeiro, considerando os desafios e oportunidades presentes na regiao. Para isso, serao adotadas abordagens estrategicas e integradas que promovam o desenvolvimento economico e social sustentavel, visando o bem-estar e a prosperidade de todos os seus habitantes.A analise abrangera diversos aspectos",4700000.00,RIO DE JANEIRO (UF),11,571
 202437990014,963426,2024-12-24,FUNDACAO SEVERINO SOMBRA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,10149954.00,RIO DE JANEIRO (UF),10,302
 202438050014,956436,2024-06-10,MUNICIPIO DE GUIRATINGA,"Pavimentacao Asfaltica com drenagem e calcadas, em vias urbanas dos bairros Sao Sebastiao e Alto da Boa Vista do municipio de Guiratinga/MT.",960019.27,GUIRATINGA - MT,15,244
+202438050014,956503,2024-12-11,MUNICIPIO DE GLORIA D'OESTE,Aquisicao de tratores e implementos agricolas para Municipio de Gloria D'Oeste - MT.,800000.00,GLÓRIA D'OESTE - MT,15,244
 202438050014,956505,2024-09-06,MUNICIPIO DE ARIPUANA,Aquisicao de tratores e implementos agricolas.,800000.00,ARIPUANÃ - MT,15,244
 202438050014,956548,2024-08-13,MUNICIPIO DE PEDRA PRETA,AQUISICAO DE MAQUINAS E EQUIPAMENTOS PARA FRIGORIFICO DE PESCADO NO MUNICIPIO DE PEDRA PRETA-MT.,1550000.00,PEDRA PRETA - MT,15,244
 202438050014,956801,2024-12-06,MUNICIPIO DE COCALINHO,Aquisicao de Escavadeira Hidraulica e Minicarregadeira sobre Rodas.,1000000.00,COCALINHO - MT,15,244
@@ -1275,6 +1279,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202438050014,957263,2024-09-06,MUNICIPIO DE NOVA CANAA DO NORTE,AQUISICAO DE CAMINHAO BASCULANTE,800000.00,NOVA CANAÃ DO NORTE - MT,15,244
 202438050014,957785,2024-07-17,MUNICIPIO DE CHAPADA DOS GUIMARAES,"Pavimentacao Asfaltica e Drenagem Pluvial em diversas Ruas nas Comunidades Rurais do Paraiso do Manso e Praia Rica, no Municipio de Chapada dos Guimaraes/MT",1912356.32,CHAPADA DOS GUIMARÃES - MT,15,244
 202438050014,957838,2024-06-11,MUNICIPIO DE NOVA MARILANDIA,Construcao de Mercado para Produtores no Municipio de Nova Marilandia-MT,767341.04,NOVA MARILÂNDIA - MT,15,244
+202438050014,958047,2024-12-23,MUNICIPIO DE NOVA SANTA HELENA,"Modernizacao de Feira Municipal, no Municipio de Nova Santa Helena-MT.",400000.00,NOVA SANTA HELENA - MT,15,244
 202438050014,958342,2024-12-11,MUNICIPIO DE CLAUDIA,Aquisicao de cavalo mecanico.,600000.00,CLÁUDIA - MT,15,244
 202438050014,958773,2024-12-11,MUNICIPIO DE SAO JOSE DO POVO,Aquisicao de MOTONIVELADORA,1000000.00,SÃO JOSÉ DO POVO - MT,15,244
 202438050014,959115,2024-12-11,MUNICIPIO DE COLNIZA,AQUISICAO DE TRATORES E GRADES ARADORAS,800000.00,COLNIZA - MT,15,244
@@ -1320,6 +1325,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202438990023,971200,2025-01-07,IRMANDADE DA SANTA CASA DE MISERICORDIA DE SAO PAULO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1253135.00,SÃO PAULO (UF),10,302
 202438990023,971203,2025-01-10,IRMANDADE DA SANTA CASA DE MISERICORDIA DE SOROCABA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,3379160.00,SÃO PAULO (UF),10,302
 202438990023,971409,2025-01-03,FUNDACAO FACULDADE DE MEDICINA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,269353.00,SÃO PAULO (UF),10,302
+202439000007,961367,2025-01-09,MATERNIDADE DR ADALBERTO PEREIRA DA SILVA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,799991.00,GOIÁS (UF),10,302
 202439010004,964770,2024-12-30,ASSOCIACAO INDIGENA DO POVO AIKEWARA DO SORORO,"Aquisicao de veiculo utilitario, maquinas de costura, escavacao de um poco semiartesiano e escavacao de tanque para a piscicultura.",300000.00,PARÁ (UF),14,423
 202439010004,964773,2024-12-30,"ASSOCIACAO INDIGENA APIAKA IAKUNDA'Y DE PIMENTAL, SUDOESTE DO PARA","Aquisicao de equipamentos de transporte, manutencao de subsistencia alimentar e comunicacao do povo Apiaka de Pimental, Trairao/PA.",140000.00,PARÁ (UF),14,423
 202439010004,964776,2024-12-30,ASSOCIACAO DOS POVOS INDIGENAS TROMBETAS-MAPUERA-APITMA,Equipamentos de kits para Casas de producao de farinha,300000.00,PARÁ (UF),14,423
@@ -1859,6 +1865,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202440830002,959432,2024-12-16,HOSPITAL EVANGELICO DE RIO VERDE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,989865.00,GOIÁS (UF),10,302
 202440830002,959433,2024-12-24,HOSPITAL EVANGELICO DE RIO VERDE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,877250.00,GOIÁS (UF),10,302
 202440830002,961363,2024-12-18,HOSPITAL EVANGELICO DE RIO VERDE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,435534.00,GOIÁS (UF),10,302
+202440830002,961367,2025-01-09,MATERNIDADE DR ADALBERTO PEREIRA DA SILVA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,799991.00,GOIÁS (UF),10,302
 202440830011,971729,2024-12-31,SECRETARIA DE ESTADO DA SEGURANCA PUBLICA,Estruturar as unidades do Corpo de Bombeiros Militar do Estado de Goias com a aquisicao de viaturas e equipamentos de resgate pre-hospitalar.,4480000.00,GOIÁS (UF),06,181
 202440830011,972123,2024-12-31,SECRETARIA DE ESTADO DA SEGURANCA PUBLICA,Construcao do anexo da Delegacia de Policia de Senador Canedo,573000.00,GOIÁS (UF),06,181
 202440830012,964361,2025-02-17,ARQUIDIOCESE DE GOIANIA,Restauro e Conservao da Cobertura Catedral Metropolitana de Goinia e do rgo de Tubos.,1000000.00,GOIÁS (UF),13,391
@@ -2111,6 +2118,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202441380004,961302,2025-05-05,SANTA CASA DE MISERICORDIA DE SOBRAL,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,599824.00,CEARÁ (UF),10,302
 202441380004,967729,2024-12-31,SOCIEDADE BENEFICENTE SAO CAMILO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,CEARÁ (UF),10,302
 202441380004,971125,2025-01-10,SOCIEDADE BENEFICENTE SAO CAMILO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,CEARÁ (UF),10,302
+202441380006,963026,2024-12-27,MUNICIPIO DE URUOCA,Implantacao de Melhorias Habitacionais para Controle da Doenca de Chagas no municipio de Uruoca/Ce,997624.05,URUOCA - CE,10,511
 202441380008,964880,2025-01-09,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS - APAE,O presente projeto tem a finalidade de adquirir material permanente e equipamentos para auxiliar na execucao dos servicos prestados no atendimento a demanda e a necessidade da APAE Taua.,100000.00,CEARÁ (UF),12,368
 202441380008,964882,2025-01-09,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE EUSEBIO,O projeto tem a finalidade de adquirir equipamentos e bens permanentes para auxiliar na execucao dos servicos educacionais prestados no atendimento a necessidade e demanda da APAE Eusebio CE,100000.00,CEARÁ (UF),12,368
 202441380008,972292,2025-01-09,APAE - ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE IGUAT,Aquisicao de equipamentos para o fortalecimento institucional da Associacao de Pais e Amigos dos Excepcionais - APAE IGUATU/CE,100000.00,CEARÁ (UF),12,368
@@ -2195,6 +2203,8 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202441580011,970121,2024-12-30,INSTITUTO APONTAR,"Realizar o Programa A+, que visa promover a complementacao educacional no Ciclo Basico com imersoes em tecnologia, cultura maker, atividades de campo, visitacoes e aulas de suplementacao curricular em Matematica e Lingua Portuguesa.",200000.00,RIO DE JANEIRO (UF),19,571
 202441610005,971162,2025-01-10,FUNDACAO SAO PAULO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,650000.00,SÃO PAULO (UF),10,302
 202441610005,971413,2025-01-10,SANTA CASA DE MISERICORDIA REGIONAL,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,550000.00,SÃO PAULO (UF),10,302
+202441630001,971492,2025-01-09,FUNDACAO UNIVERSIDADE DO ESTADO DO RIO GRANDE DO NORTE - FUERN,"Aquisio de equipamentos avanados para o curso de Geografia do Campus Avanado de Ass, voltados para s atividades de ensino e pesquisa no contexto do semirido brasileiro.",200000.00,RIO GRANDE DO NORTE (UF),12,364
+202441630001,971495,2025-01-09,FUNDACAO UNIVERSIDADE DO ESTADO DO RIO GRANDE DO NORTE - FUERN,Aquisicao de material permanente para laboratorios do Campus Avancado de Caico da Universidade do Estado do Rio Grande do Norte - UERN.,200000.00,RIO GRANDE DO NORTE (UF),12,364
 202441630004,959727,2024-07-25,SERVICO NACIONAL DE APRENDIZAGEM COMERCIAL - SENAC - AR/RN,"Promover a autonomia economica e o cuidado feminino no Rio Grande do Norte, por meio da qualificacao social e profissional no segmento de Tecnologia da Informacao, oportunizando maior empregabilidade, trabalho decente, estimulo ao empreendedorismo e geracao de renda.",1000000.00,RIO GRANDE DO NORTE (UF),11,333
 202441630004,960566,2025-01-01,SERVICO NACIONAL DE APRENDIZAGEM INDUSTRIAL,"O presente Convenio Mais Mulheres, Mais Moda- tem por objeto a promocao decursos de qualificacao profissional para 100 (cem) jovens do Rio Grande do Norte, oportunizando suainsercao no mercado de trabalho, o emprego pleno, produtivo e decente para os jovens, impulsionando ocrescimento economico, inclusivo e sustentavel, do turismo e da cultura, e do estimulo aoempreendedorismo.",500000.00,RIO GRANDE DO NORTE (UF),11,333
 202441630016,970528,2024-12-23,LIGA NORTE RIOGRANDENSE CONTRA O CANCER,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,548570.00,RIO GRANDE DO NORTE (UF),10,302
@@ -2464,7 +2474,9 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202442790011,960180,2024-07-16,MUNICIPIO DE BANDEIRANTES,Reforma e Ampliacao da Praca Joaquim Pedro de Campos,578003.00,BANDEIRANTES - MS,15,451
 202442790012,956430,2024-08-22,MUNICIPIO DE TAQUARUSSU,Aquisicao de Minicarregadeira com implementos.,500000.00,TAQUARUSSU - MS,15,244
 202442790012,957274,2024-07-15,MUNICIPIO DE PARANAIBA,Construcao de Pontes no Municipio de Paranaiba-MS.,960019.27,PARANAÍBA - MS,15,244
+202442790012,960028,2024-12-27,MUNICIPIO DE IGUATEMI,"Construcao de cozinha industrial e aquisicao de analisador de leite, bancada em aco inox, bomba transferencia de leite, camara fria movel, carrinho prateleira em aco inox, embaladeira pneumatica, pasteurizador lento, resfriador de leite a granel e tacho eletrico para fabricacao de doces.",500000.00,IGUATEMI - MS,15,244
 202442790012,966352,2024-09-02,MUNICIPIO DE COXIM,Aquisicao de caminhao trucado equipado com prancha carrega tudo.,700000.00,COXIM - MS,15,244
+202442790012,966433,2024-12-11,MUNICIPIO DE SIDROLANDIA,"Aquisicao de implementos agricolas, composto de plantadeira e pulverizador para o Municipio de Sidrolandia/MS",500000.00,SIDROLÂNDIA - MS,15,244
 202442790012,966836,2024-12-09,MUNICIPIO DE IVINHEMA,Aquisicao de caminhao pipa para o municipio de Ivinhema-MS,750000.00,IVINHEMA - MS,15,244
 202442790012,967662,2024-12-31,MUNICIPIO DE NOVA ANDRADINA,AQUISICAO DE CAMINHAO BAU E EQUIPAMENTOS PARA CASA DO MEL,500000.00,NOVA ANDRADINA - MS,15,244
 202442790012,972489,2024-12-31,MUNICIPIO DE NOVA ALVORADA DO SUL,Aquisicao de caminhao prancha para o Municipio Nova Alvorada do Sul/MS.,750000.00,NOVA ALVORADA DO SUL - MS,15,244
@@ -2501,6 +2513,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202442930008,972971,2025-01-14,INSTITUTO BRASILEIRO DE CIDADANIA E ACAO SOCIAL,"Apoio a Realizacao do Evento Rumo Ao Podio, no Municipio de Boa Vista/RR",935792.00,RORAIMA (UF),27,812
 202442930009,961737,2024-12-31,ASSOCIACAO DE LUTAS E RECREACAO - ARF,Apoio a Realizacao de Festivais e Torneios Esportivos no Municipio de Boa Vista/RR,1000000.00,RORAIMA (UF),27,812
 202442940006,962443,2024-12-24,CASA DE CARIDADE DOM ORIONE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1000000.00,TOCANTINS (UF),10,302
+202442940006,963436,2025-01-10,INSTITUTO PAULO RICARDO-IPR,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,600000.00,TOCANTINS (UF),10,302
 202442950003,964595,2024-07-17,FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE,Desenvolver de uma Solucao Inovadora para Destinacao de Excedentes de Alimentos de Refeicoes Produzidas em Restaurantes Industriais em Rio Grande/RS.,227272.73,RIO GRANDE DO SUL (UF),12,364
 202442950003,966833,2024-08-20,FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE,promover a tartaruga-verde como bioindicador dasaude dos ecossistemas costeiros do Rio Grande do Sul atraves da vigilancia ativa as tartarugas-verdes em diferentes areas do Rio Grande do Sul.,150000.00,RIO GRANDE DO SUL (UF),12,364
 202442950003,967852,2024-09-16,FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE,"Assegurar o exercicio de direitos pelos jovens mediante implementacao e execucao da politica nacional da juventude e a ampliacao de acesso a servicos e equipamentos publicos, valorizando os jovens como sujeitos de direito, em especial os segmentos mais vulnerabilizados da populacao.",140000.00,RIO GRANDE DO SUL (UF),12,364
@@ -4052,6 +4065,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450060002,962758,2026-01-12,INSTITUTO CARIOCA DE ATIVIDADES - ICA,"Implementacao e Desenvolvimento do Projeto INICIATIVA NO ESPORTE, no Estado do Rio de Janeiro",1900000.00,Nacional,27,812
 202450060002,962779,2024-08-13,AGENCIA BRASILEIRA DE DESENVOLVIMENTO SUSTENTAVEL DOS POVOS E COMUNIDADES TRADICIONAIS,"Implementacao e Desenvolvimento do Projeto MOVIMENTANDO SONHOS: Despertando Talentos, na cidade de Sao Luis/MA.",454499.98,Nacional,27,812
 202450060002,962992,2025-09-29,ASSOCIACAO DOS AMIGOS NO COMBATE A EXCLUSAO SOCIAL,"Implementacao e Desenvolvimento do Projeto Jiu-Jitsu Salvam e Transforma Vidas II, no Municipio de Fortaleza/CE",799865.00,Nacional,27,812
+202450060002,962994,2025-07-18,INSTITUTO CRESCER COM META,Implementacao e Desenvolvimento do Projeto UP Esportivo no Estado do Rio de Janeiro,5500000.00,Nacional,27,812
 202450060002,962996,2025-07-18,ASSOCIACAO - LIGA VALEPARAIBANA DE ARTES MARCIAIS,"Implementacao e Desenvolvimento do Projeto Taekwondo - O Caminho Atraves dos Pes e das Maos, no Municipio de Sao Jose Dos Campos/SP",350844.00,Nacional,27,812
 202450060002,963012,2025-07-18,ASSOCIACAO ATLETICO UNIFACISA,Implementacao e Desenvolvimento do Projeto Esportivo de Lazer e Inclusao Social na Modalidade do Basquete Amador no estado da Paraiba - PB,362999.49,Nacional,27,812
 202450060002,963019,2024-12-19,INSTITUTO DE DESENVOLVIMENTO DO VALE DO JAGUARIPE,"Implementacao e Desenvolvimento do Projeto Esporte para Todos: Mais Saude e Inclusao Social, no Municipio de Muniz Ferreira/BA",363000.00,Nacional,27,812
@@ -5060,6 +5074,8 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,959800,2025-01-07,MUNICIPIO DE GALVAO,AQUISICAO DE EQUIPAMENTOS AGRICOLAS,184612.63,GALVÃO - SC,15,244
 202450480001,959809,2025-01-07,MUNICIPIO DE NOVA PETROPOLIS,"Aquisicao de equipamento para o desenvolvimento da agricultura, em Nova Petropolis/RS",304556.00,NOVA PETRÓPOLIS - RS,15,244
 202450480001,959810,2025-01-07,MUNICIPIO DE ROLANDIA,AQUISICAO DE EQUIPAMENTOS PARA APOIO A INFRAESTRUTURA PRODUTIVA.,525771.54,ROLÂNDIA - PR,15,244
+202450480001,959846,2024-08-05,MUNICIPIO DE NOVA CANAA,Pavimentacao de Estradas Vicinais no Municipio de Nova Canaa - BA.,477500.00,NOVA CANAÃ - BA,15,244
+202450480001,959848,2025-01-06,MUNICIPIO DE ITAPITANGA,Pavimentacao de estradas vicinais no municipio de Itapitanga - BA,477500.00,ITAPITANGA - BA,15,244
 202450480001,959850,2024-06-28,MUNICIPIO DE ARAPUA,Pavimentacao de estrada rural,955000.00,ARAPUÃ - PR,15,244
 202450480001,959852,2024-07-31,MUNICIPIO DE SAO BERNARDO,Pavimentacao no municipio de Sao Bernardo/MA,955000.00,SÃO BERNARDO - MA,15,244
 202450480001,959953,2024-06-19,MUNICIPIO DE DOIS VIZINHOS,Pavimentacao em Estradas Vicinais,764000.00,DOIS VIZINHOS - PR,15,244
@@ -5147,6 +5163,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,962961,2025-01-14,MUNICIPIO DE CATUJI,Obras em Estradas Vicinais com Construcao e pavimentacao,955000.00,CATUJI - MG,15,244
 202450480001,962965,2024-07-03,MUNICIPIO DE TORRE DE PEDRA,Pavimentacao de vicinais,1680800.00,TORRE DE PEDRA - SP,15,244
 202450480001,962966,2024-07-22,MUNICIPIO DE QUITERIANOPOLIS,Construcao de passagem molhada no municipio de Quiterianopolis /CE,1910000.00,QUITERIANÓPOLIS - CE,15,244
+202450480001,962967,2024-07-29,MUNICIPIO DE TAPEROA,Construcao de Estradas Vicinais no Municipio de Taperoa/BA.,477500.00,TAPEROÁ - BA,15,244
 202450480001,962969,2024-08-01,MUNICIPIO DE RIO PRETO DA EVA,PAVIMENTACAO DE VICINAIS NO MUNICIPIO DE RIO PRETO DA EVA.,725800.00,RIO PRETO DA EVA - AM,15,244
 202450480001,962970,2024-09-03,MUNICIPIO DE EMBU-GUACU,Pavimentacao de Estradas Vicinais do Municipio de Embu Guacu/SP,477500.00,EMBU-GUAÇU - SP,15,244
 202450480001,962971,2025-01-08,MUNICIPIO DE SAO JOSE DOS PINHAIS,Pavimentacao em estrada vicinal no municipio de Sao Jose dos Pinhais/PR,477500.00,SÃO JOSÉ DOS PINHAIS - PR,15,244
@@ -5158,6 +5175,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,963716,2024-08-02,MUNICIPIO DE JOAO LISBOA,Pavimentacao de estradas vicinais no municipio de Joao Lisboa -MA.,955000.00,JOÃO LISBOA - MA,15,244
 202450480001,963717,2024-07-31,MUNICIPIO DE ITANHANDU,Pavimentacao em Vias Vicinais,554743.00,ITANHANDU - MG,15,244
 202450480001,963718,2024-07-04,MUNICIPIO DE BRASIL NOVO,Pavimentacao de estradas vicinais.,2387500.00,BRASIL NOVO - PA,15,244
+202450480001,963720,2025-01-06,MUNICIPIO DE ITAPE,Pavimentacao de estradas vicinais no municipio de Itape-Ba.,382000.00,ITAPÉ - BA,15,244
 202450480001,963722,2024-07-18,MUNICIPIO DE CHAPADAO DO SUL,Construcao e pavimentacao de vias (estradas vicinais),477500.00,CHAPADÃO DO SUL - MS,15,244
 202450480001,963795,2024-08-06,MUNICIPIO DE DOM JOAQUIM,CONSTRUCAO DE PONTE,382000.00,DOM JOAQUIM - MG,15,244
 202450480001,963796,2024-07-16,DEPARTAMENTO ESTADUAL DE INFRA-ESTRUTURA RODOVIARIA DE SERGIPE - DER/SE,Pavimentacao em areas rurais (estradas vicinais) no Municipio de Caninde de Sao Francisco/SE,1050500.00,SERGIPE (UF),15,244

@@ -141,7 +141,8 @@ data,lista,mudanca,kind,n
 2026-12-15,cnep,entrou,empresa,5
 2026-12-15,cnep,entrou,pessoa,2
 2026-12-15,cnep,saiu,empresa,2
-2026-12-16,ceis,entrou,empresa,24
-2026-12-16,ceis,entrou,pessoa,3
-2026-12-16,ceis,saiu,empresa,57
-2026-12-16,ceis,saiu,pessoa,24
+2026-12-16,ceis,entrou,empresa,52
+2026-12-16,ceis,entrou,pessoa,6
+2026-12-16,ceis,saiu,empresa,59
+2026-12-16,ceis,saiu,pessoa,25
+2026-12-16,cnep,entrou,empresa,1

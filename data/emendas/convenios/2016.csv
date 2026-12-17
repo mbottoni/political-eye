@@ -998,7 +998,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201619860010,829579,2016-06-06,MUNICIPIO DE ROLANTE,Calcadas de Passeio com blocos de concreto no Municipio de Rolante/RS.,245850.00,ROLANTE - RS,15,451
 201619860010,829938,2016-06-28,MUNICIPIO DE CACAPAVA DO SUL,Implantacao de passeio publico e ciclovia,245850.00,CAÇAPAVA DO SUL - RS,15,451
 201619860010,830544,2016-05-27,MUNICIPIO DE FORMIGUEIRO,"Implantacao de pavimentacao, passeio e micro drenagem da Rua Caciano Antonio Vieira, no trecho compreendido entre a proximidade da Rua Evaldo Loose ate a Rua 7 de Setembro.",245850.00,FORMIGUEIRO - RS,15,451
-201619860011,831351,2016-06-06,MUNICIPIO DE NOVA HARTZ,Construcao e Implantacao de Quadra Poliesportiva Coberta no Bairro Liberdade em Nova Hartz/RS.,243750.00,NOVA HARTZ - RS,27,812
+201619860011,831351,2016-06-06,MUNICIPIO DE NOVA HARTZ,Construcao e Implantacao de Quadra Poliesportiva Coberta no Bairro Liberdade em Nova Hartz/RS.,243750.00,PORTO ALEGRE - RS,27,812
 201619860011,831492,2016-06-10,MUNICIPIO DE CACHOEIRA DO SUL,Implantacao e Modernizacao de Infraestrutura Esportiva,243750.00,CACHOEIRA DO SUL - RS,27,812
 201619860011,831629,2016-06-02,MUNICIPIO DE DILERMANDO DE AGUIAR,Construcao de arquibancadas em Complexo Esportivo,243750.00,DILERMANDO DE AGUIAR - RS,27,812
 201619860011,831644,2016-05-30,MUNICIPIO DE SAO PEDRO DO SUL,"Construcao de Quadra de Esportes, nas proximidades dos Bairros Schmidt e Nova Alemanha, no municipio de Sao Pedro do Sul/RS",243750.00,SÃO PEDRO DO SUL - RS,27,812
@@ -4250,7 +4250,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201628580004,833007,2016-12-15,MUNICIPIO DE CHUVISCA,Aquisicao de patrulha mecanizada,126750.00,CHUVISCA - RS,20,608
 201628580004,833040,2016-12-15,MUNICIPIO DE ROLANTE,Aquisicao de Patrulha Agricola Mecanizada,184488.13,ROLANTE - RS,20,608
 201628580004,835618,2016-07-21,MUNICIPIO DE SANTANA DA BOA VISTA,Aquisicao de Patrulha Agricola Mecanizada,97500.00,SANTANA DA BOA VISTA - RS,20,608
-201628580004,835638,2016-11-03,MUNICIPIO DE NOVA HARTZ,Aquisicao de maquina e implementos agricolas,107250.00,NOVA HARTZ - RS,20,608
+201628580004,835638,2016-11-03,MUNICIPIO DE NOVA HARTZ,Aquisicao de maquina e implementos agricolas,107250.00,PORTO ALEGRE - RS,20,608
 201628580004,841005,2017-01-05,MUNICIPIO DE COQUEIRO BAIXO,Aquisicao PATRULHA AGRICOLA MECANIZADA,186273.72,COQUEIRO BAIXO - RS,20,608
 201628580009,832238,2016-08-09,HOSPITAL SAO SEBASTIAO MARTIR,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,405000.00,RIO GRANDE DO SUL (UF),10,302
 201628580009,832348,2016-07-11,SOCIEDADE BENEFICENTE SAO JOSE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,199990.00,RIO GRANDE DO SUL (UF),10,302
@@ -7804,7 +7804,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201636840004,839621,2016-12-22,MUNICIPIO DE UNIAO DOS PALMARES,Construcao de Quadra descoberta no municipio de Uniao dos Palmares-AL.,438750.00,UNIÃO DOS PALMARES - AL,27,812
 201636840005,835536,2016-12-22,MUNICIPIO DE IBATEGUARA,Urbanizacao da Praca Central de Ibateguara-AL,587159.63,IBATEGUARA - AL,23,695
 201636850005,829519,2016-06-06,MUNICIPIO DE TAQUARA,Execucao de obras de pavimentacao e qualificacao de vias urbanas no municipio de Taquara/RS,245850.00,TAQUARA - RS,15,451
-201636850005,830515,2016-06-06,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana, contendo obras de Pavimentacao, Passeio Publico e Sinalizacao Viaria em ruas do Bairro Campo Vicente em Nova Hartz/RS.",245850.00,NOVA HARTZ - RS,15,451
+201636850005,830515,2016-06-06,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana, contendo obras de Pavimentacao, Passeio Publico e Sinalizacao Viaria em ruas do Bairro Campo Vicente em Nova Hartz/RS.",245850.00,PORTO ALEGRE - RS,15,451
 201636850005,837907,2016-12-30,MUNICIPIO DE QUARAI,PAVIMENTACAO NAS RUAS DA VILA EURIDICE FERREIRA MELO.,245850.00,QUARAÍ - RS,15,451
 201636850006,831825,2016-07-13,MUNICIPIO DE NOVO HAMBURGO,Reforma do Ginasio municipal ALBERTO MOSMANN de Novo Hamburgo/RS.,243750.00,NOVO HAMBURGO - RS,27,812
 201636850006,831835,2016-11-22,MUNICIPIO DE ALVORADA,Implantacao e Modernizacao de Infraestrutura Esportiva,243750.00,ALVORADA - RS,27,812

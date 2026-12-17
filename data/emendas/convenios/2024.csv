@@ -105,6 +105,8 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202414110010,936817,2022-12-22,FUNDACAO UNIVERSITARIA MENDES PIMENTEL,Conjugacao de esforcos entre os participes visando a execucao da Politica de Permanencia de estudantes na UFMG.,260227704.57,MINAS GERAIS (UF),12,364
 202414110019,961389,2024-12-24,IRMANDADE DA SANTA CASA DE MISERICORDIA DE MUZAMBINHO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1086938.00,MINAS GERAIS (UF),10,302
 202414110019,962391,2025-01-10,SANTA CASA DE MISERICORDIA DE AREADO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,756982.00,MINAS GERAIS (UF),10,302
+202414450004,973271,2025-01-10,FUNDACAO HOSPITALAR DE COSTA RICA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,829000.00,MATO GROSSO DO SUL (UF),10,302
+202414450004,973467,2025-01-10,FUNDACAO HOSPITALAR DE COSTA RICA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,949000.00,MATO GROSSO DO SUL (UF),10,302
 202414510002,971607,2025-01-14,FUNDACAO DE CULTURA DE MATO GROSSO DO SUL,"Apoiar a realizacao do Festival de Inverno de Bonito e o Festival do TORO CANDIL, na cidade de Porto Murtinho-MS",1000000.00,MATO GROSSO DO SUL (UF),13,392
 202414510006,973199,2025-01-10,INSTITUTO IMOLE,"Realizar o Encontro de Sanfoneiros, na regiao norte do Mato Grosso do Sul.",300000.00,RIO VERDE DE MATO GROSSO - MS,13,392
 202414510013,960495,2024-06-26,ASSOCIACAO AMIGOS DO CINEMA E DA CULTURA,"Realizar o BONITO CINESUR FESTIVAL DE CINEMA SUL-AMERICANO DE BONITO 2024 na cidade de Bonito, Mato Grosso do Sul, com mostras competitivas do cinema sul-americano, mostras competitivas de filme sul-mato-grossense, mostras competitivas de filmes de tematica ambiental e mostra paralela do filme infantojuvenil. Alem de premiacoes, debates, rodadas de discussoes visando acordos internacionais, intercambio com os mais",800000.00,BONITO - MS,13,392
@@ -390,6 +392,8 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202420830008,973732,2025-05-13,FUNDACAO ANTONIA MARIA DA CONCEICAO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1870000.00,CEARÁ (UF),10,302
 202420830013,962286,2024-08-02,INSTITUTO DE ASSISTENCIA E PROTECAO SOCIAL,"O Termo de Fomento destina-se a formalizar uma parceria para a execu??o do Projeto CRC-IAPS Fortaleza. Este projeto tem como objetivo principal ampliar o processo de forma??o profissional, tecnol?gico, educacional e ambiental, visando qualificar pessoas em situa??o de vulnerabilidade social. A iniciativa promove a inclus?o digital, capacitando os participantes em habilidades s?cio-profissionais e conscientizando-os",271585.00,CEARÁ (UF),24,126
 202420980012,955795,2024-06-20,ASSOCIACAO BRASILEIRA DE CRIADORES DE CAVALOS CRIOULOS,"Apoio a Realizacao de exposicao agropecuaria com provas funcionais do Cavalo Crioulo, a modalidade em questao e: Freio do Proprietario.",95500.00,PELOTAS - RS,20,608
+202421700003,973271,2025-01-10,FUNDACAO HOSPITALAR DE COSTA RICA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,829000.00,MATO GROSSO DO SUL (UF),10,302
+202421700003,973467,2025-01-10,FUNDACAO HOSPITALAR DE COSTA RICA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,949000.00,MATO GROSSO DO SUL (UF),10,302
 202422100005,968095,2024-12-27,FUNDACAO CENTRO DE INOVACAO E TECNOLOGIA DA REGIAO DE BIGUACU - CITEB,"Modernizacao da estrutura do laboratorio e dos equipamentos, alem da ampliacao dos servicos de laboratorio de P&D de novos produtos, oferecidos pela incubadora do CITeB, para uso das startups e novas empresas do agronegocio da regiao.",500000.00,SANTA CATARINA (UF),19,572
 202422100005,971233,2025-01-03,FUNDACAO EDUCACIONAL DE CRICIUMA,"Crescimento e Competitividade Economica no Sul Catarinense: Identificacao, Mensuracao e Avaliacao da Eficiencia e do Desenvolvimento Tecnologico",500000.00,SANTA CATARINA (UF),19,572
 202422100006,960272,2024-09-04,FUNDACAO UNIVERSIDADE DO OESTE DE SANTA CATARINA,"Promover a disseminacao e a valorizacao do conhecimento cientifico produzido em diferentes municipios de Santa Catarina, por meio do Evento Unoesc Day.",200000.00,SANTA CATARINA (UF),19,573
@@ -445,12 +449,14 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202424680024,961268,2024-12-23,CENTRO MEDICO ELSIMAR COUTINHO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,BAHIA (UF),10,302
 202424680024,961283,2024-12-17,LIGA ALVARO BAHIA CONTRA A MORTALIDADE INFANTIL,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,BAHIA (UF),10,302
 202424680024,970338,2025-01-10,ASS DE PAIS E AMIGOS DOS EXCEPCIONAIS DE SALVADOR,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,399888.00,BAHIA (UF),10,302
+202424680024,970339,2024-12-24,ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS DE GANDU,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,BAHIA (UF),10,302
 202424870003,959444,2024-12-23,IRMANDADE DA SANTA CASA DE MISERICORDIA DE OLIVEIRA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,350000.00,MINAS GERAIS (UF),10,302
 202424870004,964114,2024-12-24,INSTITUTO CULTURAL AMILCAR MARTINS,"Realizar capacitacao em tratativas e preservacao de Colecoes Especiais para bibliotecarios e profissionais de bibliotecas e realizar o tratamento e a organizacao do acervo de Obras Raras com manutencao do Instituto Cultural Amilcar Martins, em Belo Horizonte - MG.",450000.00,MINAS GERAIS (UF),13,392
 202424870004,964895,2024-12-24,ACADEMIA MINEIRA DE LETRAS,"Dar continuidade as acoes de manutencao do Palacete Borges da Costa e dar sequencia as acoes de organizacao, tratamento, digitalizacao e disponibilizacao do acervo bibliografico e literario da Academia Mineira de Letras.",200000.00,MINAS GERAIS (UF),13,392
 202425170010,961452,2024-12-20,CENTRO ESPIRITA NOSSO LAR CASAS ANDRE LUIZ,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,300000.00,SÃO PAULO (UF),10,302
 202425170010,962406,2024-12-19,IRMANDADE SAO JOSE DE NOVO HORIZONTE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,500000.00,SÃO PAULO (UF),10,302
 202425170010,962418,2024-12-19,SOCIEDADE CAMPINEIRA DE EDUCACAO E INSTRUCAO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,SÃO PAULO (UF),10,302
+202425170014,955793,2025-01-09,MUNICIPIO DE MIRACATU,Implementacao e Desenvolvimento do Projeto Esportes para Todos no Municipio de Miracatu/SP,571585.00,MIRACATU - SP,27,812
 202425170014,957172,2024-08-15,ASSOCIACAO DESPORTIVA FACEX - ADF,"Realizacao do Evento Pedalada do Bem, no Estado de Sao Paulo",443560.00,SÃO PAULO (UF),27,812
 202425170014,958294,2025-01-13,ASSOCIACAO CAMINHO DO ESPORTE - ACE,"Apoio a Realizacao do Evento Arena Verao, no Municipio de Guaruja/SP",800000.00,SÃO PAULO (UF),27,812
 202425170014,958522,2025-01-08,INSTITUTO SEMPRE AMIGOS,Apoio a Realizacao do Evento Esporte e Saude no Municipio de Santos/SP,800000.00,SÃO PAULO (UF),27,812
@@ -1645,7 +1651,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202440310005,971002,2024-12-31,FUNDACAO ALEIXO BELOV,Desenvolver atividades educativas e socioculturais no Museu do Mar Aleixo Belov; Elaborar e distribuir material educativo; Criar maquete nautica didatica.,400000.00,BAHIA (UF),13,392
 202440330001,971155,2025-01-07,UNIAO BRASILEIRA DE EDUCACAO E ASSISTENCIA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,RIO GRANDE DO SUL (UF),10,302
 202440330002,966813,2024-08-28,MUNICIPIO DE MINAS DO LEAO,Intervencao de qualificacao viaria no perimetro urbano do municipio.,384205.00,MINAS DO LEÃO - RS,15,451
-202440330002,967995,2024-09-23,MUNICIPIO DE NOVA HARTZ,"Pavimentacao de trecho da Rua Val Paraiso, Bairro Campo Vicente",384205.00,NOVA HARTZ - RS,15,451
+202440330002,967995,2024-09-23,MUNICIPIO DE NOVA HARTZ,"Pavimentacao de trecho da Rua Val Paraiso, Bairro Campo Vicente",384205.00,PORTO ALEGRE - RS,15,451
 202440330002,967996,2024-09-19,MUNICIPIO DE CANGUCU,Intervencoes de qualificacao viaria no perimetro urbano do Municipio de Cangucu/RS.,384205.00,CANGUÇU - RS,15,451
 202440340010,959321,2025-01-20,FUNDACAO ARAUCARIA,"Constitui objeto deste convenio implementar, no Estado do Parana, a Emenda Parlamentar da Deputada Federal Luisa Canziani no 40340010 Objetivo: Emenda destinada ao Projeto WASH no Estado do Parana, em parceria com a Fundacao Araucaria",300000.00,PARANÁ (UF),19,571
 202440340011,964658,2025-01-02,FUNDACAO ARAUCARIA,"O Festival Internacional de Inovacao Londrina, tem por objetivo a criacao de um evento dinamico quepromova e estimule o intercambio de ideias, conhecimento, pesquisa, experiencia e negocios, que impulsione o desenvolvimento de Ecossistemas de Inovacao",300000.00,PARANÁ (UF),19,571
@@ -1730,6 +1736,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202440730008,966301,2025-01-10,CONSORCIO INTERMUNICIPAL DE INFRAESTRUTURA RODOVIARIA URBANA E RURAL - CIDIRUR,"Pavimentacao asfaltica nos Municipios de Tres Cachoeiras, Mampituba, Itati, Morrinhos do Sul, Tres Forquilhas, Dom Pedro de Alcantara e Torres.",1056358.00,RIO GRANDE DO SUL (UF),15,451
 202440770006,972611,2025-01-13,MUNICIPIO DE COROMANDEL,Aquisicao de maquinas e equipamentos.,191000.00,COROMANDEL - MG,20,608
 202440770006,972677,2025-01-13,MUNICIPIO DE COMENDADOR GOMES,Aquisicao de Maquinas e Equipamentos,191000.00,COMENDADOR GOMES - MG,20,608
+202440770007,973717,2025-01-10,SANTA CASA DE MONTE ALEGRE DE MINAS,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,375963.00,MINAS GERAIS (UF),10,302
 202440780005,1AAQKR,2023-12-29,INST INTERAMERICANO DE COOPERACAO PARA A AGRICULTURA,PROJETO DE COOPERAÇÃO TÉCNICA FORTALECER OS INSTRUMENTOS DE GOVERNANÇAORDENAMENTO TERRITORIAL VOLTADOS À INCLUSÃO ECONÔMICA SÓCIO PRODUTIVA.,80000000.00,ACRE (UF),04,127
 202440780005,961477,2024-12-25,INSTITUTO GAMECON,"Realizar a Gamecon Acre, um circuito de animacao do ecossistema gamer acreano para acelerar o desenvolvimento do mercado criativo e a profissionalizacao do setor de games e impulsionar o empreendedorismo de base tecnologica e cultural.",9550000.00,ACRE (UF),04,127
 202440780024,963932,2025-01-10,APAS - ASSOCIACAO DE PROTECAO E AMPARO SOCIAL,ACOES DE VIGILANCIA EM SAUDE E AMBIENTE,5000000.00,ACRE (UF),10,305
@@ -2137,6 +2144,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202441380013,962905,2024-12-26,HANDEBOL CLUBE CEARENSE,"Implementacao e Desenvolvimento do Projeto Handebol na Quadra e na Areia, na cidade de Fortaleza/CE",100000.00,CEARÁ (UF),27,812
 202441380013,963801,2025-01-14,ASSOCIACAO MARACUJA MANIA,Apoio a Desenvolvimento do Projeto Maracuja Mania no Municipio de Caucaia/CE,100000.00,CEARÁ (UF),27,812
 202441380015,955796,2024-05-15,FEDERACAO DA AGRICULTURA E PECUARIA DO ESTADO DO CEARA,"Realizacao de parceria para custeio de despesas para o evento: PECNORDESTE 2024 - Seminario Nordestino do Agro e Feira do Agro Norte e Nordeste, que ocorrera em Fortaleza.",382000.00,CEARÁ (UF),20,608
+202441380015,956007,2024-06-26,MUNICIPIO DE GRANJA,Execucao de Obras ou Servicos de Engenharia em Estradas Vicinais.,573000.00,GRANJA - CE,20,608
 202441380015,956061,2024-06-18,"INSTITUTO FUTURE DE JUVENTUDE, PROMOCAO, TURISMO, CULTURA E DESENVOLVIMENTO SUSTENTAVEL",APOIAR A REALIZACAO DO 5o SEMINARIO LOGISTICA NO AGRONEGOCIO,573000.00,CEARÁ (UF),20,608
 202441380015,956063,2024-06-24,INSTITUTO ECOCO DO BRASIL,"Implantar uma unidade agroindustrial para beneficiamento de cocos verdes e leite de cabra, visando o fortalecimento dessas cadeias produtivas atraves da garantia de escoamento da producao e melhoria na agregacao dos produtos.",1910000.00,CEARÁ (UF),20,608
 202441380015,965926,2025-01-13,"INSTITUTO FUTURE DE JUVENTUDE, PROMOCAO, TURISMO, CULTURA E DESENVOLVIMENTO SUSTENTAVEL",APOIAR A REALIZACAO DO 7o SEMINARIO AGUA INNOVATION,105050.00,CEARÁ (UF),20,608
@@ -2408,6 +2416,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202442710011,970542,2024-12-27,GRUPO HOSPITALAR SAO ROQUE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,250000.00,Nacional,10,302
 202442710011,971039,2024-12-27,IRMANDADE DA SANTA CASA DE MISERICORDIA DE PORTO ALEGRE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,750000.00,Nacional,10,302
 202442710011,971042,2025-01-07,SOCIEDADE BENEFICENTE DO HOSPITAL DE CARIDADE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,2500000.00,Nacional,10,302
+202442720007,971646,2025-01-01,POLICIA CIVIL DO ESTADO DE RONDONIA,"Modernizacao do aparelhamento tecnologico da Policia Civil do Estado de Rondonia, por meio da aquisicao de equipamentos de informatica e equipamentos de audiovisual, visando aumentar a eficiencia e a eficacia dos trabalhos analiticos e operacionais, contribuindo para uma resposta mais agil as demandas de seguranca publica.",500000.00,RONDÔNIA (UF),06,181
 202442730003,959020,2025-01-10,ASSOCIACAO EDUCACIONAL E CARITATIVA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,500000.00,SANTA CATARINA (UF),10,302
 202442730003,959025,2024-12-30,FUNDACAO HOSPITALAR DE BLUMENAU,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,2000000.00,SANTA CATARINA (UF),10,302
 202442730003,961656,2024-12-24,ASSOCIACAO HOSPITALAR LENOIR VARGAS FERREIRA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1000000.00,SANTA CATARINA (UF),10,302
@@ -3203,6 +3212,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202444150007,962411,2025-01-10,SANTA CASA DE MISERICORDIA DE PRESIDENTE PRUDENTE,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,200000.00,SÃO PAULO (UF),10,302
 202444160003,972262,2025-01-06,DREAM CENTER,Implementacao e Desenvolvimento do Projeto POTENCIAL EM FOCO - TRANSFORMACAO ATRAVES DO APRENDIZADO no Municipio do Rio de Janeiro.,1000000.00,RIO DE JANEIRO (UF),14,422
 202444160004,970472,2025-01-10,ASSOCIACAO PESTALOZZI DE BARRA DO PIRAI,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,671387.00,RIO DE JANEIRO (UF),10,302
+202444160005,960395,2024-07-05,FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MIGUEL PEREIRA,CONSTRUCAO DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,2870655.00,MIGUEL PEREIRA - RJ,10,302
 202444160007,956233,2024-12-19,INSTITUTO MOVE O MUNDO,Implementacao e Desenvolvimento do Projeto - MOVE SUPERACAO no Municipio do Rio de Janeiro /RJ,800000.00,RIO DE JANEIRO (UF),27,812
 202444160008,971518,2025-01-03,MUNICIPIO DE RESENDE,Implantacao de um Terminal Rodoviario no Municipio de Resende/RJ,384205.00,RESENDE - RJ,15,453
 202444160009,973457,2025-01-10,ASSOCIACAO ESPACO SOCIAL CIDADANIA PRA TODOS,"Implementacao e Desenvolvimento do Projeto Coletivo do Esporte, no Estado do Rio de Janeiro",800000.00,RIO DE JANEIRO (UF),27,812
@@ -4165,6 +4175,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,961541,2024-12-24,MUNICIPIO DE MACHADOS,Reforma da Praca de eventos do municipio de Machados/PE.,481075.00,MACHADOS - PE,23,695
 202450070002,961543,2024-06-27,MUNICIPIO DE INDIAROBA,"Construcao de Infraestrutura e Pavimentacao de acesso a Orla dos Rios Indiaroba e Piaui, no Municipio de Indiaroba/SE.",2867337.00,INDIAROBA - SE,23,695
 202450070002,961549,2024-07-23,MUNICIPIO DE SANTO ANTONIO DA BARRA,Construcao de Praca no Municipio de Santo Antonio da Barra/GO.,432655.00,SANTO ANTÔNIO DA BARRA - GO,23,695
+202450070002,961552,2024-07-11,MUNICIPIO DE MIGUEL PEREIRA,Revitalizacao da Orla do Lago Javary no municipio de Miguel Pereira/RJ.,481104.00,MIGUEL PEREIRA - RJ,23,695
 202450070002,961554,2024-07-08,MUNICIPIO DE SAPUCAIA,Construcao de portais no Municipio de Sapucaia/RJ,481104.00,SAPUCAIA - RJ,23,695
 202450070002,961557,2024-07-23,MUNICIPIO DE HUGO NAPOLEAO,"Urbanizacao da Orla da Barragem da Lagoinha, no municipio de Hugo Napoleao/PI.",1299585.00,HUGO NAPOLEÃO - PI,23,695
 202450070002,961559,2024-07-30,MUNICIPIO DE FLORES,Construcao de Portico no municipio de Flores-PE.,1104527.00,FLORES - PE,23,695
@@ -4184,6 +4195,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,961765,2025-01-06,MUNICIPIO DE GUARABIRA,"Construcao e reforma de infraestrutura na Praca de Eventos Frei Damiao, no Municipio de Guarabira/PB",4068486.00,GUARABIRA - PB,23,695
 202450070002,961766,2024-07-02,MUNICIPIO DE CAMANDUCAIA,Revitalizacao do Parque do Cadete de Monte Verde no municipio de Camanducaia - MG.,914229.00,CAMANDUCAIA - MG,23,695
 202450070002,961771,2024-06-26,MUNICIPIO DE TOLEDO,Reforma no Centro de Eventos Ismael Sperafico no municipio de Toledo-PR.,1818937.00,TOLEDO - PR,23,695
+202450070002,962201,2024-08-05,MUNICIPIO DE JAGUARIBE,"Pavimentacao de acesso a Orla do Rio Jaguaribe, no municipio de Jaguaribe/CE.",4306992.00,JAGUARIBE - CE,23,695
 202450070002,962203,2024-07-23,MUNICIPIO DE LAGO DA PEDRA,"Pavimentacao de Acesso ao Parque de Vaquejada, no Municipio de Lago da Pedra/MA.",5552203.00,LAGO DA PEDRA - MA,23,695
 202450070002,962204,2025-01-07,MUNICIPIO DE PARATY,Reforma no terminal rodoviario intermunicipal no municipio de Paraty/RJ.,481104.00,PARATY - RJ,23,695
 202450070002,962222,2024-07-29,MUNICIPIO DE CATUNDA,Construcao de Terminal Rodoviario Intermunicipal e Interestadual no municipio de Catunda/CE.,1281168.93,CATUNDA - CE,23,695
@@ -4242,6 +4254,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,963374,2024-08-07,MUNICIPIO DE BOM JESUS,Construcao de infraestrutura no Parque Ecologico com pavimentacao de acesso no municipio de Bom Jesus/GO,1374277.00,BOM JESUS DE GOIÁS - GO,23,695
 202450070002,963395,2025-01-08,MUNICIPIO DE PALMINOPOLIS,"Revitalizacao e Reforma do Centro de Eventos, no municipio de Palminopolis/GO.",413275.00,PALMINÓPOLIS - GO,23,695
 202450070002,963403,2024-07-26,MUNICIPIO DE GAMELEIRA,Construcao de Infraestrutura no Mirante Santa Maria e no Mirante Francisco Pinto no Municipio de Gameleira/PE.,481104.00,GAMELEIRA - PE,23,695
+202450070002,963439,2024-07-08,MUNICIPIO DE ITAPETININGA,Revitalizacao da Praca da Vila Olho Dagua no municipio de Itapetininga/SP.,481104.00,ITAPETININGA - SP,23,695
 202450070002,963441,2024-08-02,MUNICIPIO DE CAMACAN,"Reforma da Praca da Biblia, no Municipio de Camacan/BA.",481104.00,CAMACAN - BA,23,695
 202450070002,963449,2024-07-25,MUNICIPIO DE CARIACICA,"Construcao de Cais na Orla do Rio Santa Maria, no municipio de Cariacica/ES",659540.00,CARIACICA - ES,23,695
 202450070002,963732,2024-09-05,MUNICIPIO DE SANTA BARBARA,Reforma da Praca Jose A Santos no municipio de Santa Barbara/BA.,432655.00,SANTA BÁRBARA - BA,23,695
@@ -4277,9 +4290,11 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,964000,2024-08-06,MUNICIPIO DE GOIAS,Construcao de Portal no municipio de Goias/GO,848815.00,GOIÁS - GO,23,695
 202450070002,964018,2024-08-09,MUNICIPIO DE SANTO ANTONIO DO MONTE,Reforma do EcoPark Guandu no Municipio de Santo Antonio do Monte/MG.,384205.00,SANTO ANTÔNIO DO MONTE - MG,23,695
 202450070002,964028,2024-08-06,MUNICIPIO DE GOIAS,Construcao de praca no municipio de Goias/GO,450000.00,GOIÁS - GO,23,695
+202450070002,964031,2024-07-10,MUNICIPIO DE SAO ROQUE,Pavimentacao de acesso ao Parque do Saboo no municipio de Sao Roque/SP.,2870210.00,SÃO ROQUE - SP,23,695
 202450070002,964069,2024-07-30,SECRETARIA DO TURISMO DO ESTADO DO PIAUI,"Reforma da Praca Sete de Setembro, no Municipio de Bom Jesus-PI.",960019.00,Nacional,23,695
 202450070002,964094,2024-08-09,MUNICIPIO DE FREI MARTINHO,Revitalizacao do Centro Cultural e Eventos Edvaldo Motta no municipio de Frei Martinho/PB.,644265.00,FREI MARTINHO - PB,23,695
 202450070002,964407,2025-01-09,MUNICIPIO DE NOSSA SENHORA DA GLORIA,Reforma da Praca de Eventos no Municipio de Nossa Senhora da Gloria/SE.,960019.00,NOSSA SENHORA DA GLÓRIA - SE,23,695
+202450070002,964413,2024-07-15,MUNICIPIO DE FRANCO DA ROCHA,Reforma e Construcao de infraestrutura no Parque Benedito Bueno de Morais no municipio de Franco da Rocha/SP.,1299585.00,FRANCO DA ROCHA - SP,23,695
 202450070002,964422,2024-08-16,MUNICIPIO DE SALTO DE PIRAPORA,Construcao de infraestrutura na Orla do Lago dos Ourives do municipio de Salto de Pirapora/SP.,481104.00,SALTO DE PIRAPORA - SP,23,695
 202450070002,964440,2024-07-24,MUNICIPIO DE ALEGRIA,Pavimentacao de acesso ao Balneario Cascatinha no Municipio de Alegria/RS 3 etapa.,384205.00,ALEGRIA - RS,23,695
 202450070002,964459,2024-07-08,MUNICIPIO DE ARROIO TRINTA,Pavimentacao do Acesso ao Mirante da Aparecida no Municipio de Arroio Trinta/SC,413275.00,ARROIO TRINTA - SC,23,695
@@ -4296,10 +4311,12 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,964591,2024-07-22,MUNICIPIO DE PORTO MURTINHO,Construcao do Centro de Apoio ao Turista no municipio de Porto Murtinho/MS.,674903.00,PORTO MURTINHO - MS,23,695
 202450070002,964594,2024-08-05,MUNICIPIO DE CAMPO BELO,"Reforma da pavimentacao de acesso da Praca do Comercial, Praca Nossa Senhora Aparecida e Praca Sao Benedito no municipio de Campo Belo/MG.",1441714.00,CAMPO BELO - MG,23,695
 202450070002,964596,2024-08-05,MUNICIPIO DE CAMPO BELO,"Reforma das Pracas Conego Ulisses, Menotti D'Aurea e Expedicionarios no municipio de Campo Belo/MG.",1441714.00,CAMPO BELO - MG,23,695
+202450070002,964601,2024-12-27,MUNICIPIO DE JANDAIRA,Urbanizacao na Orla da Praia de Costa Azul no Municipio deJandaira/BA.,1374277.00,JANDAÍRA - BA,23,695
 202450070002,964610,2024-09-23,MUNICIPIO DE ANDARAI,"Construcao de Portal, implantacao de sinalizacao turistica e revitalizacao e reforma da infraestrutura de acesso a Praca do Sol, no Municipio de Andarai/BA.",960019.00,ANDARAÍ - BA,23,695
 202450070002,964618,2024-07-15,MUNICIPIO DE NOVA PETROPOLIS,"Reforma da Praca das Flores, no municipio de Nova Petropolis/RS - 2a etapa.",863680.00,NOVA PETRÓPOLIS - RS,23,695
 202450070002,964622,2024-08-12,MUNICIPIO DE PORTO REAL,Reforma e Modernizacao do Parque Horto Municipal no municipio de Porto Real/RJ.,1200867.00,PORTO REAL - RJ,23,695
 202450070002,964624,2024-08-01,MUNICIPIO DE SAO BENTO,"Construcao de terminal aeroportuario de passageiros, no municipio de Sao Bento/MA.",1374277.00,SÃO BENTO - MA,23,695
+202450070002,964625,2025-01-07,MUNICIPIO DE AXIXA DO TOCANTINS,"Construcao de Infraestrutura no Mirante da Serra do Estrondo, no municipio de Axixa do Tocantins/TO.",1319067.00,AXIXÁ DO TOCANTINS - TO,23,695
 202450070002,964760,2024-09-19,MUNICIPIO DE PORTO DE PEDRAS,Construcao de Praca e Urbanizacao na Orla da Praia do Patacho no municipio de Porto da Pedra/AL.,713662.00,PORTO DE PEDRAS - AL,23,695
 202450070002,964765,2024-12-27,MUNICIPIO DE ESPLANADA,"Reforma e Ampliacao da Praca Comunidade Morena, no municipio de Esplanada/BA",481104.00,ESPLANADA - BA,23,695
 202450070002,964786,2024-08-21,MUNICIPIO DE PIEDADE,Reforma e Ampliacao de Portal no municipio de Piedade-SP,1299585.00,PIEDADE - SP,23,695
@@ -4318,9 +4335,11 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,964994,2024-07-22,MUNICIPIO DE SANTO ANTONIO DO SUDOESTE,Construcao do Centro de Comercializacao de Produtos Associados ao Turismo no municipio de Santo Antonio do Sudoeste/PR.,578003.00,SANTO ANTÔNIO DO SUDOESTE - PR,23,695
 202450070002,965002,2024-12-30,MUNICIPIO DE RIBEIRAO CORRENTE,"Reforma e Construcao de Infraestrutura na Praca Santa Cruz, na Praca Santa Constancia, na Praca do Cafe e no Parque do Bosque Cinquentenario no municipio de Ribeirao Corrente/SP.",481104.00,RIBEIRÃO CORRENTE - SP,23,695
 202450070002,965014,2024-08-12,MUNICIPIO DE EMBAUBA,Pavimentacao de acesso com Construcao de infraestrutura na Orla da represa Municipal Embauba Domingos Garbin/SP.,960019.00,EMBAÚBA - SP,23,695
+202450070002,965017,2025-01-15,MUNICIPIO DE MATARACA,Revitalizacao de acesso a Orla da Praia de Barra de Camaratuba no municipio de Mataraca/PB,1299585.00,MATARACA - PB,23,695
 202450070002,965019,2024-07-23,MUNICIPIO DE LUIS EDUARDO MAGALHAES,Reforma da praca Leo Cordeiro e da praca Solar dos buritiz no Municipio de Luis Eduardo Magalhaes-BA.,960019.00,LUÍS EDUARDO MAGALHÃES - BA,23,695
 202450070002,965132,2024-08-07,MUNICIPIO DE TAMBAU,Construcao do Centro de Apoio ao Turista no municipio de Tambau/SP.,960019.00,TAMBAÚ - SP,23,695
 202450070002,965171,2024-12-24,MUNICIPIO DE ITAPETIM,Construcao de Portais Turisticos no Municipio de Itapetim/PE,1155950.00,ITAPETIM - PE,23,695
+202450070002,965172,2025-01-15,MUNICIPIO DE JUAREZ TAVORA,Pavimentacao de acesso ao Centro Cultural do municipio de Juarez Tavora/PB.,745639.00,JUAREZ TÁVORA - PB,23,695
 202450070002,965183,2024-07-29,MUNICIPIO DE NILO PECANHA,Construcao de Praca no municipio de Nilo Pecanha/BA.,551841.00,NILO PEÇANHA - BA,23,695
 202450070002,965184,2024-08-01,MUNICIPIO DE SAO JOSE DO EGITO,Construcao de Praca no municipio de Sao Jose do Egito/PE.,384205.00,SÃO JOSÉ DO EGITO - PE,23,695
 202450070002,965189,2024-07-31,MUNICIPIO DE PIRAJU,Construcao de infraestrutura de acesso ao Museu Historico Constantino Leman no Municipio de Piraju/SP,413275.00,PIRAJU - SP,23,695
@@ -4348,8 +4367,11 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,965627,2025-01-06,MUNICIPIO DE SERRA DE SAO BENTO,Revitalizacao da Praca de Eventos Arena da Serra no municipio de Serra de Sao Bento/RN.,481104.00,SERRA DE SÃO BENTO - RN,23,695
 202450070002,965630,2024-12-24,MUNICIPIO DE SAUDE,Construcao do Centro de Atendimento ao Turista no municipio de Saude/BA.,481104.00,SAÚDE - BA,23,695
 202450070002,965645,2024-07-26,MUNICIPIO DE REALEZA,Reforma e Construcao de Infraestrutura na Orla do Rio Iguacu no municipio de Realeza/PR.,481104.00,REALEZA - PR,23,695
+202450070002,965708,2024-12-24,MUNICIPIO DE MORRINHOS,"Construcao de Mirante no Monte Gargano, em Morrinhos/CE.",960019.00,MORRINHOS - CE,23,695
+202450070002,965709,2024-07-26,MUNICIPIO DE FRANCINOPOLIS,Construcao de Praca de Eventos no Municipio de Francinopolis-PI.,481104.00,FRANCINÓPOLIS - PI,23,695
 202450070002,965887,2024-09-06,MUNICIPIO DE NOVO BARREIRO,"Pavimentacao de acesso a Praca Municipal Solange Rodrigues, no municipio de Novo Barreiro/RS.",384205.00,NOVO BARREIRO - RS,23,695
 202450070002,965888,2024-07-26,MUNICIPIO DE SAO JOAO DEL REI,Reforma no Mirante do Cristo do municipio de Sao Joao Del Rei/MG.,960019.00,SÃO JOÃO DEL REI - MG,23,695
+202450070002,965889,2024-08-06,MUNICIPIO DE ILHA GRANDE,"Revitalizacao do terminal fluvial Porto do Tatus, no municipio de Ilha Grande/PI.",578003.00,ILHA GRANDE - PI,23,695
 202450070002,965928,2024-08-22,MUNICIPIO DE RIO DOS CEDROS,Construcao de Portal no Municipio de Rio dos Cedros/SC.,481104.00,RIO DOS CEDROS - SC,23,695
 202450070002,965941,2025-01-10,MUNICIPIO DE SAO JOSE DOS CORDEIROS,Reforma do Centro de Eventos Clube Municipal no Municipio de Sao Jose dos Cordeiros/PB.,481104.00,SÃO JOSÉ DOS CORDEIROS - PB,23,695
 202450070002,965942,2024-08-06,MUNICIPIO DE IBIRAJUBA,Construcao do Centro Cultural no municipio de Ibirajuba/PE.,1030346.00,IBIRAJUBA - PE,23,695
@@ -4387,6 +4409,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,971997,2025-01-07,MUNICIPIO DE JABOATAO DOS GUARARAPES,"Reforma e Construcao de Infraestrutura na Orla das Praias de Piedade, Candeias e Barra de Jangada no Municipio de Jaboatao dos Guararapes/PE - 2a Etapa.",2391283.00,JABOATÃO DOS GUARARAPES - PE,23,695
 202450070002,972001,2025-01-06,MUNICIPIO DE CORRENTE,Construcao de Infraestrutura no Parque da Cidade no municipio de Corrente/PI.,481104.00,CORRENTE - PI,23,695
 202450070002,972002,2025-01-08,MUNICIPIO DE COLOMBO,"Melhoria e adequacao de infraestrutura no Parque Natural 'Gruta do Bacaetava', no municipio de Colombo/PR.",432655.00,COLOMBO - PR,23,695
+202450070002,972004,2025-01-08,MUNICIPIO DE CAMPO MAIOR,Reforma do Teatro Municipal Sigefredo Pacheco no municipio de Campo Maior/PI,960019.00,CAMPO MAIOR - PI,23,695
 202450070002,972012,2025-01-08,MUNICIPIO DE DOUTOR MAURICIO CARDOSO,Pavimentacao de acesso a Orla do Rio Uruguai no municipio de Doutor Mauricio Cardoso/RS.,384205.00,DOUTOR MAURÍCIO CARDOSO - RS,23,695
 202450070002,972013,2025-01-06,MUNICIPIO DE NOVA SANTA RITA,"Construcao de Praca de Eventos, no municipio de Nova Santa Rita/PI",481104.00,NOVA SANTA RITA - PI,23,695
 202450070002,972014,2025-01-06,MUNICIPIO DE IMIGRANTE,"Adequacao e melhoria do acesso a Praca da Igreja da Paz, no municipio de imigrante/RS.",481104.00,IMIGRANTE - RS,23,695
@@ -4420,6 +4443,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450070002,972202,2025-01-06,MUNICIPIO DE DOUTOR RICARDO,"Construcao de infraestrutura de acesso a Orla da Lagoa Albino Stieven com urbanizacao, no Municipio de Doutor Ricardo/RS",432655.00,DOUTOR RICARDO - RS,23,695
 202450070002,972211,2025-01-07,MUNICIPIO DE SAO RAIMUNDO DAS MANGABEIRAS,Urbanizacao da Orla do Balneario do Porto Santo Antonio no municipio de Sao Raimundo das Mangabeiras/MA,2870210.00,SÃO RAIMUNDO DAS MANGABEIRAS - MA,23,695
 202450070002,972214,2025-01-03,MUNICIPIO DE TRES PONTAS,"Pavimentacao de Acesso a Orla do Lago de Furnas, no Municipio de Tres Pontas/MG - 2a Etapa",960019.00,TRÊS PONTAS - MG,23,695
+202450070002,972220,2025-01-07,MUNICIPIO DE SANTA CRUZ DOS MILAGRES,"Construcao do Centro de Comercializacao de ProdutosAssociados ao Turismo, no municipio de Santa Cruz dos Milagres - PI.",767341.00,SANTA CRUZ DOS MILAGRES - PI,23,695
 202450070002,972228,2025-01-06,MUNICIPIO DE GOIANINHA,Adequacao de acesso a orla do Rio Katu e Revitalizacao de edificacao publica para implantacao de Centro de Comercializacao de produtos associados ao turismo no municipio de Goianinha/RN.,481104.00,GOIANINHA - RN,23,695
 202450070002,972230,2025-01-03,MUNICIPIO DE IGUATAMA,"Revitalizacao do acesso e reforma de Praca Publica, no Municipio de Iguatama/MG",384205.00,IGUATAMA - MG,23,695
 202450100001,956048,2025-01-14,MUNICIPIO DE BELO CAMPO,Execucao de obras ou servicos de engenharia em estradas vicinais no municipio de Belo Campo/BA,955000.00,BELO CAMPO - BA,20,608
@@ -4868,6 +4892,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450360002,973551,2025-01-17,INSTITUTO ALBERT SABIN,"Adquirir equipamentos para atender mulheres em situacao de violencia, visando ampliar o acesso a servicos de protecao, orientacao juridica, apoio psicossocial e promocao de direitos nos estados de Minas Gerais, Piaui, Pernambuco, Para e Ceara.",10126026.00,Nacional,14,422
 202450360004,972822,2024-12-30,"CENTRO DE ESTUDOS, PESQUISA E DESENVOLVIMENTO TECNOLOGICO EM SAUDE COLETIVA","Estudo da participacao efetiva das mulheres em espacos de poder legislativo no Brasil, atraves do levantamento de dados estatisticos, evolucao historica, fatores impeditivos e politicas afirmativas potenciais para a ampliacao dessa participacao entre 1986 e 2024",170000.00,Nacional,14,422
 202450360004,973456,2025-12-01,FUNDACAO DE APOIO CIENTIFICO E TECNOLOGICO DO TOCANTINS,"Desenvolver e implementar estrategias para ampliar a participacao efetiva das mulheres em espacos de poder e decisao por meio de uma rede de pesquisa e colaboracao. O projeto visa consolidar dados, propor politicas e promover acoes afirmativas com foco na equidade de genero e na diversidade.",537612.00,Nacional,14,422
+202450410007,971767,2025-09-02,ASSOCIACAO BENEFICENTE SAO VICENTE DE PAULO,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,2000000.00,Nacional,10,302
 202450470001,966032,2024-08-28,ASSOCIACAO REDE RUA,Execucao do Programa Pontos de Apoio da Rua (PAR) para a populacao em situacao de rua do municipio de Sao Paulo.,2000000.00,Nacional,14,422
 202450470001,966033,2025-01-17,ASSOCIACAO REDE DOM HELDER CAMARA DE ECONOMIA SOLIDARIA,Execucao do Programa Pontos de Apoio da Rua (PAR) para a populacao em situacao de rua do municipio do Rio de Janeiro.,2000000.00,Nacional,14,422
 202450470001,966034,2024-08-12,INSTITUTO REDE DE BASE ORGANICA CATA SAMPA,"Fortalecimento estrutural das organizacoes de catadores no municipio de Sao Paulo, por meio da aquisicao de equipamentos.",1090227.45,Nacional,14,422
@@ -4900,6 +4925,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,958317,2025-01-07,MUNICIPIO DE NOVA GRANADA,Aquisicao de equipamentos para apoio a Infraestrutura Produtiva.,440143.00,NOVA GRANADA - SP,15,244
 202450480001,958318,2025-01-07,MUNICIPIO DE MORRO AGUDO DE GOIAS,AQUISICAO DE EQUIPAMENTOS PARA APOIO A INFRAESTRUTURA PRODUTIVA.,191000.00,MORRO AGUDO DE GOIÁS - GO,15,244
 202450480001,958369,2025-01-07,MUNICIPIO DE MUNDO NOVO,Aquisicao de maquinario para o municipio de Mundo Novo-Go.,191000.00,MUNDO NOVO - GO,15,244
+202450480001,958383,2025-01-07,AGENCIA ESTADUAL DE GESTAO DE EMPREENDIMENTOS,AQUISICAO DE MAQUINAS/EQUIPAMENTOS.,1623500.00,MATO GROSSO DO SUL (UF),15,244
 202450480001,958425,2025-01-07,MUNICIPIO DE ANORI,AQUISICAO DE EQUIPAMENTO,375460.00,ANORI - AM,15,244
 202450480001,958426,2025-01-07,MUNICIPIO DE GOIAS,Aquisicao de patrulha mecanizada para o municipio de Goias/GO,964550.00,GOIÁS - GO,15,244
 202450480001,958442,2025-01-07,MUNICIPIO DE MATAO,Aquisicao de maquinas e equipamentos.,286500.00,MATÃO - SP,15,244
@@ -5027,6 +5053,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,959372,2024-08-21,MUNICIPIO DE FILADELFIA,Pavimentacao de estradas vicinais em Filadelfia-TO,1050500.00,FILADÉLFIA - TO,15,244
 202450480001,959373,2024-08-12,MUNICIPIO DE FATIMA,Construcao e pavimentacao de vias (estradas vicinais) no municipio de Fatima - TO.,1910000.00,FÁTIMA - TO,15,244
 202450480001,959374,2024-08-29,MUNICIPIO DE MAMPITUBA,Pavimentacao no municipio de Mampituba/RS,382000.00,MAMPITUBA - RS,15,244
+202450480001,959375,2024-07-26,MUNICIPIO DE BOM CONSELHO,PAVIMENTACAO NO MUNICIPIO DE BOM CONSELHO PE,955000.00,BOM CONSELHO - PE,15,244
 202450480001,959377,2024-06-27,MUNICIPIO DE POCO DAS TRINCHEIRAS,Pavimentacao de vias rurais no Municipio de Poco das Trincheiras/AL.,916800.00,POÇO DAS TRINCHEIRAS - AL,15,244
 202450480001,959378,2024-06-21,MUNICIPIO DE UMARI,Pavimentacao em Areas Rurais do Municipio de Umari - Ceara,764000.00,UMARI - CE,15,244
 202450480001,959381,2024-06-17,MUNICIPIO DE ANGICAL,"Pavimentacao de estradas vicinais no distrito de Missao do Aricobe, no Municipio de Angical-BA",477500.00,ANGICAL - BA,15,244
@@ -5048,6 +5075,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,959404,2024-09-02,MUNICIPIO DE TABULEIRO DO NORTE,PAVIMENTACAO DO MUNICIPIO DE TABULEIRO DO NORTE-CE,955000.00,TABULEIRO DO NORTE - CE,15,244
 202450480001,959406,2024-08-06,MUNICIPIO DA LAGOA DOS GATOS,Pavimentacao de Estradas Vicinais no Municipio de Lagoa dos Gatos-PE.,955000.00,LAGOA DOS GATOS - PE,15,244
 202450480001,959407,2024-12-23,MUNICIPIO DE PARAIPABA,Pavimentacao no Municipio de Paraipaba - Ceara,936743.00,PARAIPABA - CE,15,244
+202450480001,959408,2024-08-16,MUNICIPIO DE LAGOA DO OURO,PAVIMENTACAO DE VIAS EM AREAS RURAIS NO MUNICIPIO DE LAGOA DO OURO/PE.,1432500.00,LAGOA DO OURO - PE,15,244
 202450480001,959409,2024-06-13,MUNICIPIO DE DEPUTADO IRAPUAN PINHEIRO,Pavimentacao em Areas Rurais do Municipio de Deputado Irapuan Pinheiro - Ceara,1623500.00,DEPUTADO IRAPUAN PINHEIRO - CE,15,244
 202450480001,959410,2024-07-18,MUNICIPIO DE ITAPEBI,PAVIMENTACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE ITAPEBI-BAHIA,650243.00,ITAPEBI - BA,15,244
 202450480001,959411,2024-08-06,MUNICIPIO DE PIRAPETINGA,Pavimentacao no municipio de Pirapetinga/MG,1273334.00,PIRAPETINGA - MG,15,244
@@ -5180,6 +5208,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202450480001,963795,2024-08-06,MUNICIPIO DE DOM JOAQUIM,CONSTRUCAO DE PONTE,382000.00,DOM JOAQUIM - MG,15,244
 202450480001,963796,2024-07-16,DEPARTAMENTO ESTADUAL DE INFRA-ESTRUTURA RODOVIARIA DE SERGIPE - DER/SE,Pavimentacao em areas rurais (estradas vicinais) no Municipio de Caninde de Sao Francisco/SE,1050500.00,SERGIPE (UF),15,244
 202450480001,963797,2024-07-16,MUNICIPIO DE FRANCISCO BADARO,PAVIMENTACAO DE VIAS RURAIS NO MUNICIPIO DE FRANCISCO BADARO.,382000.00,FRANCISCO BADARÓ - MG,15,244
+202450480001,963798,2025-01-09,MUNICIPIO DE FAZENDA RIO GRANDE,Pavimentacao Asfaltica em Estrada Rural no Municipio de Fazenda Rio Grande.,1967300.00,FAZENDA RIO GRANDE - PR,15,244
 202450480001,963799,2024-08-12,MUNICIPIO DE CACONDE,Pavimentacao Asfaltica de Estrada Vicinal,382000.00,CACONDE - SP,15,244
 202450480001,963800,2024-07-26,MUNICIPIO DE QUITERIANOPOLIS,Pavimentacao de estradas vicinais no municipio de Quiterianopolis CE,2483000.00,QUITERIANÓPOLIS - CE,15,244
 202450480001,963846,2025-01-07,MUNICIPIO DE BELA VISTA DO TOLDO,Aquisicao de equipamentos para apoio a infraestrutura produtiva.,348575.00,BELA VISTA DO TOLDO - SC,15,244
@@ -5236,6 +5265,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202460110001,965950,2025-01-13,INSTITUTO TERRA E TRABALHO,Aquisicao maquinas e equipamentos agricolas.,3818090.00,Nacional,20,608
 202460110001,966819,2025-01-13,MUNICIPIO DE IRUPI,Aquisicao de Maquinas e Equipamentos,573000.00,IRUPI - ES,20,608
 202460110002,965806,2025-01-14,MUNICIPIO DE AXIXA DO TOCANTINS,Execucao de Obras e Servicos de Engenharia para Estradas Vicinais,4172560.08,AXIXÁ DO TOCANTINS - TO,20,608
+202460110002,966170,2025-01-14,MUNICIPIO DE SENADOR JOSE PORFIRIO,execucao de obras e servicos de engenharia em estrada vicinal,1709450.00,SENADOR JOSÉ PORFÍRIO - PA,20,608
 202460110003,966517,2025-01-03,MUNICIPIO DE POMBAL,"Construcao de Pracas de eventos, no municipio de Pombal/PB.",432655.00,POMBAL - PB,23,695
 202460110003,966528,2024-10-21,MUNICIPIO DE BARRA DE SANTO ANTONIO,Construcao de Praca Multieventos no municipio de Barra de Santo Antonio/AL,960019.00,BARRA DE SANTO ANTÔNIO - AL,23,695
 202460110003,966530,2024-08-20,MUNICIPIO DE BRANQUINHA,Urbanizacao da Orla do Rio Mundau no Municipio de Branquinha/AL.,1624999.00,BRANQUINHA - AL,23,695
@@ -5637,6 +5667,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202471120012,963759,2024-12-09,SECRETARIA DE ESTADO DE AGRICULTURA FAMILIAR DE MATO GROSSO,"Aquisicao trator agricola, implementos agricolas e kits de apicultura.",1000000.00,MATO GROSSO (UF),15,244
 202471120013,959669,2024-06-14,ESTADO DE MATO GROSSO,Aquisicao de veiculo especial para seguranca publica e defesa civil.,12299520.00,MATO GROSSO (UF),05,244
 202471130006,971712,2024-12-31,SECRETARIA DE ESTADO DE JUSTICA E SEGURANCA PUBLICA - MS,"Fortalecer a Frota das Forcas de Seguranca Publica (CBMMS), por meio da aquisicao de viaturas.",2920500.00,MATO GROSSO DO SUL (UF),06,181
+202471130007,955918,2024-07-04,AGENCIA DE DESENVOLVIMENTO AGRARIO E EXTENSAO RURAL,AQUISICAO E DISTRIBUICAO DE ADUBO ORGANICO,43525000.00,MATO GROSSO DO SUL (UF),20,608
 202471130007,955949,2024-07-05,MUNICIPIO DE DOURADOS,Aquisicao e distribuicao de fertilizantes organicos.,4998000.00,DOURADOS - MS,20,608
 202471140003,971698,2024-12-31,SECRETARIA DE ESTADO DE JUSTICA E SEGURANCA PUBLICA -SEJUSP,"Modernizar as Unidades Integradas de Seguranca Publica da SEJUSP, por meio da aquisicao de equipamentosde audiovisual e informatica e, Modernizacao da Secretaria de Estado de Justica e Seguranca Publica de Minas Gerais, por meio da aquisicao de Viaturas visando a potencializacao da qualidade e rapidez dos atendimentos a populacao mineira.",1935399.58,MINAS GERAIS (UF),06,181
 202471140003,971699,2024-12-31,CORPO DE BOMBEIROS MILITAR DE MINAS GERAIS,"Modernizar o Corpo de Bombeiros Militar de Minas Gerais por meio da aquisicao de cameras termicas e ventiladores de pressao positiva, para melhorar a atuacao em prevencao e combate a sinistros.",4387631.85,MINAS GERAIS (UF),06,181
@@ -6048,6 +6079,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202471170014,964324,2024-09-02,MUNICIPIO DE CAPANEMA,Aquisicao de Maquinas e Equipamentos,238750.00,CAPANEMA - PR,20,608
 202471170016,958679,2024-05-28,MUNICIPIO DE CORONEL VIVIDA,Pavimentacao de vias no municipio de Coronel Vivida/PR - etapa II,9195910.00,CORONEL VIVIDA - PR,15,451
 202471180008,959479,2024-12-24,FUNDACAO MANOEL DA SILVA ALMEIDA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,365000.00,PERNAMBUCO (UF),10,302
+202471180008,961266,2025-01-09,FUNDACAO ALTINO VENTURA,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,506000.00,PERNAMBUCO (UF),10,302
 202471180008,962425,2024-12-11,INSTITUTO DE MEDICINA INTEGRAL PROFESSOR FERNANDO FIGUEIRA - IMIP,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1016608.00,PERNAMBUCO (UF),10,302
 202471180008,962430,2024-12-30,INSTITUTO SOCIAL DAS MEDIANEIRAS DA PAZ,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1200000.00,PERNAMBUCO (UF),10,302
 202471180008,962431,2024-12-18,SOCIEDADE PERNAMBUCANA DE COMBATE AO CANCER,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,3249783.00,PERNAMBUCO (UF),10,302
@@ -6239,6 +6271,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202471260010,972567,2025-01-15,MUNICIPIO DE GAROPABA,Quermesse de Garopaba,249750.00,GAROPABA - SC,23,695
 202471270001,971780,2024-12-30,FUNDACAO DE APOIO A PESQUISA E AO DESENVOLVIMENTO-FAPED,"Transferencia de recursos financeiros, pela EMBRAPA a FAPED, decorrente do Termo de Execucao Descentralizada (TED), a ser firmado entre a EMBRAPA e Instituto Nacional de Colonizacao e Reforma Agraria - INCRA para a realizacao de suporte administrativo e financeiro, pela FUNDACAO, visando a execucao das atividades descritas em projeto com o objeto de fortalecimento da soberania e seguranca alimentar e nutricional e in",990000.00,SERGIPE (UF),21,631
 202471270001,972924,2025-01-21,MUNICIPIO DE PEDRA MOLE,"Construcao de Centro Cultural, no assentamento Sao Jose da Quixabeira, no municipio de Pedra Mole/SE.",1000000.00,PEDRA MOLE - SE,21,631
+202471270009,971613,2024-12-31,SECRETARIA DE ESTADO DA SEGURANCA PUBLICA,Modernizar o Corpo de Bombeiros Militar de Sergipe com a aquisicao deequipamentos operacionais.,1190808.00,SERGIPE (UF),06,181
 202471270009,971710,2024-12-31,SECRETARIA DE ESTADO DA SEGURANCA PUBLICA,"Fortalecer a Policia Civil do Estado de Sergipe e a Coordenadoria-Geral de Pericias atraves da aquisicao de eletrodomesticos, equipamentos de informatica e de pericia, mobiliario e material belico.",4557874.12,SERGIPE (UF),06,181
 202471270009,971726,2024-12-31,SECRETARIA DE ESTADO DA SEGURANCA PUBLICA,"Fortalecer a Policia Militar do Estado de Sergipe com a aquisicao de mobiliarios, eletroeletronicos, eletrodomesticos e materiais belicos.",1951317.88,SERGIPE (UF),06,181
 202471270010,965276,2024-08-21,MUNICIPIO DE PORTO DA FOLHA,"Construcao do Espaco Esportivo Comunitario, no Municipio de Porto da Folha/SE.",1432500.00,PORTO DA FOLHA - SE,27,812

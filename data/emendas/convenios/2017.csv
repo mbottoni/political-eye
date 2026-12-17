@@ -1267,7 +1267,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201721720002,844650,2017-12-07,MUNICIPIO DE PAROBE,Pavimentacao de ruas no municipio de Parobe - RS.,245850.00,PAROBÉ - RS,15,451
 201721720002,845614,2017-11-22,MUNICIPIO DE SEBERI,Pavimentacao com Pedras irregulares,245850.00,SEBERI - RS,15,451
 201721720002,845854,2017-08-15,MUNICIPIO DE MONTE ALEGRE DOS CAMPOS,Pavimentacao de vias urbanas e execucao de calcadas na Localidade do Passo do Carro.,245850.00,MONTE ALEGRE DOS CAMPOS - RS,15,451
-201721720002,845911,2017-10-24,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana, contendo obras de Pavimentacao, Passeio Publico e Sinalizacao Viaria em ruas do Primavera em Nova Hartz/RS.",245850.00,NOVA HARTZ - RS,15,451
+201721720002,845911,2017-10-24,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana, contendo obras de Pavimentacao, Passeio Publico e Sinalizacao Viaria em ruas do Primavera em Nova Hartz/RS.",245850.00,PORTO ALEGRE - RS,15,451
 201721720002,846164,2017-10-05,MUNICIPIO DE CAMPO BOM,Pavimentacao e Recapeamento de Vias Urbanas,493100.00,CAMPO BOM - RS,15,451
 201721720002,846513,2017-09-25,MUNICIPIO DE SAO VALENTIM DO SUL,PAVIMENTACAO E DRENAGEM DE VIAS URBANAS.,245850.00,SÃO VALENTIM DO SUL - RS,15,451
 201721720002,862462,2018-01-11,MUNICIPIO DE MORRO REUTER,PAVIMENTACAO E DRENAGEM DE VIAS URBANAS.,249099.48,MORRO REUTER - RS,15,451
@@ -2095,7 +2095,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201725650009,844763,2017-12-28,MUNICIPIO DE SAPIRANGA,Convenio aguardando detalhamento das informações. Fonte: LC131.,1787074.96,SAPIRANGA - RS,15,451
 201725650009,856939,2018-01-04,MUNICIPIO DE ARARICA,Pavimentacao de Vias Urbanas,294980.66,ARARICÁ - RS,15,451
 201725650009,857111,2018-01-15,MUNICIPIO DE IVOTI,Convenio aguardando detalhamento das informações. Fonte: LC131.,295300.00,IVOTI - RS,15,451
-201725650009,857154,2018-01-05,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana na rua da Bica no Bairro Vila Nova em Nova Hartz/RS,contendo obras de Pavimentacao, Drenagem Pluvial, Passeio Publico e Sinalizacao Viaria",295300.00,NOVA HARTZ - RS,15,451
+201725650009,857154,2018-01-05,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana na rua da Bica no Bairro Vila Nova em Nova Hartz/RS,contendo obras de Pavimentacao, Drenagem Pluvial, Passeio Publico e Sinalizacao Viaria",295300.00,PORTO ALEGRE - RS,15,451
 201725660001,844127,2017-09-28,MUNICIPIO DE AMARAL FERRADOR,Aquisicao de Patrulha Mecanizada.,214500.00,AMARAL FERRADOR - RS,20,608
 201725660001,844138,2017-10-09,MUNICIPIO DE PASSO DO SOBRADO,Aquisicao de patrulha agricola mecanizada,341250.00,PASSO DO SOBRADO - RS,20,608
 201725660001,844146,2017-11-21,MUNICIPIO DE CERRO BRANCO,Aquisicao de equipamentos agricola para o Municipio de Cerro Branco/RS.,146250.00,CERRO BRANCO - RS,20,608
@@ -3802,7 +3802,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201728930003,851919,2017-11-10,MUNICIPIO DE COQUEIROS DO SUL,Aquisicao de Patrulha Agricola Mecanizada,146250.00,COQUEIROS DO SUL - RS,20,608
 201728930003,852666,2017-12-27,MUNICIPIO DE VESPASIANO CORREA,Aquisicao PATRULHA AGRICOLA MECANIZADA,146250.00,VESPASIANO CORREA - RS,20,608
 201728930003,852671,2018-01-02,MUNICIPIO DE BARAO DE COTEGIPE,Patrulha Agricola Mecanizada.,143729.62,BARÃO DE COTEGIPE - RS,20,608
-201728930003,852678,2017-12-28,MUNICIPIO DE NOVA HARTZ,Aquisicao de implementos agricolas,140609.25,NOVA HARTZ - RS,20,608
+201728930003,852678,2017-12-28,MUNICIPIO DE NOVA HARTZ,Aquisicao de implementos agricolas,140609.25,PORTO ALEGRE - RS,20,608
 201728930003,858487,2018-01-03,MUNICIPIO DE JACUTINGA,Aquisicao de Maquinas e Equipamentos Agricolas.,146250.00,JACUTINGA - RS,20,608
 201728930003,858490,2018-01-05,MUNICIPIO DE IPIRANGA DO SUL,Aquisicao de patrulha agricola mecanizada.,146250.00,IPIRANGA DO SUL - RS,20,608
 201728930003,858491,2017-12-28,MUNICIPIO DE ALEGRIA,Aquisicao de maquina e equipamento agricola para o municipio de Alegria RS,97500.00,ALEGRIA - RS,20,608

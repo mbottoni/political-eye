@@ -1104,7 +1104,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201523990015,825471,2016-01-14,ASSOCIACAO BENEFICENTE DE SAUDE DO NOROESTE DO PARANA,REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,199998.98,UMUARAMA - PR,10,302
 201523990016,826524,2016-01-12,UNIAO OESTE PARANAENSE DE ESTUDOS E COMBATE AO CANCER,AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE,1234730.00,UMUARAMA - PR,10,302
 201524000001,822231,2015-12-03,MUNICIPIO DE FARROUPILHA,Pavimentacao Asfaltica de Ruas no Bairro Industrial no Municipio de Farroupilha/RS,245850.00,FARROUPILHA - RS,15,451
-201524000001,822235,2016-01-13,MUNICIPIO DE NOVA HARTZ,Implantacao ou melhoria de infra-estrutura urbana em ruas do Bairro Imigrante em Nova Hartz/RS.,245850.00,NOVA HARTZ - RS,15,451
+201524000001,822235,2016-01-13,MUNICIPIO DE NOVA HARTZ,Implantacao ou melhoria de infra-estrutura urbana em ruas do Bairro Imigrante em Nova Hartz/RS.,245850.00,PORTO ALEGRE - RS,15,451
 201524000001,822856,2015-12-16,MUNICIPIO DE BENTO GONCALVES,Pavimentacao Nova por Calcamento com Blocos Inter-travados de Concreto na Via dos Imigrantes Trecho B - Bairro Cruzeiro Bento Goncalves/RS,245850.00,BENTO GONÇALVES - RS,15,451
 201524000002,824873,2016-02-02,MUNICIPIO DE FARROUPILHA,"Aquisicao de Equipamentos e Materiais Permanentes para a Escola Publica de Musica, do Municipio de Farroupilha/RS",100000.00,FARROUPILHA - RS,13,392
 201524000004,818098,2015-11-25,MUNICIPIO DE SAO VALENTIM DO SUL,"Pavimentacao com Paralelepipedos e Drenagem Pluvial na Rua Getulio Vargas, Municipio de Sao Valentim do Sul/RS.",250000.00,SÃO VALENTIM DO SUL - RS,21,127
@@ -2754,7 +2754,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 201528670001,823308,2016-01-08,MUNICIPIO DE HULHA NEGRA,Aquisicao de Patrulha Agricola Mecanizada,146250.00,HULHA NEGRA - RS,20,608
 201528670002,819581,2016-01-13,MUNICIPIO DE NOVA SANTA RITA,Implantacao de pavimentacao em vias publicas urbanas.,344750.00,NOVA SANTA RITA - RS,15,451
 201528670002,819630,2016-01-15,MUNICIPIO DE PALMARES DO SUL,PAVIMENTACAO DE RUAS E AVENIDAS DO MUNICIPIO DE PALMARES DO SUL/RS.,295300.00,PALMARES DO SUL - RS,15,451
-201528670002,819742,2016-01-13,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana, contendo obras de Pavimentacao, Passeio Publico e Sinalizacao Viaria de ruas do Bairro Campo Vicente em Nova Hartz/RS.",245850.00,NOVA HARTZ - RS,15,451
+201528670002,819742,2016-01-13,MUNICIPIO DE NOVA HARTZ,"Implantacao ou melhoria de infra-estrutura urbana, contendo obras de Pavimentacao, Passeio Publico e Sinalizacao Viaria de ruas do Bairro Campo Vicente em Nova Hartz/RS.",245850.00,PORTO ALEGRE - RS,15,451
 201528670002,820119,2015-12-02,MUNICIPIO DE PONTAO,Pavimentacao em vias urbanas do Municipio de Pontao,344750.00,PONTÃO - RS,15,451
 201528670005,818357,2015-12-29,MUNICIPIO DE RONDA ALTA,Implantacao e Modernizacao de Infraestrutura Esportiva,243750.00,RONDA ALTA - RS,27,812
 201528670005,818519,2015-12-07,MUNICIPIO DE RONDINHA,"MODERNIZACAO DE ESPACOS ESPORTIVOS, DE RECREACAO E LAZER - 2a ETAPA",243750.00,RONDINHA - RS,27,812

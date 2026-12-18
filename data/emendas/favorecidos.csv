@@ -791,6 +791,7 @@ favorecido,nome,natureza_juridica,tipo
 00588541000263,IPANEMA EMPRESA DE SERVICOS GERAIS E TRANSPORTES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 00589339000175,MARCELO ASSIS PIRES,Empresário (Individual),Pessoa Jurídica
 00593400000158,CTA SERVICOS TERCEIRIZADOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+00593476000183,"SEMEX DO BRASIL COMERCIO, IMPORTACAO E EXPORTACAO LTDA.",Sociedade Empresária Limitada,Pessoa Jurídica
 00593614000124,FERRARI MEDICAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 00594381000184,CONSTRUTORA M.H.M.LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 00595037000100,LANCO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -4060,6 +4061,7 @@ favorecido,nome,natureza_juridica,tipo
 02523112000152,COOPERATIVA DE PEQUENOS PRODUTORES AGRICOLAS DOS BANCOS COMUNITARIOS DE SEMENTES - COPPABACS,Cooperativa,Pessoa Jurídica
 02524491000103,RETEC RESIDUOS S/A,Sociedade Anônima Fechada,Pessoa Jurídica
 02525328000157,E. DO S. MACEDO DA SILVA,Empresário (Individual),Pessoa Jurídica
+02526159000170,ASSOCIACAO DOS AMIGOS DO CAPAO DO BISPO - AMACAPAO,Associação Privada,Pessoa Jurídica
 02527071000172,ASSOCIACAO INDIGENA DO POVO AIKEWARA DO SORORO,Associação Privada,Pessoa Jurídica
 02527107000118,G V S DO BRASIL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 02527854000156,C R G ASSISTENCIA TECNICA PARA INSTRUMENTOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -9458,6 +9460,7 @@ favorecido,nome,natureza_juridica,tipo
 05506812000127,FORM BOB PAPEIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 05506933000179,WEBDOC LOCACOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 05507847000180,PEDRO PIRES JUNIOR,Empresário (Individual),Pessoa Jurídica
+05508323000104,VIDA COMERCIAL E DISTRIBUIDORA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 05508509000163,COMETA FITNESS SERVICO E COMERCIO DE EQUIPAMENTOS DE GINASTICA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 05508607000109,OBRAS SOCIAIS FRANCISCO THIESEN,Associação Privada,Pessoa Jurídica
 05508697000120,HIDROFIT LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -12944,6 +12947,7 @@ favorecido,nome,natureza_juridica,tipo
 07658917000127,MUNICIPIO DE POTENGI,Município,Pessoa Jurídica
 07660134000340,P&A COMERCIO DE PRODUTOS QUIMICOS E SANEANTES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 07660350000123,MUNICIPIO DE CAMOCIM,Município,Pessoa Jurídica
+07660605000158,GV ALIMENTOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 07661064000182,COOPERATIVA AGROECOLOGICA NACIONAL TERRA E VIDA LTDA,Cooperativa,Pessoa Jurídica
 07661192000126,MUNICIPIO DE MARTINOPOLE,Município,Pessoa Jurídica
 07661480000180,BOUSQUET S/A.,Sociedade Anônima Fechada,Pessoa Jurídica
@@ -14907,6 +14911,7 @@ favorecido,nome,natureza_juridica,tipo
 08654942000103,UNIAO DAS COOPERATIVAS DA AGRICULTURA FAMILIAR E ECONOMIA SOLIDARIA DO ESTADO DE SANTA CATARINA - UNICAFES/SC,Associação Privada,Pessoa Jurídica
 08656182000165,ASSOCIACAO DOS AGRICULTORES FAMILIARES E PEQUENOS PRODUTORES DE LEITE/DERIVADOS DE OLHOS D' AGUA E REGIAO,Associação Privada,Pessoa Jurídica
 08656963000150,CONVENIOS CARD ADMINISTRADORA E EDITORA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+08658261000105,CASA VERDE ESTUFAS AGRICOLAS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 08658622000113,J. J. VITALLI,Empresário (Individual),Pessoa Jurídica
 08659240000104,LAUSHER COMERCIO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 08661163000127,ASSOCIACAO DE AGRICULTORES UNIDOS VENCEREMOS,Associação Privada,Pessoa Jurídica
@@ -17056,6 +17061,7 @@ favorecido,nome,natureza_juridica,tipo
 09556140000115,SECRETARIA DE ESTADO DE DIREITOS HUMANOS E PARTICIPACAO POPULAR-SEDIHPOP.,Órgão Público do Poder Executivo Estadual ou do Distrito Federal,Pessoa Jurídica
 09556239000117,J. M. GURGEL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 09556950000171,M. O. B. DE ANDRADE MOURA,Empresário (Individual),Pessoa Jurídica
+09557129000170,ORTOMEDICAL COMERCIO ATACADISTA DE MATERIAIS MEDICOS HOSPITALARES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 09557713000125,IEP - INSTITUTO DE EDUCACAO PORTAL,Associação Privada,Pessoa Jurídica
 09558012000100,VETER - CENTRO DE DIAGNOSTICO VETERINARIO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 09558330000171,PARINTINS PETROLEO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -25605,6 +25611,7 @@ favorecido,nome,natureza_juridica,tipo
 13059314000101,INSTITUTO DE PROJETOS SOCIOAMBIENTAIS,Associação Privada,Pessoa Jurídica
 13060072000176,RAFAEL MARTINS SALDANHA,Empresário (Individual),Pessoa Jurídica
 13060217000139,FUNDO MUNICIPAL DE SAUDE,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
+13060978000190,FUNDO MUNICIPAL DE SAUDE,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
 13062185000100,ROSIVALDO SOLUCOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 13062303000180,FUNDO MUNICIPAL DE SAUDE DE CANDIDO MENDES,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
 13063042000113,HOSPIDEZ - COMERCIO DE PRODUTOS MEDICO-HOSPITALARES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -26326,6 +26333,7 @@ favorecido,nome,natureza_juridica,tipo
 13436544000142,NEOTRADE COMERCIO E REPRESENTACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 13436920000107,FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - FMAS,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
 13436986000199,COOPERATIVA MISTA DOS AGRICULTORES FAMILIARES DO MUNICIPIO DE PLANALTINA DE GOIAS-GO LTDA,Cooperativa,Pessoa Jurídica
+13437692000181,GV DISTRIBUIDORA DE INFORMATICA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 13437796000196,FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE RESERVA DO IGUACU,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
 13438661000145,JOAR COMERCIO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 13438744000134,ASSOCIACAO SOCIAL SENHOR DOS PASSOS,Associação Privada,Pessoa Jurídica
@@ -36885,6 +36893,7 @@ favorecido,nome,natureza_juridica,tipo
 20863954000135,NOVA BAHIA COMERCIO DE VEICULOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 20864101000118,MARINA BAFFINI DE CASTRO,Empresário (Individual),Pessoa Jurídica
 20865761000113,ASSOCIACAO CULTURAL ATLETICA E SOCIAL PESSOAS DE OURO,Associação Privada,Pessoa Jurídica
+20866195000164,FUNDO MUNICIPAL DE DEFESA DO MEIO AMBIENTE,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
 20867150000104,SANTA ROSA MATERIAL DE CONSTRUCAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 20870668000105,FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - FMAS - PASSO DE CAMARAGIBE - AL,Fundo Público da Administração Direta Municipal,Pessoa Jurídica
 20871136000184,ENERUGI ENGENHARIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -42668,6 +42677,7 @@ favorecido,nome,natureza_juridica,tipo
 28346823000192,RANC CONFECCOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 28347594000120,R3 COMERCIO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 28348082000189,ARCO ADMINISTRADORA SETE LAGOAS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+28352660000150,PAULO CESAR GOMES ALENCAR DE ANDRADE LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 28352902000106,MULTIBIO COMERCIO E REPRESENTACOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 28354215000120,PROGEO GEOTECNIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 28354693000130,INSTITUTO RICARDO SELVA,Associação Privada,Pessoa Jurídica
@@ -47617,6 +47627,7 @@ favorecido,nome,natureza_juridica,tipo
 35820448000136,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 35820448000721,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 35820448001884,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+35820448001965,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 35820448002341,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 35820448002503,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 35820448003070,WHITE MARTINS GASES INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -47771,6 +47782,7 @@ favorecido,nome,natureza_juridica,tipo
 36158359000139,LUIZ FELIPE COELHO BUTKEVICIS 41596155892,Empresário (Individual),Pessoa Jurídica
 36168250000182,COMVEL DE VASSOURAS COMERCIO E SERVICOS PARA VEICULOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 36170328000101,36.170.328 JEFF DENZIN BARBATO,Empresário (Individual),Pessoa Jurídica
+36170359000154,ARADO COMERCIO DE MAQUINAS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 36173872000107,INTELLIOFFICE COMERCIO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 36175374000195,MARIA DAS GRACAS MARTINS DE ALMEIDA,Empresário (Individual),Pessoa Jurídica
 36180111000174,ASSOCIACAO CRISTA PARA DESENVOLVIMENTO HUMANO,Associação Privada,Pessoa Jurídica
@@ -48065,6 +48077,7 @@ favorecido,nome,natureza_juridica,tipo
 36761982000181,ALFA CONSULTORIA E ADMINISTRACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 36762664000135,CONDOMINIO DO BLOCO H DA SQS 104,Condomínio Edilício,Pessoa Jurídica
 36764843000101,RVA CONSTRUCOES E INCORPORACOES S/A,Sociedade Anônima Fechada,Pessoa Jurídica
+36765378000123,MEMORA PROCESSOS INOVADORES S.A.,Sociedade Anônima Fechada,Pessoa Jurídica
 36770097000169,CIB COMPANHIA DE INFRAESTRUTURA BRASILEIRA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 36770857000138,BRASFORT ADMINISTRACAO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 36770905000198,"INSTITUTO MARAN - REJUVENESCIMENTO, SAUDE E BEM-ESTAR LTDA",Sociedade Empresária Limitada,Pessoa Jurídica
@@ -50383,6 +50396,7 @@ favorecido,nome,natureza_juridica,tipo
 42491009000192,"INSTITUTO DA FAMILIA, DO IDOSO,DA CRIANCA E DO ADOLESCENTE",Associação Privada,Pessoa Jurídica
 42498600000171,ESTADO DO RIO DE JANEIRO,Estado ou Distrito Federal,Pessoa Jurídica
 42498659000160,SECRETARIA DE ESTADO DE EDUCACAO,Órgão Público do Poder Executivo Estadual ou do Distrito Federal,Pessoa Jurídica
+42498709000109,SECRETARIA DE ESTADO DO AMBIENTE E SUSTENTABILIDADE,Órgão Público do Poder Executivo Estadual ou do Distrito Federal,Pessoa Jurídica
 42498725000100,RIO DE JANEIRO SECRETARIA DE EST. DE SEGURANCA PUBLICA,Órgão Público do Poder Executivo Estadual ou do Distrito Federal,Pessoa Jurídica
 42498733000148,MUNICIPIO DE RIO DE JANEIRO,Município,Pessoa Jurídica
 42499978000190,V A DE MOURA SABAG LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -51022,6 +51036,7 @@ favorecido,nome,natureza_juridica,tipo
 44378254000113,J FERNANDES DE CARVALHO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 44384524000107,GOMAP COMERCIO DE MOVEIS E EQUIPAMENTOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 44385975000150,W S BATISTA,Empresário (Individual),Pessoa Jurídica
+44388115000170,ASSOCIACAO QUILOMBOLA DA COMUNIDADE DO BAIRRO DE FATIMA PONTE NOVA,Associação Privada,Pessoa Jurídica
 44390474000162,APAE ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS,Associação Privada,Pessoa Jurídica
 44390720000186,ECOGELO AR CONDICIONADOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 44391794000137,JMC PRESTACAO DE SERVICOS DIVERSOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -51324,6 +51339,7 @@ favorecido,nome,natureza_juridica,tipo
 44951123000183,POSTO DE COMBUSTIVEIS MAXX XII LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 44951515000142,MUNICIPIO DE TEODORO SAMPAIO,Município,Pessoa Jurídica
 44954785000107,44.954.785 BEATRIZ RIBEIRO DOS SANTOS,Empresário (Individual),Pessoa Jurídica
+44956687000109,LF INFORMATICA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 44959021000104,MUNICIPIO DE GUARUJA,Município,Pessoa Jurídica
 44959207000163,RR TREVO REPRESENTACOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 44961146000179,BROADCAST COMERCIO & LICITACOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -53522,6 +53538,7 @@ favorecido,nome,natureza_juridica,tipo
 50079413000181,BRETAS MULTIMARCAS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 50080622000145,KIRA JANNUARY ALMEIDA DE SOUZA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 50081768000105,SOUZA E OCCHIUCCI TECNOLOGIA DA INFORMACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+50086578000180,ASSOCIACAO PROTETORA DA DIVERSIDADE DAS ESPECIES,Associação Privada,Pessoa Jurídica
 50090463000160,OXICAMP EQUIPAMENTOS INDUSTRIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 50090843000102,LETICIA MONTEIRO DA SILVA GLE,Empresário (Individual),Pessoa Jurídica
 50096977000122,IP2C IMPORTACAO E DISTRIBUCAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -54108,6 +54125,7 @@ favorecido,nome,natureza_juridica,tipo
 51853770000118,INSUMATEK TECNOLOGIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 51855534000130,HOSPITAL ASSISTENCIAL DE POTIRENDABA,Associação Privada,Pessoa Jurídica
 51855987000167,BARATEIRO COMERCIO DE GENEROS ALIMENTICIOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+51858561000167,ASSOCIACAO RIOPRETENSE DE EDUCACAO E SAUDE ARES,Associação Privada,Pessoa Jurídica
 51861525000152,"INSPECAO, VISTORIA E ENGENHARIA DO ACRE LTDA",Sociedade Empresária Limitada,Pessoa Jurídica
 51863255000119,OLITEK COMERCIAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 51863483000199,L&R SOLUCOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -54442,6 +54460,7 @@ favorecido,nome,natureza_juridica,tipo
 53046304000156,53.046.304 BRUNO SOUZA LOPES,Empresário (Individual),Pessoa Jurídica
 53049274000131,PARCERIA COMERCIO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 53055713000119,CASAMIR MATERIAIS ELETRICOS LTDA.,Sociedade Empresária Limitada,Pessoa Jurídica
+53056303000192,VAZSEG EPI LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 53060043000129,VALDIR DE ASSUNCAO MAZULO,Empresário (Individual),Pessoa Jurídica
 53062339000189,SOLID BRASIL COMERCIO VAREJISTA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 53077114000104,TCA - MS PRODUTORA PUBLICIDADE E MARKETING LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -54808,6 +54827,7 @@ favorecido,nome,natureza_juridica,tipo
 54482601000107,INSPIREX COMERCIAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 54484753000149,MAPFRE VIDA S/A,Sociedade Anônima Fechada,Pessoa Jurídica
 54487432000106,CONECTA PRODUTOS PARA SAUDE LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+54495533000110,54.495.533 ALEX LOPES DA SILVA,Empresário (Individual),Pessoa Jurídica
 54496178000102,ANSAH COMERCIO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 54502364000107,AUTO POSTO SAO JOAO DE ASSIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 54502768000192,PARAQUEDA NAUTICA DA AMAZONIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -55593,6 +55613,7 @@ favorecido,nome,natureza_juridica,tipo
 58833575000175,PERSIANAS NOVA AMERICA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58845025000176,AUTO POSTO IRMAOS MENDES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58854548000189,ANTONIO LINO DA SILVA REGISTRO,Empresário (Individual),Pessoa Jurídica
+58857816000116,BERNARGRAF ARTES GRAFICAS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58861238000191,AUTO POSTO GUACU MIRIM LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58863887000121,SAP COMERCIAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58865825000159,AUTO POSTO CHINA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -55601,6 +55622,7 @@ favorecido,nome,natureza_juridica,tipo
 58880135000179,FRANCCA COMERCIO E PRESTACAO DE SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58895681000183,MAIS MOVIMENTO COMERCIO E IMPORTACAO DE PRODUTOS PARA REABILITACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58921791000172,GIPE CONNECT LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+58924171000197,F A DE OLIVEIRA METAIS,Empresário (Individual),Pessoa Jurídica
 58945705000161,MATERIAIS E SOLUCOES COMERCIAIS FERRARI LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58950775000108,COTACAO COM REPRESENTACAO IMPORTACAO E EXPORTACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 58952046000190,POLO SUL CLIMATIZACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -55804,6 +55826,7 @@ favorecido,nome,natureza_juridica,tipo
 59940080000108,CENTRO GASPAR GARCIA DE DIREITOS HUMANOS,Associação Privada,Pessoa Jurídica
 59957349000169,MASSA SIGNORELLI ENGENHARIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 59965038000141,EXPRESSO ITAMARATI S.A.,Sociedade Anônima Fechada,Pessoa Jurídica
+59980893000121,DOPPIO DACAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 59981623000135,G. M. DE ALMEIDA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 59981712000181,IRMANDADE DA SANTA CASA DE MISERICORDIA DE S J R PRETO,Associação Privada,Pessoa Jurídica
 59986224000167,HOSPITAL DR ADOLFO BEZERRA DE MENEZES,Associação Privada,Pessoa Jurídica
@@ -56149,6 +56172,7 @@ favorecido,nome,natureza_juridica,tipo
 61381943000104,CONSTRUTORA CONTINENTAL DE SAO PAULO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 61382807000120,61.382.807 SAMUEL DA SILVA CUNHA,Empresário (Individual),Pessoa Jurídica
 61383493000180,SOMPO SEGUROS S.A.,Sociedade Anônima Fechada,Pessoa Jurídica
+61391060000177,61.391.060 GABRIEL CHAVES GOTARDO,Empresário (Individual),Pessoa Jurídica
 61399093000163,AUTO POSTO VILA ESPERANCA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 61403106000120,INOVALAB ARTIGOS LABORATORIAIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 61403218000181,MERSEN DO BRASIL LTDA.,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -56311,6 +56335,7 @@ favorecido,nome,natureza_juridica,tipo
 62199551000183,BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 62214770000194,AFERITEC SERVICOS DE CALIBRACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 62220637000140,CENTRO ESPIRITA NOSSO LAR CASAS ANDRE LUIZ,Associação Privada,Pessoa Jurídica
+62220637000302,CENTRO ESPIRITA NOSSO LAR CASAS ANDRE LUIZ,Associação Privada,Pessoa Jurídica
 62227640000196,BACULERE EQUIPAMENTOS S.A,Sociedade Anônima Fechada,Pessoa Jurídica
 62229728000147,TI COMERCIO E SERVICOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 62231351000160,A. J. T. F. LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -56471,6 +56496,7 @@ favorecido,nome,natureza_juridica,tipo
 63441836000141,MUNICIPIO DE SANTA RITA,Município,Pessoa Jurídica
 63445153000162,RIBEIRO INTEGRACAO EMPRESARIAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 63451363000163,MUNICIPIO DE TURIACU,Município,Pessoa Jurídica
+63453400000172,63.453.400 DANIELE CRISTINA SILVA PEDROSO,Empresário (Individual),Pessoa Jurídica
 63454987000134,JVM GESTAO DE BENS E ATIVOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 63456560000256,COMERCIAL RECAMONDE DERIVADOS DE PETROLEO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 63469811000156,ECO + SERVICOS AMBIENTAIS E IMOBILIARIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -56649,6 +56675,7 @@ favorecido,nome,natureza_juridica,tipo
 64584972000153,AUTO POSTO RODEIO-BARRETOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 64588154000129,64.588.154 ALINE CRISTINE GAINO,Empresário (Individual),Pessoa Jurídica
 64591030000100,64.591.030 GUSTAVO AUGUSTO SILVA DE SOUZA,Empresário (Individual),Pessoa Jurídica
+64598525000153,64.598.525 ROQUE EMANOEL DE ARAUJO SOUSA,Empresário (Individual),Pessoa Jurídica
 64614381000181,MUNICIPIO DE PEDRINHAS PAULISTA,Município,Pessoa Jurídica
 64614449000122,MUNICIPIO DE TARUMA,Município,Pessoa Jurídica
 64623291000157,CIRURGICA PIRASSUNUNGA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -56811,6 +56838,7 @@ favorecido,nome,natureza_juridica,tipo
 66383829000129,POUSADA DO VERDE LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66393679000134,POSTO CADETE LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66398858000164,L. LOPES TEJERO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+66401691000143,MANIHOT COMERCIO DE EQUIPAMENTOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66416746000199,66.416.746 MARIA LUISA RIBEIRO DA COSTA,Empresário (Individual),Pessoa Jurídica
 66418765000154,CONSTRUTORA CENTRO LESTE ENGENHARIA LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66422642000197,BL LICITACOES LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
@@ -56846,6 +56874,7 @@ favorecido,nome,natureza_juridica,tipo
 66877184000180,DOC MED COMERCIO IMPORTACAO E EXPORTACAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66886052000115,MOGIGLASS ARTIGOS PARA LABORATORIOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66886144000103,LADDER AUTOMACAO INDUSTRIAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
+66903380000182,ALZ PRIME COMERCIO E DISTRIBUICAO LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66905498000140,CONCREBAND TECNOLOGIA EM CONCRETOS LTDA,Sociedade Empresária Limitada,Pessoa Jurídica
 66907066000178,ASSOCIACAO DOS PISCICULTORES E AGRICULTORES FAMILIARES DA REGIAO DO FORNO VELHO,Associação Privada,Pessoa Jurídica
 66911430000173,TOMADA1 COMERCIAL LTDA,Sociedade Empresária Limitada,Pessoa Jurídica

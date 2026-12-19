@@ -83,17 +83,17 @@
     "dataset": "proposicoes",
     "year": 2025,
     "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2025.csv",
-    "size": 90295685,
-    "etag": "\"6b1ccee1-561cd85\"",
-    "last_modified": "Sat, 12 Dec 2026 04:34:41 GMT"
+    "size": 90310059,
+    "etag": "\"6b260975-56205ab\"",
+    "last_modified": "Sat, 19 Dec 2026 04:35:01 GMT"
   },
   "proposicoes-2026": {
     "dataset": "proposicoes",
     "year": 2026,
     "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2026.csv",
-    "size": 50956566,
-    "etag": "\"6b1ccea0-3098916\"",
-    "last_modified": "Sat, 12 Dec 2026 04:33:36 GMT"
+    "size": 53247856,
+    "etag": "\"6b26094c-32c7f70\"",
+    "last_modified": "Sat, 19 Dec 2026 04:34:20 GMT"
   },
   "proposicoesAutores-2015": {
     "dataset": "proposicoesAutores",
@@ -179,17 +179,17 @@
     "dataset": "proposicoesAutores",
     "year": 2025,
     "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2025.csv",
-    "size": 38956028,
-    "etag": "\"6b1cdab1-2526bfc\"",
-    "last_modified": "Sat, 12 Dec 2026 05:25:05 GMT"
+    "size": 38957683,
+    "etag": "\"6b261489-2527273\"",
+    "last_modified": "Sat, 19 Dec 2026 05:22:17 GMT"
   },
   "proposicoesAutores-2026": {
     "dataset": "proposicoesAutores",
     "year": 2026,
     "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoesAutores/csv/proposicoesAutores-2026.csv",
-    "size": 18395298,
-    "etag": "\"6b1cdacb-118b0a2\"",
-    "last_modified": "Sat, 12 Dec 2026 05:25:31 GMT"
+    "size": 19222930,
+    "etag": "\"6b2614ab-1255192\"",
+    "last_modified": "Sat, 19 Dec 2026 05:22:51 GMT"
   },
   "votacoes-2015": {
     "dataset": "votacoes",
@@ -276,16 +276,16 @@
     "year": 2025,
     "url": "https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2025.csv",
     "size": 8764563,
-    "etag": "\"6b1cefa5-85bc93\"",
-    "last_modified": "Sat, 12 Dec 2026 06:54:29 GMT"
+    "etag": "\"6b2629c8-85bc93\"",
+    "last_modified": "Sat, 19 Dec 2026 06:52:56 GMT"
   },
   "votacoes-2026": {
     "dataset": "votacoes",
     "year": 2026,
     "url": "https://dadosabertos.camara.leg.br/arquivos/votacoes/csv/votacoes-2026.csv",
-    "size": 6266788,
-    "etag": "\"6b1ceeca-5f9fa4\"",
-    "last_modified": "Sat, 12 Dec 2026 06:50:50 GMT"
+    "size": 6961925,
+    "etag": "\"6b26294a-6a3b05\"",
+    "last_modified": "Sat, 19 Dec 2026 06:50:50 GMT"
   },
   "votacoesOrientacoes-2015": {
     "dataset": "votacoesOrientacoes",
@@ -372,16 +372,16 @@
     "year": 2025,
     "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesOrientacoes/csv/votacoesOrientacoes-2025.csv",
     "size": 1095383,
-    "etag": "\"6b1cf2ba-10b6d7\"",
-    "last_modified": "Sat, 12 Dec 2026 07:07:38 GMT"
+    "etag": "\"6b262cf3-10b6d7\"",
+    "last_modified": "Sat, 19 Dec 2026 07:06:27 GMT"
   },
   "votacoesOrientacoes-2026": {
     "dataset": "votacoesOrientacoes",
     "year": 2026,
     "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesOrientacoes/csv/votacoesOrientacoes-2026.csv",
-    "size": 589518,
-    "etag": "\"6b1cf176-8fece\"",
-    "last_modified": "Sat, 12 Dec 2026 07:02:14 GMT"
+    "size": 632298,
+    "etag": "\"6b262bcd-9a5ea\"",
+    "last_modified": "Sat, 19 Dec 2026 07:01:33 GMT"
   },
   "votacoesVotos-2015": {
     "dataset": "votacoesVotos",
@@ -468,15 +468,15 @@
     "year": 2025,
     "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/csv/votacoesVotos-2025.csv",
     "size": 58233239,
-    "etag": "\"6b1cf1a8-3789197\"",
-    "last_modified": "Sat, 12 Dec 2026 07:03:04 GMT"
+    "etag": "\"6b262d61-3789197\"",
+    "last_modified": "Sat, 19 Dec 2026 07:08:17 GMT"
   },
   "votacoesVotos-2026": {
     "dataset": "votacoesVotos",
     "year": 2026,
     "url": "https://dadosabertos.camara.leg.br/arquivos/votacoesVotos/csv/votacoesVotos-2026.csv",
-    "size": 22999397,
-    "etag": "\"6b1cf03d-15ef165\"",
-    "last_modified": "Sat, 12 Dec 2026 06:57:01 GMT"
+    "size": 24522456,
+    "etag": "\"6b262aa2-1762ed8\"",
+    "last_modified": "Sat, 19 Dec 2026 06:56:34 GMT"
   }
 }

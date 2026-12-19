@@ -61,15 +61,15 @@
   },
   "autoria-2025": {
     "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoParlamentarAutor=<code>&dataInicioApresentacao=2025-01-01&dataFimApresentacao=2025-12-31",
-    "files": 126,
-    "size": 8718979,
-    "sha256": "c98214d6dc9899e826db12c408efb7077487d3a633223586ac7bed30a7917355"
+    "files": 127,
+    "size": 8732012,
+    "sha256": "3a7f214e8f1e265d570b2922596e7fd588ef855504cd5391976fecd2abcecd20"
   },
   "autoria-2026": {
     "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoParlamentarAutor=<code>&dataInicioApresentacao=2026-01-01&dataFimApresentacao=2026-12-31",
-    "files": 126,
-    "size": 5871160,
-    "sha256": "1b78aa0433cdfa2c74e546586592b7b6bf9c8b2764ceaf4f8b9fb2303cbb6638"
+    "files": 127,
+    "size": 6070717,
+    "sha256": "4454cc1bc6b2873c743a83482eec8e71ee8a3094bbb661f2f1db2598f8cd79f1"
   },
   "orientacao-2018": {
     "url": "https://legis.senado.leg.br/dadosabertos/plenario/votacao/orientacaoBancada/20180101/20181231",
@@ -113,8 +113,8 @@
   },
   "orientacao-2026": {
     "url": "https://legis.senado.leg.br/dadosabertos/plenario/votacao/orientacaoBancada/20260101/20261231",
-    "size": 485721,
-    "sha256": "393e173ed6c164dd6a0f118228de115ee30515a839e77ff7b316a3bddf0fd262"
+    "size": 526224,
+    "sha256": "507c4365169fc719dc1cd60c05efc5728b20d0e2c1bf035adbc555a401dbd3b2"
   },
   "senadores-54": {
     "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/legislatura/54.json?exercicio=S",
@@ -133,8 +133,8 @@
   },
   "senadores-57": {
     "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/legislatura/57.json?exercicio=S",
-    "size": 163841,
-    "sha256": "bd2a0d6311a335ad84eb9772009dd2d5e4bc238cb50e93e7280a0712be59fa90"
+    "size": 164854,
+    "sha256": "0bed684965aec8937eee2694998292dc59017698a37dc17a8ba8d61c4231acd4"
   },
   "votacao-2015": {
     "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2015-01-01&dataFim=2015-12-31",
@@ -188,12 +188,12 @@
   },
   "votacao-2025": {
     "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2025-01-01&dataFim=2025-12-31",
-    "size": 2431403,
-    "sha256": "38ddf6be316ff298e3242ff2bfe3b51d08cee7bde637099b9922a06008a36eec"
+    "size": 2431405,
+    "sha256": "72fc569e353a8ef71703ddd88225b409c5ab6f376c4a0546e0f04800780bfa42"
   },
   "votacao-2026": {
     "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2026-01-01&dataFim=2026-12-31",
-    "size": 1571880,
-    "sha256": "95872b17cea553752f803bd3994982fb6668005da79ff46070cb9d6e64673512"
+    "size": 1687294,
+    "sha256": "1275fa254aee0858502828365a12830f9ebce4ec367e47e480b047b61d30b4fb"
   }
 }

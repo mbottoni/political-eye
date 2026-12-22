@@ -1,30 +1,30 @@
 {
   "acordos-leniencia": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/acordos-leniencia/20261219_AcordosLeniencia.zip",
-    "size": 40674,
-    "etag": "\"5b1a45138df731e4c208244d8354fd5d\"",
-    "last_modified": "Mon, 21 Dec 2026 16:21:47 GMT",
-    "date": "2026-12-19"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/acordos-leniencia/20261222_AcordosLeniencia.zip",
+    "size": 40672,
+    "etag": "\"1831f7c37c2284fec190aeaa8e84bfb9\"",
+    "last_modified": "Tue, 22 Dec 2026 16:46:58 GMT",
+    "date": "2026-12-22"
   },
   "ceis": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/ceis/20261221_CEIS.zip",
-    "size": 3358340,
-    "etag": "\"8f6759d02ba5333e38349261d6aec543\"",
-    "last_modified": "Mon, 21 Dec 2026 16:21:36 GMT",
-    "date": "2026-12-21"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/ceis/20261222_CEIS.zip",
+    "size": 3360402,
+    "etag": "\"dfb57cb0d846ec37afb7f05263c03423\"",
+    "last_modified": "Tue, 22 Dec 2026 16:46:47 GMT",
+    "date": "2026-12-22"
   },
   "cepim": {
     "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cepim/20261217_CEPIM.zip",
-    "size": 80275,
-    "etag": "\"44b49c7044eab20c8d55ef14b6eb8a17\"",
-    "last_modified": "Mon, 21 Dec 2026 13:38:43 GMT",
+    "size": 80270,
+    "etag": "\"822f3adbb6ba8ae5b08d6367e3653d1b\"",
+    "last_modified": "Tue, 22 Dec 2026 13:37:20 GMT",
     "date": "2026-12-17"
   },
   "cnep": {
-    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cnep/20261221_CNEP.zip",
-    "size": 213661,
-    "etag": "\"a9526f4925e8f8a34ba2a1ae4f6f0923\"",
-    "last_modified": "Mon, 21 Dec 2026 16:21:40 GMT",
-    "date": "2026-12-21"
+    "url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/cnep/20261222_CNEP.zip",
+    "size": 211660,
+    "etag": "\"89ae8d76269f081e4fdac2ebca70732a\"",
+    "last_modified": "Tue, 22 Dec 2026 16:46:51 GMT",
+    "date": "2026-12-22"
   }
 }

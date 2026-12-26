@@ -1,5 +1,5 @@
 cnpj,nome,cnae,total,n_candidatos
-13347016000117,FACEBOOK SERVICOS ONLINE DO BRASIL LTDA,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",531203791.79,8426
+13347016000117,FACEBOOK SERVICOS ONLINE DO BRASIL LTDA,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",531238296.28,8427
 25021356000132,DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S.A.,"Atividades profissionais, científicas e técnicas não especificadas anteriormente",140512058.28,1999
 63984717000135,DELTA3 COMUNICACAO E PROJETOS LTDA,Agências de publicidade,41000000.00,1
 09383641000147,F.A.R.O PROPAGANDA E PUBLICIDADE LTDA,Agências de publicidade,23950000.00,3
@@ -137,7 +137,7 @@ cnpj,nome,cnae,total,n_candidatos
 00767716000119,LEANDRO PEDRO CANTON,Impressão de materiais para outros usos,2696821.49,25
 08220275000142,GRAFICA E EDITORA MOVIMENTO LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",2696319.27,79
 14097991000187,RH8 SERVICOS E TERCEIRIZACOES LTDA,Seleção e agenciamento de mão de obra,2693622.19,9
-10797013000197,KONNTE COMERCIO E SERVICOS LTDA,"Fabricação de produtos de papel, cartolina, papel-cartão e papelão ondulado para uso comercial e de escritório",2671831.50,35
+10797013000197,KONNTE COMERCIO E SERVICOS LTDA,"Fabricação de produtos de papel, cartolina, papel-cartão e papelão ondulado para uso comercial e de escritório",2671835.50,35
 57052930000106,EDUCALED FORMACAO E TECNOLOGIAS EM PAINEIS DE LED LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",2668182.28,3
 48390856000147,MATHEUS CAMPELO GUIMARAES DA SILVA LTDA,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",2653507.12,8
 26983273000197,VITORINO   MENDONCA LTDA,Atividades de publicidade não especificadas anteriormente,2650000.00,4
@@ -189,7 +189,7 @@ cnpj,nome,cnae,total,n_candidatos
 02147077000114,EDG EDITORA GRAFICA LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",2123643.03,27
 03839251000152,JOSE DOMINGOS LINARES LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",2107238.37,45
 34598438000135,EMGRAF FLEXO E GRAFICA LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",2103576.50,22
-20918877000173,GRAFICA FACIL COMUNICACAO LTDA,"Atividades profissionais, científicas e técnicas não especificadas anteriormente",2092361.27,19
+20918877000173,GRAFICA FACIL COMUNICACAO LTDA,"Atividades profissionais, científicas e técnicas não especificadas anteriormente",2097261.27,20
 40009617000192,TRUKS INDUSTRIA E COMERCIO LTDA,"Confecção de peças do vestuário, exceto roupas íntimas",2089061.54,24
 30632034000160,ZENITE GRAFICA LTDA,Impressão de materiais para outros usos,2076517.35,10
 17887151000106,ERICA MARIA SANCHES CAMARGO 20487643801,Atividades de serviços prestados principalmente às empresas não especificadas anteriormente,2070400.39,26
@@ -317,6 +317,7 @@ cnpj,nome,cnae,total,n_candidatos
 09228465000179,NEW TECH COMERCIO E SERVICO LTDA,Impressão de materiais para outros usos,1542291.60,12
 01222493000177,TOPGRAF EDITORA E GRAFICA LTDA,Edição integrada à impressão de jornais,1541994.00,20
 65324562000136,NORTSIGN GRAFICA   COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,1541277.00,8
+33906644000100,"HABIB, VIDAL E SANTANA ADVOCACIA","Atividades jurídicas, exceto cartórios",1520000.00,14
 35071268000107,PECCININ   ALESSI - SOCIEDADE DE ADVOGADOS,"Atividades jurídicas, exceto cartórios",1518600.00,29
 14437788000102,FLEX MARKETING DIRETO LTDA,Atividades de publicidade não especificadas anteriormente,1514726.50,32
 66497374000172,GRAFICA DIAMANTE LTDA,Impressão de materiais para outros usos,1512240.00,17
@@ -332,7 +333,6 @@ cnpj,nome,cnae,total,n_candidatos
 50156346000151,MASTER TAG ROTULOS ETIQUETAS E COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,1484746.46,30
 10876448000127,RC SERVICOS GRAFICOS LTDA,Impressão de materiais para outros usos,1482409.25,14
 01208686000173,GRAFICA LURIPRESS LTDA,Serviços de acabamentos gráficos,1480672.27,4
-33906644000100,"HABIB, VIDAL E SANTANA ADVOCACIA","Atividades jurídicas, exceto cartórios",1470000.00,13
 17407838000105,BISSOLI SOCIEDADE DE ADVOGADOS,"Atividades jurídicas, exceto cartórios",1460000.00,19
 42292768000126,ROYAL COMERCIO E SERVICOS LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",1458703.00,8
 35256150000145,PRINT CENARIOS E SOLUCOES EM COMUNICACAO VISUAL LTDA,Fabricação de móveis com predominância de madeira,1455869.30,5
@@ -531,7 +531,7 @@ cnpj,nome,cnae,total,n_candidatos
 43357653000135,PHILIPPS FILMES LTDA.,Atividades fotográficas e similares,1070000.00,6
 55863130000140,"MAIS INDUSTRIA, COMERCIO E CONSTRUCAO LTDA",Edição integrada à impressão de livros,1067920.00,11
 17686492000113,GAMA PINHEIRO PRODUCOES LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",1066300.00,5
-50970941000126,MK STUDIO DESIGN LTDA,Agências de publicidade,1065700.00,5
+50970941000126,M SILVA CHAGAS,Agências de publicidade,1065700.00,5
 44446309000185,MLFT SILVA LTDA,Impressão de materiais para outros usos,1065353.00,14
 34623759000142,ARAUJO E MORAIS SOCIEDADE DE ADVOGADOS,"Atividades jurídicas, exceto cartórios",1065000.00,7
 04137442000135,GL EDITORA GRAFICA LTDA,Edição integrada à impressão de livros,1061433.44,22
@@ -546,6 +546,7 @@ cnpj,nome,cnae,total,n_candidatos
 14898066000155,E. DE MAGALHAES SILVA LTDA,Impressão de materiais para outros usos,1047859.26,13
 00679553000112,LPL LIGHTING PRODUCTIONS LTDA,Aluguel de máquinas e equipamentos não especificados anteriormente,1047000.00,1
 68748772000140,MZ FERNANDES IMPRESSOS LTDA,"Comércio varejista de livros, jornais, revistas e papelaria",1046056.97,19
+28688292000116,FLASHPRINT GRAFICA E EDITORA LTDA,Impressão de materiais para outros usos,1044213.92,26
 01338388000106,RAJA RENT A CAR S/A,Locação de automóveis sem condutor,1043318.57,34
 08422188000178,ANDERGRAF PRODUCAO GRAFICA E MULTIMIDIA LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",1040540.16,29
 39252423000134,I. F. SOUZA - LTDA,"Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",1039967.66,9
@@ -614,7 +615,6 @@ cnpj,nome,cnae,total,n_candidatos
 02687493000105,I. H. MARTINS SILVEIRA,Impressão de materiais para outros usos,977045.20,25
 00806881000132,GRAFICA VOLPATO LTDA,Impressão de materiais para outros usos,975382.60,11
 03333174000164,CENTRAL PLOTAGENS LTDA,Atividades de serviços prestados principalmente às empresas não especificadas anteriormente,975357.40,10
-28688292000116,FLASHPRINT GRAFICA E EDITORA LTDA,Impressão de materiais para outros usos,975067.92,25
 06144543000169,VICTORIANA PRODUCOES LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",975000.00,4
 33285209000106,BASE LAB CONSULTORIA POLITICA LTDA,Atividades de publicidade não especificadas anteriormente,972578.52,11
 67057655000177,HG   M SERVICOS GRAFICOS LTDA,Serviços de pré-impressão,972080.00,16
@@ -706,12 +706,12 @@ cnpj,nome,cnae,total,n_candidatos
 14931018000111,GRAFICA MULTICOR LTDA,Impressão de materiais para outros usos,891437.68,16
 45751316000153,TERRA MIDIA COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,889980.00,2
 40563127000133,GRAFICA ANTARES LTDA,Impressão de materiais para outros usos,889430.00,4
+22450881000185,REDBLUE ESTAMPARIA E ACABAMENTOS LTDA,"Acabamentos em fios, tecidos e artefatos têxteis",889011.99,23
 64437759000119,PRIMUS EDITORA GRAFICA LTDA,Impressão de materiais para outros usos,888120.00,2
 19252473000104,L FERREIRA PAZ DE SOUSA  LTDA,Impressão de materiais para outros usos,886530.82,13
 26276945000124,"BORGHI, KALIL   KOTSIFAS - ADVOGADOS ASSOCIADOS","Atividades jurídicas, exceto cartórios",886000.00,16
 02954338000108,GRAFICA 3 PINTI LTDA,Impressão de materiais para outros usos,885360.00,16
 20717136000124,KCV GRAFICA E EDITORA LTDA,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",885170.00,12
-22450881000185,REDBLUE ESTAMPARIA E ACABAMENTOS LTDA,"Acabamentos em fios, tecidos e artefatos têxteis",884661.99,23
 54921810000100,MULTSIGNS SERVICOS LTDA,Obras de instalações em construções não especificadas anteriormente,883204.00,10
 35844979000169,GRAFICA PLASTIU E EDITORA LTDA,Impressão de materiais para outros usos,881350.00,2
 29813266000135,FAROL CONSULTORIA EM PUBLICIDADE LTDA,Atividades de publicidade não especificadas anteriormente,881274.00,5
@@ -728,7 +728,7 @@ cnpj,nome,cnae,total,n_candidatos
 21255836000107,METODO PROJETOS E SERVICOS LTDA,Atividades de publicidade não especificadas anteriormente,872000.00,2
 13360444000180,CASSIO DA SILVA TOMAZ LTDA,Atividades de publicidade não especificadas anteriormente,871680.00,6
 22312554000167,MEGAFONE LIVE MARKETING LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",871000.00,2
-52867757000180,G3 - SERVICOS E COMERCIO DE PRODUTOS GRAFICOS E PUBLICIDADE LTDA.,Design e decoração de interiores,870481.30,7
+52867757000180,G 3 - SERVICOS E COMERCIO DE PRODUTOS GRAFICO S E PUBLICIDADE LTDA.,Design e decoração de interiores,870481.30,7
 42458806000178,NOVA PRODUCOES LOCACOES E SERVICOS LTDA,Aluguel de máquinas e equipamentos não especificados anteriormente,870287.50,4
 67648209000137,JAW STUDIOS LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",870000.00,8
 04559825000100,REINALDO QUATRO.4 LTDA,Impressão de materiais para outros usos,869983.00,5
@@ -786,7 +786,6 @@ cnpj,nome,cnae,total,n_candidatos
 12065913000175,MBSERV ARTES GRAFICAS LTDA,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",809543.68,16
 19407398000103,"DINAMICA CONTABILIDADE, ASSESSORIA E CONTROLADORIA LTDA.","Atividades de contabilidade, consultoria e auditoria contábil e tributária",808192.60,1
 34260068000121,MAXXMIDIA LTDA,Agências de publicidade,808161.00,11
-37470137000110,CLAUDIO BATISTA DA COSTA,Impressão de materiais para outros usos,807465.07,8
 31833470000160,COSTA IMPRESSOES LTDA,Impressão de materiais para outros usos,806855.00,9
 02699001000100,GRAFICA EDITORA REGO LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",805077.00,14
 62891620000115,LUX SERVICOS LTDA,Obras de instalações em construções não especificadas anteriormente,804594.50,7
@@ -860,6 +859,7 @@ cnpj,nome,cnae,total,n_candidatos
 10665188000140,R R S EVENTOS E TRANSPORTES LTDA,Transporte rodoviário de táxi,762254.10,1
 04162481000192,ANDRE VIEIRA SILVA LTDA,Comércio varejista especializado de instrumentos musicais e acessórios,762150.00,11
 01463241000130,KARMANN   AFG LTDA,"Comércio varejista de livros, jornais, revistas e papelaria",762110.00,5
+37470137000110,CLAUDIO BATISTA DA COSTA,Impressão de materiais para outros usos,761765.07,8
 26990067000104,CIANO GRAFICA E EDITORA LTDA,Serviços de acabamentos gráficos,760054.60,12
 03654469000132,BUREAU DE IMAGENS LTDA,Impressão de materiais para outros usos,758997.17,12
 01183733000171,DIFE EMPREENDIMENTOS E CONSULTORIA LTDA,Serviços de engenharia,754400.00,1
@@ -1146,7 +1146,7 @@ cnpj,nome,cnae,total,n_candidatos
 14752810000109,EMGRAF EMPRESARIAL GRAFICA FEIRENSE LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",599575.40,24
 25990167000178,I DANTAS,Impressão de materiais para outros usos,599005.00,8
 67030382000177,ARTES GRAFICAS LTDA,Serviços de pré-impressão,598694.00,11
-36516675000135,ALFA X EMPREENDIMENTOS E SERVICOS GRAFICO S LTDA,Fabricação de estruturas metálicas,598665.00,3
+36516675000135,ALFA X EMPREENDIMENTOS E SERVICOS GRAFICOS LTDA,Fabricação de estruturas metálicas,598665.00,3
 15589623000119,GRAFICA E EDITORA LTDA,"Edição de cadastros, listas e outros produtos gráficos",598268.00,8
 47241460000175,CONTAPLLAN PLANEJAMENTO E ASSESSORIA CONTABIL LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",598000.00,13
 57501239000162,INSTITUTO RAZAO,Atividades de associações de defesa de direitos sociais,597880.95,3
@@ -1209,13 +1209,14 @@ cnpj,nome,cnae,total,n_candidatos
 38082257000102,PHOENIX INDUSTRIA E COMERCIO LTDA,"Confecção de peças do vestuário, exceto roupas íntimas",573181.99,15
 30907214000107,QUALITY PRINT A J LTDA,Atividades de publicidade não especificadas anteriormente,571138.00,2
 49254856000182,49.254.856 ELKA DA CUNHA BRITO DAVI,Impressão de materiais para outros usos,570290.00,7
+21314559000166,MOVIDA PARTICIPACOES S.A.,Locação de automóveis sem condutor,570265.52,33
 45959894000180,LUCAS CALAZANS TURINI 14886615708,Agências de publicidade,570000.00,2
+35401719000119,SMART PRINT MATERIAL PUBLICITARIO LTDA,Impressão de materiais para outros usos,569863.40,11
 00306597000105,CASCOL COMBUSTIVEIS PARA VEICULOS LTDA,Comércio varejista de combustíveis para veículos automotores,569681.59,46
 20304814000127,UNIVERSO COMERCIO E SERVICOS LTDA,Impressão de materiais para outros usos,569610.00,2
 37687121000163,MESQUITA   WILLIAM ADVOGADOS ASSOCIADOS,"Atividades jurídicas, exceto cartórios",569500.00,23
 44722693000100,COSTA E COSTA PROPAGANDA LTDA,Agências de publicidade,568094.75,6
 58295429000133,GRAFICA ABREU LTDA,Serviços de acabamentos gráficos,567937.50,7
-21314559000166,MOVIDA PARTICIPACOES S.A.,Locação de automóveis sem condutor,565498.41,32
 92869650000196,IMPRESUL SERVICO GRAFICO E EDITORA LTDA,Impressão de materiais para outros usos,565294.00,14
 48933104000185,JAINE POKOMAIER MOROKOWSKI,"Comércio varejista especializado de móveis, colchoaria e artigos de iluminação",565050.00,11
 22956171000393,A M LIBERATO,Impressão de materiais para outros usos,563822.00,4
@@ -1249,7 +1250,6 @@ cnpj,nome,cnae,total,n_candidatos
 64142302000187,VEKTOR SERVICOS LTDA,"Edição de cadastros, listas e outros produtos gráficos",556017.00,3
 04179663000176,M S L COMUNICACAO E ESTRATEGIA LTDA,Atividades de publicidade não especificadas anteriormente,555000.00,5
 21353497000100,MASTER COM. E SERVICOS LTDA,Comércio varejista especializado de equipamentos e suprimentos de informática,555000.00,1
-35401719000119,SMART PRINT MATERIAL PUBLICITARIO LTDA,Impressão de materiais para outros usos,553864.50,11
 47329291000120,MF CONTABILIDADE ELEITORAL E PARTIDARIA LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",552835.51,74
 46700917000108,RODRIGO LIMA SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",552500.00,5
 50798920000175,CLICHERIA NORDESTE IMPRESSAO LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",552465.80,5
@@ -1445,6 +1445,7 @@ cnpj,nome,cnae,total,n_candidatos
 07448688000116,GRAFICA E EDITORA CAPPELER LTDA,Impressão de materiais para outros usos,494175.00,5
 05842898000169,J CLAUDIO G DE PAIVA LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",492700.00,4
 17473978000173,SOM PRA DEDEL LTDA,Atividades de publicidade não especificadas anteriormente,492500.00,4
+04397070000186,NOVA GRAFICA E EDITORA DE BATATAIS LTDA,Impressão de materiais para outros usos,492458.50,5
 16605335000173,J L DE B BRITO PRODUCOES LTDA,"Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",492000.00,2
 26653503000150,R. MARQUES COMUNICACAO VISUAL,Obras de instalações em construções não especificadas anteriormente,491662.50,8
 07233955000138,PONTO CELL SERVICOS DE COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,491071.00,2
@@ -1514,7 +1515,6 @@ cnpj,nome,cnae,total,n_candidatos
 24822774000166,ORIGINAL STICKER PRODUCAO DE ADESIVOS ESPECIAIS LTDA,Atividades de serviços prestados principalmente às empresas não especificadas anteriormente,474800.00,3
 43250282000198,GS CONTADORES ASSOCIADOS LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",474500.00,10
 63272252000190,ZANELLA SERVICOS DIGITAIS E BRINDES LTDA,"Fotocópias, preparação de documentos e outros serviços especializados de apoio administrativo",474309.00,8
-04397070000186,NOVA GRAFICA E EDITORA DE BATATAIS LTDA,Impressão de materiais para outros usos,473678.50,5
 34028316181574,EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS,Atividades de Correio,473240.13,4
 09355190000134,TRAJETO EXPRESS TRANSPORTES DE CARGAS AEREAS LTDA,Atividades relacionadas à organização do transporte de carga,473110.06,2
 50390402000118,SEVEN DIGITAL GRAFICA E EDITORA LTDA,Impressão de materiais para outros usos,472922.30,34
@@ -1531,6 +1531,7 @@ cnpj,nome,cnae,total,n_candidatos
 19444251000193,TRANSCOOPER TRANSPORTES E TURISMO LTDA,"Transporte rodoviário coletivo de passageiros, com itinerário fixo, municipal e em região metropolitana",468400.00,3
 11077347000159,FARONI   SANTOS LTDA,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",468265.00,8
 17452144000181,MONIQUE APARECIDA DA SILVA BELEM LTDA,"Artes cênicas, espetáculos e atividades complementares",467214.00,1
+10265464000183,M W M FERREIRA IMPORTACAO E EXPORTACAO LTDA,Fabricação de produtos diversos não especificados anteriormente,466620.00,9
 63068732000133,BARROZO ELHAGE SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",466000.00,5
 51888392000108,Y. B. SOLORZANO LTDA,Impressão de materiais para outros usos,465687.40,8
 10595124000110,IBRAPE PESQUISA LTDA,Pesquisas de mercado e de opinião pública,465000.00,6
@@ -1575,7 +1576,6 @@ cnpj,nome,cnae,total,n_candidatos
 23851057000108,BESSONI   FORTES SOCIEDADE DE ADVOGADOS,"Atividades jurídicas, exceto cartórios",453194.78,11
 16661638000103,H S EDITORA E GRAFICA LTDA,Impressão de materiais para outros usos,453111.36,11
 40956759000167,T R D AGNOLO SOLUCOES EMPRESARIAIS LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",453000.00,9
-10265464000183,M W M FERREIRA IMPORTACAO E EXPORTACAO LTDA,Fabricação de produtos diversos não especificados anteriormente,452670.00,8
 66057360000138,SUCESSO IMPRESSOES DIGITAIS LTDA,Impressão de materiais para outros usos,452640.50,11
 05332430000124,ESCRITORIO DE CONTABILIDADE E CONSULTORIA M. G. VIGA LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",452500.00,5
 07034850000150,MERCUR EMBALAGENS E ETIQUETAS LTDA,Fabricação de embalagens de papel,451588.50,20
@@ -1603,7 +1603,7 @@ cnpj,nome,cnae,total,n_candidatos
 68519878000171,ELENIRA TATIANA LEMOS VIEIRA,Atividades de organizações políticas,450000.00,1
 68527012000102,CICERO CAVALCANTI DE ARAUJO,Atividades de organizações políticas,450000.00,2
 19881319000100,V. P. SOLUCAO E IMPRESSAO LTDA,Impressão de materiais para outros usos,448955.41,33
-62283329000164,AGENCIA ANENO PUBLICIDADE E SERVICOS LTDA,Impressão de materiais para outros usos,448870.00,5
+62283329000164,AGENCIA ANENO PUBLICIDADE E SERVICOS LTDA,Agências de publicidade,448870.00,5
 64146101000158,RZ COMUNICACAO E MARKETING LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",448520.00,2
 13067360000152,SCLM CONSULTORIA E GESTAO EMPRESARIAL LTDA,Atividades de consultoria em gestão empresarial,448000.00,3
 32859100000164,TEXTOPRONTO GRAFICA E EDITORA LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",447815.80,9
@@ -1709,6 +1709,7 @@ cnpj,nome,cnae,total,n_candidatos
 27679433000171,GRAFICA ATITUDE LTDA,Serviços combinados de escritório e apoio administrativo,422508.50,7
 21924094000165,F. J. DO NASCIMENTO SANTOS LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",422500.00,2
 13406312000141,FERREIRA E PICAO LTDA,Locação de automóveis sem condutor,422388.03,7
+68904637000146,CASA 64 SOLUCOES ESTRATEGICAS LTDA,Agências de publicidade,422350.00,11
 33474270000193,"A M. B. DE ARRUDA RIBEIRO INDUSTRIA E COMERCIO DE IMPRESSAO, ROTULOS E ETIQUETAS LTDA",Impressão de materiais para outros usos,422033.00,9
 42994792000107,BUSINESS SERVICOS CONTABEIS LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",422000.00,21
 31464054000131,F R COSTA JUNIOR PRODUCOES LIMITADA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",421700.00,1
@@ -1718,7 +1719,6 @@ cnpj,nome,cnae,total,n_candidatos
 49234487000166,SAO FRANCISCO GRAFICA E EDITORA LTDA,"Impressão de jornais, livros, revistas e outras publicações periódicas",420906.40,4
 57050359000190,VERTICE GESTAO ESTRATEGICA E SERVICOS LTDA,"Fotocópias, preparação de documentos e outros serviços especializados de apoio administrativo",420810.00,1
 33930727000127,33.930.727 SUED EDUARDO RODRIGUES DOS SANTOS,Impressão de materiais para outros usos,420754.00,8
-68904637000146,CASA 64 SOLUCOES ESTRATEGICAS LTDA,Agências de publicidade,420690.00,10
 47270108000168,LIKE BUSINESS LTDA,Atividades de publicidade não especificadas anteriormente,420500.00,18
 67883660000139,LINCE GRAFICA E EDITORA LTDA,Edição integrada à impressão de jornais,420459.96,20
 47720544000191,DJENIFER PATRICIA SIEBERT RIBEIRO - CONFECOES,"Confecção de peças do vestuário, exceto roupas íntimas",420435.00,12
@@ -1786,6 +1786,7 @@ cnpj,nome,cnae,total,n_candidatos
 45942705000166,EDUARDO RODRIGUES SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",405000.00,9
 54828764000107,BRUNO LIRA CARVALHO SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",405000.00,10
 35189000000166,RAIMUNDO NONATO MARTINS BRITO,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",404438.50,6
+46168997000194,YOUR GRAPHIC BRASIL SERVICOS GRAFICOS LTDA,Serviços de acabamentos gráficos,403874.92,23
 22820956000172,FABIO P. DA SILVEIRA,Impressão de materiais para outros usos,403283.00,6
 51159004000158,BRUNA JHENNYFFER PENA ARAUJO,Serviços combinados de escritório e apoio administrativo,403280.00,13
 01097706000186,ARTE CONTROLADA SOLUCOES TEXTEIS LTDA,Comércio varejista de artigos do vestuário e acessórios,403221.35,19
@@ -1900,7 +1901,6 @@ cnpj,nome,cnae,total,n_candidatos
 55968195000150,ARANDU FILMES LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",390000.00,2
 57457885000170,PONTO 48 LTDA,Atividades de consultoria em gestão empresarial,390000.00,5
 68373327000142,LUIZ CLAUDIO MARCOLINO,Atividades de organizações políticas,390000.00,4
-46168997000194,YOUR GRAPHIC BRASIL SERVICOS GRAFICOS LTDA,Serviços de acabamentos gráficos,389874.92,22
 46720921000120,RGB EXPRESS LTDA,Impressão de materiais para outros usos,389761.40,12
 00395342000158,AUDIC CONTABILIDADE SOCIEDADE SIMPLES LIMITADA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",389500.00,13
 10197881000136,INDUSTRIA GRAFICA E EDITORA VICENTE LTDA,Impressão de materiais para outros usos,389160.00,11
@@ -2022,7 +2022,7 @@ cnpj,nome,cnae,total,n_candidatos
 68896641000100,DENISE SCHLICKMANN SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",367500.00,1
 68948220000185,CRMB COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,367235.40,7
 27350466000173,RODRIGUES E LOBO LTDA,Impressão de materiais para outros usos,367159.23,8
-84495936000120,JM CONSULTORIA E ASSESSORIA CONTABIL LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",367000.00,3
+84495936000120,JM CONSULTORIA E ASSESSORIA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",367000.00,3
 68392350000184,"TRIA ESTRATEGIA, MARKETING E COMUNICACAO LTDA",Atividades de publicidade não especificadas anteriormente,366946.62,4
 63657621000162,G. B. DUARTE   CIA LTDA,Serviços de pré-impressão,366750.00,4
 56008542000165,PRECISAO CONTABIL LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",365640.47,6
@@ -2037,6 +2037,7 @@ cnpj,nome,cnae,total,n_candidatos
 45299324000100,FIRST CLASS PRODUCOES LTDA,Atividades de publicidade não especificadas anteriormente,363000.00,2
 18531159000106,LABER . ZACLIKEVIS - ADVOGADOS,"Atividades jurídicas, exceto cartórios",362500.00,5
 39748524000109,ALINE KELY LUIZA MATIAS SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",362500.00,6
+05938540000215,AUTO POSTO CAMILA LTDA,Comércio varejista de combustíveis para veículos automotores,361679.88,10
 58166365000170,PERSONALIZE SOLUCOES LTDA,Comércio varejista de outros produtos novos não especificados anteriormente,361388.50,19
 40672760000160,LEVACAR PROMOCOES E EVENTOS LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",361320.00,2
 54149101000158,GRAFICA E EDITORA CENTRAL IMPRESSOS LTDA,Impressão de material de segurança,361134.50,7
@@ -2437,7 +2438,6 @@ cnpj,nome,cnae,total,n_candidatos
 54705289000173,RAFFA PRODUCOES E ESTRUTURAS LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",307500.00,4
 08690092000190,RESOLVA FACIL SOLUCOES EMPRESARIAIS LTDA,Confecção de roupas profissionais,307418.16,4
 66134976000165,PROLINE SUPRIMENTOS INDUSTRIAIS LTDA,Serviços de pré-impressão,307200.04,1
-05938540000215,AUTO POSTO CAMILA LTDA,Comércio varejista de combustíveis para veículos automotores,307063.38,9
 36781256000120,D A C DA SILVA LTDA,Impressão de materiais para outros usos,307000.00,10
 04010118000151,P J GRAFICA E EDITORA LTDA,Impressão de materiais para outros usos,306901.37,6
 32845837000128,SOUL BR PARTICPACOES LTDA,Holdings de instituições não financeiras,306800.00,2
@@ -2646,7 +2646,6 @@ cnpj,nome,cnae,total,n_candidatos
 68526679000190,MARIA DE FATIMA MOREIRA CANUTO ROCHA,Atividades de organizações políticas,288871.28,1
 47280211000199,J C COMUNICACAO VISUAL LTDA,Serviços de acabamentos gráficos,288731.58,32
 19097346000188,VITALICITI LTDA,"Comércio varejista especializado de tecidos e artigos de cama, mesa e banho",288677.50,6
-49457210000100,MASTER LOCK SERVICOS DE LOCACOES FACILITIES E MANUTECOES INDUSTRIAIS LTDA,Manutenção e reparação de máquinas e equipamentos da indústria mecânica,288416.44,10
 13326558000103,COPIADORA ELI LTDA,Impressão de materiais para outros usos,288280.00,6
 07355935000130,AF GONCALVES EMPREENDIMENTOS CONTABEIS LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",288216.24,18
 05334096000148,A F RODRIGUES SERVICOS,Impressão de materiais para outros usos,288069.00,9
@@ -2880,6 +2879,7 @@ cnpj,nome,cnae,total,n_candidatos
 56150649000143,CONTALIZA BE CONTABILIDADE LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",263500.00,7
 23593904000173,JD GRAFICA COMUNICACAO VISUAL E TEXTIL LTDA,Agências de publicidade,263490.00,4
 09421862000162,TOP BAHIA INDUSTRIA DE ETIQUETAS LTDA,"Fabricação de produtos de papel, cartolina, papel-cartão e papelão ondulado para uso comercial e de escritório",263472.00,2
+49457210000100,MASTER LOCK SERVICOS DE LOCACOES FACILITIES E MANUTECOES INDUSTRIAIS LTDA,Manutenção e reparação de máquinas e equipamentos da indústria mecânica,263416.44,10
 50251102000158,F. V. VASCONCELOS LTDA,Impressão de materiais para outros usos,263194.00,7
 64328698000151,OLIVEIRA   GHAMMACHI LTDA,Impressão de materiais para outros usos,262995.00,9
 12893215000168,DIOGO MARCELO MORAIS DA SILVA SANTIAGO 82631549015,Atividades de publicidade não especificadas anteriormente,262811.42,2
@@ -2975,8 +2975,8 @@ cnpj,nome,cnae,total,n_candidatos
 13653463000102,NEOPRINT GRAFICA E EDITORA LTDA,Impressão de materiais para outros usos,254858.00,7
 05994990000144,MANOS GRAFICA LTDA,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",254612.50,10
 34028316437986,EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS,Atividades de Correio,254475.94,4
+05072232000179,AUTO POSTO MILLENIUM LTDA,Comércio varejista de combustíveis para veículos automotores,253913.93,11
 03660382000178,GRAFICA E EDITORA TUPY DE FRANCA LTDA,Impressão de materiais para outros usos,253855.20,4
-05072232000179,AUTO POSTO MILLENIUM LTDA,Comércio varejista de combustíveis para veículos automotores,253813.93,10
 75205260000100,GRAFICA E EDITORA GODOY LTDA,Impressão de materiais para outros usos,253714.29,7
 03369021000177,A R 3 SERVICOS LTDA,Limpeza em prédios e em domicílios,253661.34,3
 58439228000162,K. J. Z. DE A. CARVALHO LTDA,Comércio varejista de combustíveis para veículos automotores,253419.71,20
@@ -3666,6 +3666,7 @@ cnpj,nome,cnae,total,n_candidatos
 09509637000182,GRAFCENTER LTDA,Impressão de materiais para outros usos,203894.00,6
 11156696000166,GRAFICA LITORAL DE MACAE LTDA,Impressão de materiais para outros usos,203837.50,2
 49386844000101,GRAFICA E EDITORA COMPLETA LTDA,Edição integrada à impressão de jornais,203807.00,14
+46242245000126,G2 COMUNICACAO VISUAL LTDA,Fabricação de produtos diversos não especificados anteriormente,203795.00,6
 33219503000101,L. M. E. GRAFICA LTDA,Impressão de materiais para outros usos,203753.00,8
 40177490000110,M DE BRITO ABREU LTDA,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",203580.00,3
 65345521000126,LR CONTABILIDADE LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",203565.60,12
@@ -3708,7 +3709,6 @@ cnpj,nome,cnae,total,n_candidatos
 39524567000100,WS ATACADISTA LTDA,"Confecção de peças do vestuário, exceto roupas íntimas",201010.00,2
 07259259000109,MERCES   ADVOGADOS ASSOCIADOS,"Atividades jurídicas, exceto cartórios",201000.00,12
 04400034000205,TITANIUN - EVENTOS E DISTRIBUICAO DE PERIODICOS LTDA,Atividades de serviços prestados principalmente às empresas não especificadas anteriormente,200900.00,2
-46242245000126,G2 COMUNICACAO VISUAL LTDA,Fabricação de produtos diversos não especificados anteriormente,200795.00,5
 10289458000166,IDEOPROMO LTDA,Atividades de Correio,200725.58,7
 12301604000157,ART PRINT PUBLICIDADE LTDA,Impressão de materiais para outros usos,200715.00,2
 63098995000195,"ATUA GESTAO, PESQUISA E COMUNICACAO LTDA",Atividades de consultoria em gestão empresarial,200700.00,2
@@ -3891,6 +3891,7 @@ cnpj,nome,cnae,total,n_candidatos
 38483157000198,GUILHERME SOARES FARIA - CONTABILIDADE ESPECIALIZADA LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",197750.00,24
 54978801000155,GROWTAG ASSESSORIA DE MARKETING LTDA,Agências de publicidade,197584.01,2
 14837740000191,R V CORTEZ DE SOUZA LTDA,Atividades de ensino não especificadas anteriormente,197500.00,1
+63359816000126,VICTTOR MATOS LOPES SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",197500.00,8
 19026131000176,PUBLISOM SONORIZACAO E DISTRIBUICAO DE MATERIAL PUBLICITARIO LTDA,Atividades de publicidade não especificadas anteriormente,197365.00,7
 48036150000181,NOVA BASE COMUNICACAO VISUAL LTDA,"Fotocópias, preparação de documentos e outros serviços especializados de apoio administrativo",197311.25,11
 25251845000180,URBAM TECNOLOGIA LTDA,Comércio varejista especializado de equipamentos e suprimentos de informática,197305.00,1
@@ -3936,7 +3937,6 @@ cnpj,nome,cnae,total,n_candidatos
 40166079000140,MILANEZ LTDA,Agências de publicidade,195000.00,1
 43326751000105,DOHA BRASIL SOLUCOES LTDA,Serviços combinados de escritório e apoio administrativo,195000.00,1
 46655435000175,CAE COMUNICACAO E PUBLICIDADE LTDA,Agências de publicidade,195000.00,3
-63359816000126,VICTTOR MATOS LOPES SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",195000.00,7
 68492015000158,JOSE MARINALDO CARDOSO,Atividades de organizações políticas,195000.00,2
 09217162000150,AUTO POSTO SANTA LUIZA LTDA,Comércio varejista de combustíveis para veículos automotores,194954.50,6
 11299468000145,A PONTUAL IMPRESSOS RAPIDOS LTDA,Impressão de materiais para outros usos,194705.00,12
@@ -3952,6 +3952,7 @@ cnpj,nome,cnae,total,n_candidatos
 00299160000183,LUIZ MELO   CIA LTDA,"Fotocópias, preparação de documentos e outros serviços especializados de apoio administrativo",194055.80,15
 11462383000136,AUTENTIKA SOLUCOES EM IMPRESSAO LTDA,Impressão de materiais para outros usos,194050.00,9
 03563689000231,DECOLAR. COM LTDA.,Agências de viagens,194015.58,3
+40222178000100,E. F. DOS SANTOS LTDA,Impressão de materiais para outros usos,194000.00,12
 02617798000140,CONGRAFI ARTES GRAFICAS LTDA,Impressão de materiais para outros usos,193990.00,4
 12305752000140,JN PROPAGANDA E COMUNICACAO LTDA,Fabricação de móveis com predominância de madeira,193925.00,2
 54965203000141,I VIANA SILVA  LTDA,Impressão de materiais para outros usos,193802.12,5
@@ -4273,6 +4274,7 @@ cnpj,nome,cnae,total,n_candidatos
 21140818000180,FLAMAGIL SIGMA GRAFICA E EDITORA LTDA,Impressão de materiais para outros usos,175600.00,1
 01403730000104,E P P EMPRESA DE PESQUISA E CONSULTORIA LTDA,Pesquisas de mercado e de opinião pública,175500.00,1
 12693863000170,BINATI COMUNICACAO MULTIMIDIA LTDA,Atividades de consultoria em gestão empresarial,175500.00,2
+14482071000182,14.482.071 LEOCADIO MOISES QUEIROZ DA SILVA,Atividades de publicidade não especificadas anteriormente,175500.00,2
 41377563000180,41.377.563 EDJAMISSON FIGUEIREDO DA SILVA,Impressão de materiais para outros usos,175258.00,3
 50615423000194,LIDER BANDEIRAS E UNIFORMES LTDA,Tecelagem de fios de algodão,175230.90,4
 48620504000130,OLIVEIRA   OLIVEIRA ARTES GRAFICA LTDA,Impressão de materiais para outros usos,175100.00,4
@@ -4424,7 +4426,6 @@ cnpj,nome,cnae,total,n_candidatos
 17246407000104,CAIRU TAXI AEREO LTDA,Transporte aéreo de passageiros não regular,169166.67,2
 33037055000125,FEDERAL MIDIA E IMPRESSOES LTDA,Impressão de materiais para outros usos,169136.00,8
 27933070000159,MASTER BUSINESS CONSULTORIA CONTABIL LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",169000.00,12
-40222178000100,E. F. DOS SANTOS LTDA,Impressão de materiais para outros usos,169000.00,11
 40918628000195,BOI BRAVO COMUNICACAO E MARKETING LTDA,Atividades de publicidade não especificadas anteriormente,169000.00,1
 51921460000193,KATHLEEN MATOS SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",169000.00,5
 53069302000182,"LIBER - MARKETING, ESTRATEGIA POLITICA E COMUNICACAO LTDA",Agências de publicidade,169000.00,2
@@ -4788,6 +4789,7 @@ cnpj,nome,cnae,total,n_candidatos
 26749118000100,26.749.118 FABIANO BRAGA DA SILVA,Manutenção e reparação de veículos automotores,152350.00,2
 68236968000155,JORGE LUCIO FERREIRA MIRANDA,Atividades de organizações políticas,152200.00,1
 02023011000112,WHF SERVICOS E LOCACOES LTDA,Serviços de engenharia,152162.40,2
+10376272000144,PEDRO ERNESTO VOGEL NUNES,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",152131.00,5
 04948442000115,L . S . PRAIA,Serviços de pré-impressão,152126.00,3
 04401229000199,SERIGRAFIA LINCON LTDA,Impressão de materiais para outros usos,152123.00,5
 05356285000111,STUDIUM DO CONHECIMENTO TREINAMENTO E COMUNICACAO LTDA,Atividades de publicidade não especificadas anteriormente,152096.55,1
@@ -5108,6 +5110,7 @@ cnpj,nome,cnae,total,n_candidatos
 45935766000104,ART G. PDV   PRODUCOES GRAFICAS LTDA,Serviços de pré-impressão,144712.50,9
 65723851000108,MS REFEICOES LTDA,"Serviços de catering, bufê e outros serviços de comida preparada",144712.00,3
 38479935000175,CARMEM B BRAGA MAGALHAES,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",144500.00,8
+61838373000120,IMPERIAL COMUNICACAO E SERVICOS LTDA,Impressão de materiais para outros usos,144420.00,8
 65780333000126,KR DIGITAL LTDA,Atividades de publicidade não especificadas anteriormente,144400.00,1
 07904149000144,CAVE COMERCIO E SERVICOS LTDA,Impressão de materiais para outros usos,144350.00,1
 61376667000188,TEMPO VISUALS PRODUTORA AUDIOVISUAL LTDA,Atividades fotográficas e similares,144205.00,2
@@ -5184,13 +5187,11 @@ cnpj,nome,cnae,total,n_candidatos
 49432695000170,REFLEXO COMUNICACAO LTDA,Serviços combinados de escritório e apoio administrativo,140750.00,3
 17293463000191,DROP COMUNICACAO GRAFICA LTDA,Impressão de materiais para outros usos,140710.00,4
 05132492000192,SAO SEBASTIAO LOCACAO DE VEICULOS E TURISMO LTDA,Locação de automóveis sem condutor,140659.26,3
-10376272000144,PEDRO ERNESTO VOGEL NUNES,"Edição integrada à impressão de cadastros, listas e outros produtos gráficos",140653.00,5
 11019639000135,J VASCONCELLOS EDITORA GRAFICA LTDA.,"Impressão de jornais, livros, revistas e outras publicações periódicas",140546.22,1
 39828577000121,H ISABEL FRAGOSO DUARTE,Impressão de materiais para outros usos,140500.00,1
 51287293000170,ELITE ESTRUTURAS LTDA,Atividades de publicidade não especificadas anteriormente,140500.00,2
 68737631000121,PRODIGIO PRO LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",140500.00,2
 02548313000104,S S VIVER TOUR VIAGENS E TURISMO LTDA,Agências de viagens,140475.00,4
-61838373000120,IMPERIAL COMUNICACAO E SERVICOS LTDA,Impressão de materiais para outros usos,140470.00,7
 08725940000150,SERV MAIS ENGENHARIA E SERVICOS LTDA,Construção de edifícios,140400.00,1
 12907269000135,ROCHA   TOMASONI ADVOGADOS ASSOCIADOS,"Atividades jurídicas, exceto cartórios",140375.00,15
 17650749000187,R DO VALE COSTA   CIA LTDA,Impressão de materiais para outros usos,140361.00,5
@@ -5569,7 +5570,7 @@ cnpj,nome,cnae,total,n_candidatos
 31372251000120,COMPLIANCE CONTABILIDADE ASSESSORIA EMPRESARIAL LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",127800.00,7
 34028316166184,EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS,Atividades de Correio,127707.30,1
 54068898000169,DIGITAL PRINT COMUNICACAO VISUAL LTDA,Serviços de pré-impressão,127678.80,5
-53672386000144,BARRETO AMARAL GESTAO E INOVACAO LTDA,Consultoria em tecnologia da informação,127600.00,5
+53672386000144,BARRETO AMARAL GESTÃO E INOVAÇÃO LTDA,Consultoria em tecnologia da informação,127600.00,5
 49718622000149,A P DE CASTRO,"Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",127500.00,2
 53309736000102,VIOLA E PIMENTA ADVOGADOS ASSOCIADOS,"Atividades jurídicas, exceto cartórios",127500.00,1
 29067073000182,AMAPA PRIME COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,127420.00,3
@@ -5892,7 +5893,6 @@ cnpj,nome,cnae,total,n_candidatos
 68462003000180,JORGE LUIZ KOCH,Atividades de organizações políticas,120000.00,3
 68472001000172,FELIPPE LUIZ COLLACO,Atividades de organizações políticas,120000.00,1
 68505061000144,EPM CONSULTORIA E SERVICOS CONTABEIS LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",120000.00,2
-68519092000154,APARECIDO DONADONI,Atividades de organizações políticas,120000.00,1
 68578073000107,RICARDO LUIZ DE SOUZA,Atividades de organizações políticas,120000.00,1
 68771001000173,MERAKI SERVICOS ADMINISTRATIVOS SPE LTDA,Serviços combinados de escritório e apoio administrativo,120000.00,1
 02961007000103,E. G. BATISTA LTDA,"Confecção de peças do vestuário, exceto roupas íntimas",119999.04,2
@@ -6132,7 +6132,6 @@ cnpj,nome,cnae,total,n_candidatos
 34028316555326,EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS,Atividades de Correio,112549.09,3
 58912050000125,GRAFICA GABRIELLA LTDA,"Comércio atacadista de artigos de escritório e de papelaria; livros, jornais e outras publicações",112535.60,12
 43618444000106,SINAL IMPRESSAO DIGITAL LTDA,Fabricação de produtos diversos não especificados anteriormente,112518.91,3
-14482071000182,14.482.071 LEOCADIO MOISES QUEIROZ DA SILVA,Atividades de publicidade não especificadas anteriormente,112500.00,1
 24370833000102,DR TRANSPORTES LTDA,"Transporte rodoviário coletivo de passageiros, sob regime de fretamento, e outros transportes rodoviários não especificados anteriormente",112500.00,1
 38058289000172,CASSIA XIMENES INTELIGENCIA IMOBILIARIA LTDA,"Intermediação na compra, venda e aluguel de imóveis",112500.00,1
 69603512000149,DONIZETE PAES LIMA,Restaurantes e outros estabelecimentos de serviços de alimentação e bebidas,112500.00,1
@@ -7360,6 +7359,7 @@ cnpj,nome,cnae,total,n_candidatos
 55946934000102,IDEXTER MAGAZINE LTDA,"Comércio varejista de mercadorias em geral, sem predominância de produtos alimentícios",91340.00,3
 08840682000152,"IDEAL - GRAFICA, SERVICOS DE ASSESSORIA E PUBLICIDADE LTDA","Atividades de organização de eventos, exceto culturais e esportivos",91326.42,8
 03388667000100,AUTO POSTO SANDE LTDA,Comércio varejista de combustíveis para veículos automotores,91307.76,2
+04921120000182,GEMA AUTO POSTO LTDA,Comércio varejista de combustíveis para veículos automotores,91284.92,4
 30532296000152,CAFUNE NA LAJE LTDA,"Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",91280.78,1
 07833150000125,CMYK GRAFICA E EDITORA LTDA,Serviços de pré-impressão,91280.00,3
 61244260000105,ECHO CONSULTORIA ESTRATEGICA LTDA,Atividades de consultoria em gestão empresarial,91260.00,3
@@ -7727,6 +7727,7 @@ cnpj,nome,cnae,total,n_candidatos
 24091590000173,DATA POVO INSTITUTO DE PESQUISAS MARKETING E CONSULTORIA LTDA,Pesquisas de mercado e de opinião pública,85000.00,1
 26623641000196,"HAGE, ARAGAO E ADVOGADOS","Atividades jurídicas, exceto cartórios",85000.00,4
 27052289000149,EXCLUSIVA COMUNICACAO LTDA,Atividades de publicidade não especificadas anteriormente,85000.00,2
+28943430000166,GABRIELA SCHELP SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",85000.00,3
 34974866000115,ROZANE GIL GOMES PIFFER 04211024701,Comércio de peças e acessórios para veículos automotores,85000.00,3
 35632426000142,JL ASSESSORIA CONTABIL LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",85000.00,3
 37722198000127,MOVIE BRASIL LTDA,Atividades fotográficas e similares,85000.00,1
@@ -7743,6 +7744,7 @@ cnpj,nome,cnae,total,n_candidatos
 46361875000110,ARGUMENTO 3 LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",85000.00,1
 46434409000117,IVANILSON VIEIRA SANTOS 81246552515,"Atividades de pós-produção cinematográfica, de vídeos e de programas de televisão",85000.00,1
 48279317000135,MARTINS   LIRA ADVOGADOS,"Atividades jurídicas, exceto cartórios",85000.00,1
+50581869000145,JOSUE W. A. MENDES,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",85000.00,3
 51718446000197,ASPECTO CONSULTORIA E MARKETING LTDA,Atividades de consultoria em gestão empresarial,85000.00,2
 54576375000123,E V - SERVICOS LTDA,Transporte rodoviário de carga,85000.00,1
 55292471000102,AB COMUNICACAO DIGITAL LTDA,Agências de publicidade,85000.00,3
@@ -8555,6 +8557,7 @@ cnpj,nome,cnae,total,n_candidatos
 07277960000142,W. L. FERNANDES LTDA,Impressão de materiais para outros usos,74687.00,1
 54298726000181,TORA NEKO PUBLICIDADE LTDA,Agências de publicidade,74665.03,8
 62983280000152,T H C COMERCIO DE ARTIGOS DE OPTICA LTDA,Comércio varejista de artigos de óptica,74620.00,1
+65171942000188,X PRODUCAO GRAFICA LTDA,Design e decoração de interiores,74566.00,4
 33988869000498,A. S. MEDEIROS JUNIOR LTDA,Comércio varejista de combustíveis para veículos automotores,74550.00,2
 14601081000190,GERBASSI SERIGRAFIA LTDA,Comércio varejista de artigos do vestuário e acessórios,74548.00,6
 49091078000158,PROPAG SERVICOS E MANUTENCAO LTDA,Impressão de materiais para outros usos,74541.00,3
@@ -9430,7 +9433,6 @@ cnpj,nome,cnae,total,n_candidatos
 25213330000196,ATOS SOLUCAO E TECNOLOGIA LTDA,Atividades de ensino não especificadas anteriormente,65000.00,1
 26584597000152,26.584.597 FERNANDO ERICSON DIAS DA SILVA,Atividades fotográficas e similares,65000.00,1
 27518639000209,ERT CYCLE SPORT IND DE UNIFORMES LTDA,Comércio varejista de artigos do vestuário e acessórios,65000.00,2
-28943430000166,GABRIELA SCHELP SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",65000.00,2
 29161097000104,DP LOC LOCACOES E MARKETING LTDA,Aluguel de máquinas e equipamentos para escritório,65000.00,1
 32829739000105,BARBOSA MILAN SOCIEDADE DE ADVOGADOS,"Atividades jurídicas, exceto cartórios",65000.00,1
 33159056000142,J H DOS SANTOS TRANSPORTES LTDA,"Transporte rodoviário coletivo de passageiros, sob regime de fretamento, e outros transportes rodoviários não especificados anteriormente",65000.00,2
@@ -9505,7 +9507,6 @@ cnpj,nome,cnae,total,n_candidatos
 04116842000164,AUTOPOSTO CALIFORNIA COMERCIO DE COMBUSTIVEIS LTDA,Comércio varejista de combustíveis para veículos automotores,64600.47,2
 50399642000183,50.399.642 LUCILETE SILVA SOUSA,Aluguel de máquinas e equipamentos não especificados anteriormente,64598.22,9
 10677225000130,AUTO POSTO DE COMBUSTIVEIS PROGRESSO LTDA,Comércio varejista de combustíveis para veículos automotores,64570.51,4
-65171942000188,X PRODUCAO GRAFICA LTDA,Design e decoração de interiores,64536.00,3
 37502528000179,SPAZIO ORLA LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",64500.00,1
 59527809000119,O Willian do Marketing Digital LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",64500.00,2
 59599943000125,59.599.943 RAFAEL ARAGAO SOUZA DE OLIVEIRA,Serviços de acabamentos gráficos,64500.00,1
@@ -9614,6 +9615,7 @@ cnpj,nome,cnae,total,n_candidatos
 65457134000181,R3 ASSESSORIA DE TRAFEGO PAGO LTDA,"Portais, provedores de conteúdo e outros serviços de informação na Internet",63000.00,2
 66004418000185,WONO CONSULTORIA E TREINAMENTOS LTDA,Serviços combinados de escritório e apoio administrativo,63000.00,2
 68504330000158,ROSIRENE MARQUES DA SILVA,Atividades de organizações políticas,63000.00,2
+68966622000102,C. RICARDO DA SILVA LIMA LTDA,Obras de instalações em construções não especificadas anteriormente,63000.00,2
 13739509000100,GF COMUNICACAO VISUAL LTDA,Impressão de materiais para outros usos,62980.58,6
 07654704000127,J DE R QUEIROZ PADILHA,"Confecção de peças do vestuário, exceto roupas íntimas",62970.00,1
 55391336000114,CLICK ESTAMPA LTDA,"Confecção de peças do vestuário, exceto roupas íntimas",62970.00,2
@@ -9986,6 +9988,7 @@ cnpj,nome,cnae,total,n_candidatos
 35692762000180,COSTA  MARTINS ADVOCACIA,"Atividades jurídicas, exceto cartórios",60000.00,1
 35850852000152,WELLINGTON OSORIO MODESTO E SILVA SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",60000.00,1
 36097560000153,BRAVO COMUNICACAO   JORNALISMO LTDA,Criação artística,60000.00,1
+36410419000169,PARLA CONTEUDO LTDA,Outras atividades de prestação de serviços de informação não especificadas anteriormente,60000.00,1
 36609787000130,GIRA CONTEUDO LTDA,"Atividades de produção cinematográfica, de vídeos e de programas de televisão",60000.00,1
 36705546000195,ANTONIO G DE OLIVEIRA,Representantes comerciais e agentes do comércio especializado em produtos não especificados anteriormente,60000.00,1
 36910762000172,RENNAN MENEZES DA ROCHA,Atividades de publicidade não especificadas anteriormente,60000.00,1
@@ -10161,6 +10164,7 @@ cnpj,nome,cnae,total,n_candidatos
 68492389000173,ANTONIO MARAZONA DE SOUZA NASCIMENTO,Atividades de organizações políticas,60000.00,1
 68504160000101,FRANCISCO DAS CHAGAS ROSA DO NASCIMENTO,Atividades de organizações políticas,60000.00,1
 68510099000105,BS CONSULTORIA E ESTRATEGIA LTDA,Atividades de ensino não especificadas anteriormente,60000.00,1
+68519092000154,APARECIDO DONADONI,Atividades de organizações políticas,60000.00,1
 68536772000186,RAYANNE RODRIGUES SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",60000.00,1
 68545103000170,BERNARDO DE OLIVEIRA OTOCH CHAVES,Atividades de organizações políticas,60000.00,1
 68545514000166,MARIA DO CARMO MARTINS LIMA,Atividades de organizações políticas,60000.00,1
@@ -10218,7 +10222,6 @@ cnpj,nome,cnae,total,n_candidatos
 14634093000110,SERV SOM SERVICOS LTDA,Atividades de publicidade não especificadas anteriormente,59500.00,3
 33057843000183,ATHUS ASSESSORIA CONTABIL E ADMINISTRATIVOS LTDA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",59500.00,3
 43728809000147,MILO MARKETING DE PERFORMANCE LTDA,Atividades de publicidade não especificadas anteriormente,59500.00,4
-68966622000102,C. RICARDO DA SILVA LIMA LTDA,Obras de instalações em construções não especificadas anteriormente,59500.00,1
 68456162000172,EDINAN LOPES BRAUNA,Atividades de organizações políticas,59496.00,2
 07939258000105,AUTO POSTO SILVESTRE COMERCIO DE COMBUSTIVEIS LTDA,Comércio varejista de combustíveis para veículos automotores,59468.75,3
 42724664000143,J F A CARDOSO LTDA,Fabricação de produtos diversos não especificados anteriormente,59465.00,2
@@ -10398,6 +10401,7 @@ cnpj,nome,cnae,total,n_candidatos
 57411810000158,MATHEUS MARTINA VERISSIMO SOCIEDADE INDIVIDUAL DE ADVOCACIA,"Atividades jurídicas, exceto cartórios",57500.00,3
 63330594000119,ACS SOLUCOES E SERVICOS LTDA,"Comércio varejista especializado de peças e acessórios para aparelhos eletroeletrônicos para uso doméstico, exceto informática e comunicação",57500.00,5
 68237389000127,ISRAEL NANTES SANTOS,Atividades de organizações políticas,57500.00,1
+68253303000150,ESDRAS DA SILVA SOARES CONTABILIDADE   GESTAO LIMITADA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",57500.00,3
 57242243000153,TERCEIRO CORPO PRODUCOES LTDA,"Artes cênicas, espetáculos e atividades complementares",57491.00,1
 11604145000118,VERA E BORGES LTDA,"Agenciamento de espaços para publicidade, exceto em veículos de comunicação",57490.00,4
 61418343000165,61.418.343 MARIELLE MARLAN GONCALVES DE PAULA,Atividades de serviços prestados principalmente às empresas não especificadas anteriormente,57480.00,1
@@ -10658,7 +10662,6 @@ cnpj,nome,cnae,total,n_candidatos
 48630135000167,SOUZA ADMINISTRACAO E PARTICIPACOES S.A.,Holdings de instituições não financeiras,55000.00,2
 49296503000145,S P DE SOUSA COMERCIO E SERVICOS,Atividades de publicidade não especificadas anteriormente,55000.00,1
 50262073000120,50.262.073 BRIAN SILVA ALENCAR,Atividades de ensino não especificadas anteriormente,55000.00,1
-50581869000145,JOSUE W. A. MENDES,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",55000.00,2
 51660324000197,WO CONSULTORIA EM GESTAO EMPRESARIAL - LTDA,Serviços combinados de escritório e apoio administrativo,55000.00,1
 52369560000111,LD PRODUCAO E COMUNICACAO LTDA,Atividades de publicidade não especificadas anteriormente,55000.00,1
 52608669000164,THE PLACE PUBLICIDADE LTDA,Agências de publicidade,55000.00,1
@@ -10688,7 +10691,6 @@ cnpj,nome,cnae,total,n_candidatos
 65963234000180,65.963.234 LUCIMACIO JUVINO DOS SANTOS,Atividades fotográficas e similares,55000.00,1
 67061136000182,CAPTA ASSESSORIA COMUNICACAO   EVENTOS LTDA,"Atividades de organização de eventos, exceto culturais e esportivos",55000.00,1
 68237779000105,OTACILIO RIBEIRO LINS,Atividades de organizações políticas,55000.00,1
-68253303000150,ESDRAS DA SILVA SOARES CONTABILIDADE   GESTAO LIMITADA,"Atividades de contabilidade, consultoria e auditoria contábil e tributária",55000.00,2
 68283077000150,MATHEUS SERAFIM,Atividades de organizações políticas,55000.00,1
 68296632000188,DI PAOLO LAB CREATIVE LTDA,Design e decoração de interiores,55000.00,2
 68312611000109,MIGUEL SOLDATELLI ROSSETTO,Atividades de organizações políticas,55000.00,1
@@ -11185,6 +11187,7 @@ cnpj,nome,cnae,total,n_candidatos
 00674376000181,F F AGUIAR SERVICOS GRAFICOS,Edição integrada à impressão de jornais,50477.00,1
 03805685000131,FACSUR PARTICIPACOES SOCIETARIAS LTDA,"Outras sociedades de participação, exceto holdings",50472.88,1
 13884024000100,ARTES GRAFICAS TOCANTINS LTDA,Serviços de pré-impressão,50472.00,1
+64249234000150,64.249.234 MARIA HELOYSA MARTINS GOUVEIA,Impressão de materiais para outros usos,50468.00,1
 66114566000152,66.114.566 CARLOS HENRIQUE ALVES NORONHA SILVA,Serviços de pré-impressão,50440.00,3
 60369951000164,JEFERSON LOCADORA DE VEICULOS LTDA,Locação de automóveis sem condutor,50425.66,2
 27192758000206,AGUIAR PETROLEO E LOCACOES LTDA,Comércio varejista de combustíveis para veículos automotores,50423.84,3

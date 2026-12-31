@@ -324,6 +324,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202223970005,928165,2022-10-24,MUNICIPIO DE CARMO,Aquisicao e instalacao de Playground no Municipio de Carmo/RJ.,200000.00,CARMO - RJ,27,812
 202223970005,928176,2022-12-30,MUNICIPIO DE TERESOPOLIS,Aquisicao e Instalacao de Academia de Ginastica ao Ar Livre e Parque Infantil no Municipio de Teresopolis/RJ.,300000.00,TERESÓPOLIS - RJ,27,812
 202223970005,928236,2022-11-08,MUNICIPIO DE RESENDE,Aquisicao e Instalacao de Parques Infantis e Academia ao Ar Livre no Municipio de Resende/RJ.,250000.00,RESENDE - RJ,27,812
+202223970005,928255,2022-05-31,MUNICIPIO DE PETROPOLIS,Cobertura e Construcao de Quadra em Petropolis/RJ,1432500.00,PETRÓPOLIS - RJ,27,812
 202223970006,925991,2022-10-31,MUNICIPIO DE SAPUCAIA,Aquisicao de maquina,477500.00,SAPUCAIA - RJ,20,608
 202224210018,928042,2022-09-12,CASA FAMILIA ROSETTA,Proporcionar o custeio de insumos para as necessidades basicas dos acolhidos e a renumeracao dos profissionais de atendimento da entidade.,486214.00,RONDÔNIA (UF),08,244
 202224210023,926751,2022-05-19,MUNICIPIO DE ALTA FLORESTA D'OESTE,AQUISICAO DE EQUIPAMENTO DE CONSTRUCAO.,432000.00,RONDÔNIA (UF),05,244
@@ -1622,6 +1623,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202239200009,929215,2022-07-04,MUNICIPIO DE ESTANCIA VELHA,EXECUCAO DE OBRAS DE PAVIMENTACAO ASFALTICA DENTRO DO PERIMETRO URBANO NO MUNICIPIO DE ESTANCIA VELHA,238856.00,ESTÂNCIA VELHA - RS,15,451
 202239200009,929309,2022-07-19,MUNICIPIO DE CACHOEIRA DO SUL,Pavimentacao de via localizada no perimetro urbano do Municipio de Cachoeira do Sul.,238856.00,CACHOEIRA DO SUL - RS,15,451
 202239200009,929514,2022-08-02,MUNICIPIO DE VIAMAO,PAVIMENTACAO VIARIA NO PERIMETRO URBANO NO MUNICIPIO DE VIAMAO/RS,238856.00,VIAMÃO - RS,15,451
+202239200009,930206,2022-06-22,MUNICIPIO DE CACHOEIRINHA,Pavimentacao de via no perimetro urbano do Municipio de Cachoeirinha/RS.,287306.00,CACHOEIRINHA - RS,15,451
 202239240001,926033,2022-05-20,INSTITUTO SOCIOCULTURAL E EDUCACIONAL TRINDADE,"Implementacao e Desenvolvimento do projeto Olimpia Esporte Saude Sao Lourenco, na cidade de Sao Lourenco, Minas Gerais.",100000.00,MINAS GERAIS (UF),27,812
 202239240001,926845,2022-10-07,MUNICIPIO DE DELFIM MOREIRA,Realizacao do Evento Esportivo Delfinense no Municipio de Delfim Moreira/MG.,100000.00,DELFIM MOREIRA - MG,27,812
 202239240001,927413,2022-11-01,"INSTITUTO SANTARRITENSE DE ESPORTE, CULTURA E LAZER - INSEL","Implementacao e Desenvolvimento do Projeto Geracao Esportiva - Fase 2, no Municipio de Santa Rita do Sapucai.",100000.00,MINAS GERAIS (UF),27,812
@@ -1740,6 +1742,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202239560012,929558,2022-06-29,INSTITUTO CARIOCA DE ATIVIDADES - ICA,"Implantacao e desenvolvimento do Projeto Sonhos, no Estado do Rio de Janeiro/RJ",200000.00,RIO DE JANEIRO (UF),27,812
 202239560012,935960,2022-12-29,INSTITUTO AMIGOS DO ESPORTE,Implementacao e desenvolvimento do Projeto Voleibol do Futuro no estado do Rio de Janeiro/RJ.,300000.00,RIO DE JANEIRO (UF),27,812
 202239560012,939312,2023-01-03,INSTITUTO CARIOCA DE ATIVIDADES - ICA,"Implementacao e Desenvolvimento do Projeto Acao Esporte Lazer, no Estado do Rio de Janeiro/RJ.",100000.00,RIO DE JANEIRO (UF),27,812
+202239560013,928264,2022-05-24,MUNICIPIO DE PINHEIRAL,Construcao de Quadra poliesportiva no municipio de Pinheiral/RJ.,286500.00,PINHEIRAL - RJ,27,812
 202239580007,936893,2023-01-24,ASSOC DE PROD RURAIS DO PROJ DE DESENV SUSTENTAVEL - APDS - SAMAUMA,Aquisicao de equipamento- caminhao com carroceria metalica,312000.00,AMAZONAS (UF),15,244
 202239580011,927750,2022-05-30,"FED. AM. DE LUTA SUB.FIGHT, J.S.WR.,GR.,GR.,P.-AM OF G., J.J S/PANO,J.J ES.,J.J S/QUI.,A.DAHBI,L. MAR. DO AMAZONAS",Implementacao e Desenvolvimento do Projeto Salvando Vidas Atraves da Luta no estado do Amazonas.,300000.00,AMAZONAS (UF),27,812
 202239600005,927239,2022-04-20,MUNICIPIO DE BOM REPOUSO,PAVIMENTACAO NA ESTRADA VICINAL,238750.00,BOM REPOUSO - MG,20,608
@@ -3184,6 +3187,7 @@ codigo_emenda,numero,data_publicacao,convenente,objeto,valor,localidade,funcao,s
 202271170004,930130,2022-06-28,UNIVERSIDADE ESTADUAL DO PARANA,Aquisicao de equipamentos para utilizacao em laboratorios e em salas de aulas do campus da Unespar de Apucarana,200000.00,PARANÁ (UF),12,364
 202271170004,930132,2022-06-28,UNIVERSIDADE ESTADUAL DO PARANA,"Aquisicao de equipamentos para laboratorios dos cursos de graduacao do Campus de Curitiba II (FAP), que visa a qualificacao do Ensino da Graduacao e melhor atendimento aos academicos do campus.",200000.00,PARANÁ (UF),12,364
 202271170004,930216,2022-06-28,UNIVERSIDADE ESTADUAL DO PARANA,"Aquisicao de equipamentos, para a melhoria de cursos de graduacao do campus de Paranavai",400000.00,PARANÁ (UF),12,364
+202271170004,930292,2022-07-14,UNIVERSIDADE ESTADUAL DO OESTE DO PARANA,Construcao da Casa do Estudante Universitario (modulo 01) da Universidade Estadual do Oeste do Parana Campus Cascavel.,1000000.00,PARANÁ (UF),12,364
 202271170004,930420,2022-07-14,UNIVERSIDADE ESTADUAL DO OESTE DO PARANA,Construcao da area de apoio para o Centro de Equoterapia da Fazenda Experimental Profo Antonio Carlos dos Santos Pessoa da Universidade Estadual do Oeste do Parana - Campus de Marechal Candido Rondon.,250000.00,PARANÁ (UF),12,364
 202271170004,931186,2022-07-14,UNIVERSIDADE ESTADUAL DO PARANA,"Aquisicao de equipamentos para os laboratorios do Curso de Graduacao em Geografia da UNESPAR Campus de Campo Mourao, visando ao melhor atendimento aos academicos do curso e ampliacao da qualidade das atividades pedagogicas desenvolvidas no curso, na Estacao Ecologica do Cerrado, Laboratorio de Pesquisa Geoambiental e Laboratorio de Geoprocessamento e Sensoriamento Remoto, para o desenvolvimento do projeto Gaia.",200000.00,PARANÁ (UF),12,364
 202271170004,934059,2022-09-16,UNIVERSIDADE ESTADUAL DO PARANA,"Aquisicao de equipamentos para utilizacao nas atividades pedagogicas nos laboratorios de ensino dos cursos de: Ciencias Biologicas, Filosofia, Geografia, Historia, Letras (Portugues/Ingles e Portugues/Espanhol), Matematica e Quimica, do campus da Universidade Estadual do Parana, Campus de Uniao da Vitoria-PR.",276000.00,PARANÁ (UF),12,364
